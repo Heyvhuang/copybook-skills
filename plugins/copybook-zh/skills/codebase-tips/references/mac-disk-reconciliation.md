@@ -6,7 +6,7 @@ Disk nearly full and Finder doesn't show why: the disk reconciled for hidden usa
 
 1. Copy the prompt.
 2. Send it to Claude Code on your Mac.
-3. You get: Big items that can be safely cleaned, and a plan confirmed not to affect the projects you use.
+3. You get: A list of big items you could clean, and a cleanup plan checked against the projects you use.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
 

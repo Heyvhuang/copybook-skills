@@ -1,0 +1,29 @@
+{
+  "name": "coordinator",
+  "version": "1.0.0",
+  "description": "One session runs a team of Claude Code and Codex workers through the night: it splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.",
+  "author": {
+    "name": "Copybook",
+    "url": "https://copybook.page"
+  },
+  "homepage": "https://github.com/Heyvhuang/copybook-skills/tree/main/plugins/coordinator",
+  "repository": "https://github.com/Heyvhuang/copybook-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "agents",
+    "multi-agent",
+    "coordinator",
+    "herdr"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md",
+  "supportUrl": "https://copybook.page/support",
+  "privacyPolicyUrl": "https://copybook.page/privacy",
+  "termsOfServiceUrl": "https://copybook.page/terms",
+  "skills": [
+    "./skills/coordinator",
+    "./skills/parallel-goal-fleet"
+  ]
+}

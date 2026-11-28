@@ -13,6 +13,22 @@ The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_a
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
+## Coordinator
+
+One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.
+
+In Claude Code:
+
+```text
+/plugin marketplace add Heyvhuang/copybook-skills
+```
+
+```text
+/plugin install coordinator@copybook
+```
+
+It is a plugin of its own, with scripts, and its workers run with full access: read [its README](plugins/coordinator/README.md) before the first run; it also covers Codex and other agents.
+
 ## Install
 
 The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. It adds 8 skills to your agent's list: one that loads by itself and 7 topic menus you open yourself.
@@ -124,7 +140,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Open-Source Scout and Closer prompts](./plugins/copybook/skills/codebase-tips/references/open-source-scout-and-closer.md)** `open-source-scout-and-closer`<br>Unfamiliar features written from scratch, offers to continue: GitHub searched first, then the whole job done and a plain recap. | 15K |
 | **[codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)** `codebase-memory-repo-index`<br>Dozens of grep and read turns per question: the repo as one graph of functions, files and dependencies; dead code found too. | 8.4K |
 | **[Delete-first prompt for your messiest project](./plugins/copybook/skills/codebase-tips/references/delete-first-project-prompt.md)** `delete-first-project-prompt`<br>Broken or unneeded code, pages with hierarchy problems: deleting preferred, what it's sure about fixed, the rest listed. | 7.3K |
-| **[Karpathy's 4 coding principles for CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/karpathys-4-coding-principles.md)** `karpathys-4-coding-principles`<br>The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work. | 6.7K |
+| **[4 Karpathy-inspired coding principles for CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/4-karpathy-inspired-principles.md)** `4-karpathy-inspired-principles`<br>The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work. | 6.7K |
 | **[Vibe-coding cleanup: 5 Codex /goal prompts](./plugins/copybook/skills/codebase-tips/references/vibe-coding-cleanup-prompts.md)** `vibe-coding-cleanup-prompts`<br>Half your quota left at reset: dead code, duplicates and unneeded dependencies cut; scheduled tasks and old worktrees sorted. | 3.9K |
 | **[Clickable repo map](./plugins/copybook/skills/codebase-tips/references/clickable-repo-map.md)** `clickable-repo-map`<br>Before you change a repo: click any module for its callers, dependencies, tests and source evidence; a rule keeps it current. | 2.7K |
 | **[Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)** `scope-guard-rules`<br>Asked to change a config, it builds a framework: minimum sufficient change, reuse first, ask before widening, test narrowly. | 2.1K |

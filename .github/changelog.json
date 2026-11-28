@@ -343,6 +343,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.26",
+      "date": "2026-11-28",
+      "added": [],
+      "changed": [
+        {
+          "slug": "reconcile-your-mac-disk-to-find-hidden-usage",
+          "title": {
+            "en": "Mac disk reconciliation for hidden usage"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -739,7 +753,7 @@
     "karpathy-coding-principles-for-claude-md": {
       "en": "45b0869e5addaf20",
       "title": {
-        "en": "Karpathy's 4 coding principles for CLAUDE.md"
+        "en": "4 Karpathy-inspired coding principles for CLAUDE.md"
       }
     },
     "keep-a-handoff-md-while-the-agent-works": {
@@ -941,7 +955,7 @@
       }
     },
     "reconcile-your-mac-disk-to-find-hidden-usage": {
-      "en": "66f408ea0b7b38dd",
+      "en": "e5a0b7a8a8292da3",
       "title": {
         "en": "Mac disk reconciliation for hidden usage"
       }

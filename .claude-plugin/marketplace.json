@@ -23,6 +23,20 @@
       ]
     },
     {
+      "name": "coordinator",
+      "source": "./plugins/coordinator",
+      "description": "One session runs a team of Claude Code and Codex workers through the night: it splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.",
+      "category": "development",
+      "keywords": [
+        "claude-code",
+        "codex",
+        "agents",
+        "multi-agent",
+        "coordinator",
+        "herdr"
+      ]
+    },
+    {
       "name": "copybook-zh",
       "source": "./plugins/copybook-zh",
       "description": "The Chinese edition of Copybook has ended, and this plugin now carries the same English skills as copybook: install copybook and remove copybook-zh. Prompts, rules and skills for coding agents, as one plugin for Claude Code and Codex.",

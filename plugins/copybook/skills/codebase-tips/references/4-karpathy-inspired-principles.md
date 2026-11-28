@@ -1,4 +1,4 @@
-# Karpathy's 4 coding principles for CLAUDE.md
+# 4 Karpathy-inspired coding principles for CLAUDE.md
 
 The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work.
 
