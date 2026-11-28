@@ -61,7 +61,7 @@ Stop there and show me the briefs before any lane starts.
 
 ## Background
 
-For Claude Code or Codex, install the Coordinator plugin from the Copybook Skill pack. If you already added the marketplace, run `/plugin marketplace update copybook` in Claude Code or `codex plugin marketplace upgrade copybook` in your terminal before installing. Then skip the marketplace add command.
+For Claude Code or Codex, install the Coordinator plugin from the Copybook marketplace. If you already added the marketplace, run `/plugin marketplace update copybook` in Claude Code or `codex plugin marketplace upgrade copybook` in your terminal before installing. Then skip the marketplace add command.
 
 In Claude Code, send the two commands separately.
 
