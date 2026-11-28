@@ -9,6 +9,8 @@
 
 Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among the 153 tips and follows it.
 
+https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
+
 The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 229K saves in all, counted between 22 Jul and 26 Nov 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
@@ -442,3 +444,5 @@ codex plugin add copybook@copybook
 ## License
 
 Copybook’s original skill text and instructions are licensed under [CC BY 4.0](LICENSE-CONTENT). Credit Copybook (@Voxyz_ai), link to the source and license, and indicate any changes. The credit we’d like is a link to the tip’s page on copybook.page, given in its file’s Source line. Third-party quotations are excluded from this grant; the [third-party notices](LICENSE-NOTICES.md) list them. Manifests, configuration and other original non-text assets use the [MIT License](LICENSE). Keep its copyright and permission notice with copies. Neither license covers the Copybook name or mark.
+
+Music in the film: "Corporate" by The_Mountain (Pixabay).
