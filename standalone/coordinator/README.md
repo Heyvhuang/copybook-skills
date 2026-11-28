@@ -33,7 +33,7 @@ What the bundled scripts do: `heavy.sh` queues heavy checks into a few machine-w
 - Claude Code CLI and Codex CLI, both signed in; git and the GitHub CLI (`gh`)
 - Workers run on your own Claude and Codex accounts and count against your plans' limits. Check your plan's terms before long unattended runs, and don't run it on a shared login. If your plan keeps going on paid credits after its quota, tell the coordinator before an unattended run whether it may use them and where to stop.
 - Models: the example run used Claude Opus 5.5 and Sonnet 5.5 and Codex gpt-6.1-sol and gpt-6-astra (16 Nov 2026). Any models your account offers work. The coordinator takes its IDs and efforts from `skills/coordinator/references/models.md`; `parallel-goal-fleet` on its own starts from the two in its `SKILL.md`. Or name a model in your prompt: your choice wins, and the run record shows what each lane ran on.
-- Optional: [T3 Code](https://github.com/pingdotgg/t3code), an open-source desktop app for Claude Code and Codex, the recommended runtime when the coordinator runs inside it (`skills/coordinator/references/t3.md`); [Orca](https://github.com/stablyai/orca) 1.4.273 or later, likewise (`skills/coordinator/references/orca.md`); [Paseo](https://paseo.sh) 0.17.4 or later with Paseo tools turned on, likewise (`skills/coordinator/references/paseo.md`); a Vercel AI Gateway key and Node 18+ for the Gemini second reader
+- Optional: [T3 Code](https://github.com/pingdotgg/t3code), an open-source desktop app for Claude Code and Codex, the recommended runtime when the coordinator runs inside it (`skills/coordinator/references/t3.md`); [Orca](https://github.com/stablyai/orca) 1.4.273 or later, likewise (`skills/coordinator/references/orca.md`); [Paseo](https://paseo.sh) 0.17.4 or later with Paseo tools turned on, likewise (`skills/coordinator/references/paseo.md`); a Vercel AI Gateway key and Node 18+ for the Gemini reader helper
 
 ## Install
 
@@ -58,11 +58,15 @@ You are the coordinator for this run. Goal: <what done means, and the check that
 
 Keep the run directory outside the repo: the run record holds your words and approvals, which shouldn't end up in a commit. The coordinator writes the run record there, starts only the lanes the work needs, and wakes up when a lane writes its `<LANE>-READY <PR> <head>` line (in Paseo the lane's finish report wakes it, and the READY line is for acceptance). Watch Herdr workers in a Herdr tab or with `herdr --session <name>`; Orca workers appear as workspaces in Orca's sidebar, Paseo agents in the Subagents panel beside the coordinator's chat, T3 child tasks as links in the thread.
 
+If the coordinator restarts or a wake-up is missed, it compares the results in the run directory with the run record's Collected results table, so a result that arrived while it was away is still read and decided once.
+
 For a single task that only needs a few workers and no gates, `parallel-goal-fleet` alone is enough.
 
 ## Defaults you will probably change
 
 - Model table (`skills/coordinator/references/models.md`): Opus for front end, Codex Sol for back end, gates and shipping, Codex Astra for risky reviews, Sonnet for lists. Codex reviews front-end files but never edits them. Fable is not in the table; `max` effort only when you ask.
+- Review rules (`skills/coordinator/references/models.md`, Review): a routine review lane, a higher-effort lane for risky changes and a second reviewer on another model when the change calls for one; a subagent's read never counts as a review. Reviewers score each finding for how often and how bad, and findings under the project's threshold (15 to start with) wait for later, except money, privacy and sign-in findings of severity 8 or more. The score only ranks extra findings: a failed required check, a broken stated requirement or a crossed release boundary blocks whatever its score.
+- A change users see or read also gets a report-only reader from another vendor beside code review, when you have approved a provider for it. `gemini.mjs` (above) is one route and stays off until you turn it on.
 - Heavy checks share 2 machine-wide slots (`HEAVY_SLOTS`).
 - Overnight runs stop new work at a quota threshold you give (for example, 40% left).
 

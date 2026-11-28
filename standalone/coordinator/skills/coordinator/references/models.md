@@ -18,13 +18,21 @@ The one place for exact model IDs and effort in a coordinator run; in that run i
 | Routine review, test-only follow-ups, scans, audits | Codex `gpt-6.1-sol`, high | Start here. Apply the risk row if a test change alters the evidence for a required check on a sensitive path. Codex may review front-end lanes; it never edits them. |
 | Gates, ship lane, mechanical follow-ups | Codex `gpt-6.1-sol`, medium (Opus 5.5 medium for front-end files) | Long, mechanical work. |
 | Lists, extraction, formatting | Claude Sonnet 5.5 (`claude-sonnet-5-5`), medium | Cheap volume. |
-| Second reader for design and copy (optional) | Gemini 4 Argon through `scripts/gemini.mjs`, or a second Claude reviewer | Read-only feedback on the proposed work. |
+| Reader for what users see and read (Review, below) | Gemini 4 Argon through an approved route (an Antigravity lane, or `scripts/gemini.mjs`) | Report only. Another vendor's read of the screenshots and words, beside code review. |
 
 Fable is not in the table. `max` only when the user asks; an Opus max round took over an hour on a loaded machine.
 
 For money and auth, the example run used two reviewers on different models because each caught a serious defect the other missed. Adopt that per run when the stakes justify it.
 
-Codex flags inherit the host's sandbox and network settings; `--add-dir` adds a writable directory, it does not make a reviewer read-only. With full access, "read-only" (reviewers, the second reader) is something the brief asks for and the coordinator checks in the diff.
+Codex flags inherit the host's sandbox and network settings; `--add-dir` adds a writable directory, it does not make a reviewer read-only. With full access, "read-only" (reviewers, the reader in Review) is something the brief asks for and the coordinator checks in the diff.
+
+## Review
+
+**Who counts as a reviewer.** Define three review jobs for the run and map each to a model and effort your runtime can start: a routine code review lane (the routine row above), a higher-effort lane for risky changes (the risk row), and an independent second code reviewer on another model when the change calls for one (money and auth, above). Start the selected reviewer as a lane, with a brief and a review file. Write its role in the Lanes table's Kind cell beside the model and effort it actually ran on; its review file names the revision it reviewed and its findings. A harness helper (a subagent, a quick second opinion) can assist your own checks, but it never stands in for a review lane, and the record never lists it as a reviewer. The reader below adds evidence beside code review; it is not a code review.
+
+**Review scores.** Every review brief, on any model, asks the reviewer to rate each finding from 1 to 10 for how often it would happen and how bad it would be, and to multiply the two. Set a threshold for the project: 15 is a starting point to try, then tune it. A finding below the threshold goes into the record or an issue for later, not into the repair message, and does not block the merge. A confirmed finding involving money, privacy or sign-in with a severity of 8 or more is always fixed, whatever its product. The score only ranks extra findings: a failed required check, a broken stated requirement or a crossed release boundary blocks whatever its score (`references/pipeline.md`, What blocks a review). Before dispatching a repair, verify the triggering path and the scores: a frequency above 2 needs evidence of a path users take, not a setting the project doesn't use or a fault injected by hand. The rule comes from a [Copybook tip](https://copybook.page/t/bug-score-rule-for-astras-code-reviews) that stops a loop in which a reviewer flags a case that almost never happens, the builder fixes it, and the next round flags another. The tip starts at 5. At 5, rare cases of middling severity kept changes in review for several rounds, which is why 15 is the one to try; its effect has not been measured yet.
+
+**Reader for what users see and read.** When a change affects what users see or read, start a report-only reader from another vendor beside code review, where a provider and the transfer of the evidence to it are approved for the run. Give it before and after screenshots at the changed widths and themes, or the old and new text in each changed language, and both when both change. Do the same for visual drafts the user will choose between. Read again when the evidence changes, and skip it for back-end, test-only and tooling changes with no screen or words. Its file is `<run-dir>/review-<lane>-reader.md`, ending `REVIEW-READY <lane>-reader <verdict>`. Check each finding against the screenshot or text it names; a confirmed finding gets a score and goes into the repair message like any reviewer's, and a wrong one is dropped. You own the merge recommendation: the reader never approves or blocks a merge alone. When no approved reader is available, write "Reader skipped: <reason>" in the record and go on.
 
 ## Quota
 
@@ -42,11 +50,11 @@ Some plans keep running on paid credits once the quota is used up. Before an una
 
 Antigravity's FAQ warns that third-party agents driving `agy` on consumer plans can lead to account suspension; `scripts/gemini.mjs` through the Vercel AI Gateway (Gemini, below) is the alternative.
 
-When a model is out of reach (quota, outage, provider disabled): Codex Astra review → Codex Sol xhigh plus a second Claude reviewer, flagged in the record; second reader → `scripts/gemini.mjs` if you set it up, else a second Claude reviewer, else decide alone and mark the decision for the user's confirmation; front-end work never falls back to Codex.
+When a model is out of reach (quota, outage, provider disabled): Codex Astra review → Codex Sol xhigh plus a second Claude reviewer, flagged in the record; reader for what users see and read → `scripts/gemini.mjs` if you set it up, else a second Claude reviewer, flagged in the record as the same vendor, else decide alone and mark the decision for the user's confirmation; front-end work never falls back to Codex.
 
-## Gemini (optional)
+## Gemini route (optional)
 
-Use the optional second reader for feedback. For copy, ask it to check wording and tone in the languages used. For visual review, give it the screenshots and the brief, and choose a model that accepts images. Give either reviewer the applicable rules and the run's taste notes (`<run-dir>/taste.md`).
+One route for the reader in Review, above. For copy, ask it to check wording and tone in the languages used. For visual review, give it the screenshots and the brief, and choose a model that accepts images. Give either reviewer the applicable rules and the run's taste notes (`<run-dir>/taste.md`).
 
 Run `node <skill>/scripts/gemini.mjs <prompt.md> <out.md> [images…]` to send text and images through the Vercel AI Gateway, with no tools. Set `GEMINI_MODEL` to an available Gateway model ID for the review and use `AI_GATEWAY_API_KEY` for access. Use the helper only where the user agreed to the cost.
 

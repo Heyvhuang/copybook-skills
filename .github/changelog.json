@@ -357,6 +357,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.27",
+      "date": "2026-11-28",
+      "added": [],
+      "changed": [
+        {
+          "slug": "coordinator-skill-for-claude-code-and-codex",
+          "title": {
+            "en": "Coordinator skill for Claude Code and Codex"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -583,7 +597,7 @@
       }
     },
     "coordinator-skill-for-claude-code-and-codex": {
-      "en": "d6b543f2edc0bf32",
+      "en": "3f6f119ada928a84",
       "title": {
         "en": "Coordinator skill for Claude Code and Codex"
       }

@@ -23,7 +23,7 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 - Paseo lanes: then repeat the READY line and the hand-over path as your final message; Paseo hands that message to the coordinator. Don't end your turn while a background job you started is still running.
 
 ## Delivery (review lanes, instead of the above)
-- State what blocks this review (`references/pipeline.md`, Gate) and which checks the project requires. Put other findings under Later.
+- State what blocks this review (`references/pipeline.md`, Gate) and which checks the project requires. Rate each finding from 1 to 10 for how often it would happen and how bad it would be, and give both scores and their product; below <threshold>, put it under Later, unless it involves money, privacy or sign-in with a severity of 8 or more (`references/models.md`, Review). The score only ranks extra findings: a failed required check, a broken stated requirement or a crossed release boundary blocks whatever its score. Put other findings under Later.
 - No branch or PR. Review file <run-dir>/review-<name>.md, in this order: can merge or cannot merge, with every blocking finding (or "no blocking finding"); the scope actually reviewed (heads, paths, checks run); what was left unchecked; other findings under Later, most serious first.
 - Its last line, at the start of a line: `REVIEW-READY <name> <verdict>`.
 - Orca lanes: then send `worker_done` with the command Orca injected, `--outcome succeeded` once the review is written (whatever its verdict), and `--report-path <run-dir>/review-<name>.md`.

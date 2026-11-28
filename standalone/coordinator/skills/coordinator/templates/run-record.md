@@ -1,6 +1,6 @@
 # Run record: <project> <run name>
 
-Append-only below the header, one line per event with a real time. On resume, read the header and every open item.
+Append-only below the header, one line per event with a real time. On resume, read the header and every open item, then reconcile Collected results (SKILL.md, Starting or resuming).
 
 ## Header (keep current)
 
@@ -22,6 +22,11 @@ Append-only below the header, one line per event with a real time. On resume, re
 ## Lanes
 
 | Lane | Kind / model / effort | Herdr agent / pane / session id (or T3 taskId + link, or Orca Task id + dispatch id + workspace, or Paseo agent id + workspace id) | Worktree / branch | Brief | Hand-over | State |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Collected results (append a row per decision; key: file, revision and completion line)
+
+| Result file | Lane | Revision or fingerprint | Completion line | Read at | Decision (pending: <action> first when one is due; then accepted, sent back or held) | Follow-up |
 | --- | --- | --- | --- | --- | --- | --- |
 
 ## Log
