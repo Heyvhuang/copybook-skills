@@ -102,7 +102,9 @@ It starts when you ask your coding agent for something Copybook has a tip for: r
 
 It tells you in one sentence which tip it picked and why. If a second tip would change the result, it names that one too and says how the two differ.
 
-Then it follows the tip's steps. The prompt or rule inside is the post's own text. Anything a tip adds to your files, the agent shows you first. Any command a tip runs, it asks before running.
+Then it follows the tip's steps. The prompt or rule inside is the post's own text. When you ask for an ordinary edit in your project, it makes that edit and says what it did. It asks before deleting, publishing, sending, paying or making changes outside your project.
+
+At its first ordinary use each session it checks the version Copybook publishes on GitHub. It asks before running an update. A read-only finish check leaves the update check for the next ordinary use.
 
 When no tip fits, it leaves Copybook out of it and carries on with your task. If you opened Copybook yourself, it tells you that nothing fits.
 
