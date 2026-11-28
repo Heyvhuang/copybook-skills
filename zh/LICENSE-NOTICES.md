@@ -10,7 +10,7 @@ The Orwell Foundation says that UK copyright in Orwell’s works published durin
 
 ## Site assets
 
-The entries below cover the site's fonts, icons and emoji, including their use in rendered share images. Copybook's own licences do not replace these licences. The full texts below travel with this notice, which is also published at https://copybook.page/licenses.txt.
+The entries below cover the site's fonts, icons and emoji, including their use in rendered share images, and the code and figures of /mcp's crowd. Copybook's own licences do not replace these licences. The full texts below travel with this notice, which is also published at https://copybook.page/licenses.txt.
 
 The skills exporter copies this whole file into each plugin. Its social preview contains rendered Geist, Geist Mono and Noto Sans SC lettering, and its plugin icon is Copybook's own drawn mark. These outputs do not redistribute font files. The exporter does not copy the site's Phosphor icons or Noto emoji sprite into the skills repositories.
 
@@ -77,6 +77,36 @@ Google Noto Emoji artwork is extracted from `@svgmoji/noto` 3.2.0's sprite, give
 Licence: Apache License, Version 2.0. [Full historical upstream licence](https://raw.githubusercontent.com/googlefonts/noto-emoji/v2020-09-16-unicode13_1/LICENSE). The [README at that historical release](https://github.com/googlefonts/noto-emoji/blob/v2020-09-16-unicode13_1/README.md#license) distinguishes artwork from font software.
 
 Provenance gap: the exact upstream Noto artwork revision in the pinned 3.2.0 sprite has not been established. The installed package's licence supplies only the KickJump copyright line above, not a separate Google artwork copyright line or NOTICE. The historical release establishes the artwork licence; it is not asserted to be the sprite's source revision. Any revision-specific copyright and NOTICE still need to be matched. The full Apache licence is reproduced below.
+
+## Cold Email Crowd Hero
+
+/mcp's crowd (`src/components/McpCrowdHero.tsx`, mounted by `src/components/McpCrowd.astro`) is floo.design's Cold Email Crowd Hero, published on 21st.dev under the MIT License on 23 Nov 2026, copied in with its code, its timings and its springs; its colours, type, words and mark are the site's. [Component page](https://21st.dev/floodesign/cold-email-crowd-hero).
+
+MIT License
+
+Copyright (c) 2026 floo.design
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Open Peeps
+
+The figures in /mcp's crowd (`public/crowd/peeps/`) are the twenty Open Peeps busts by Pablo Stanley that the Cold Email Crowd Hero loads, self-hosted on 27 Nov 2026, compressed with svgo and recoloured in the site's ink and paper. Open Peeps is dedicated to the public domain under CC0 1.0. [Open Peeps](https://www.openpeeps.com/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ## Geist
 
