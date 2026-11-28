@@ -1,31 +1,17 @@
 # Copybook
 
-Copybook is a skill pack for people who code with Claude Code or Codex. You ask for the work as usual, and it picks the prompt, rule or checklist that fits the task from the 153 tips, then follows it. You have nothing to remember and nothing to choose.
+<a href="https://copybook.page/t/search-github-first-and-finish-the-whole-job">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
+    <img alt="Don't write an unfamiliar feature from scratch. Search GitHub for open-source projects, compare their approaches, then start." src=".github/assets/header-light.png" width="830">
+  </picture>
+</a>
+
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among the 153 tips and follows it.
 
 The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 229K saves in all, counted between 22 Jul and 26 Nov 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
-
-```text
-copybook ─────────────────────────
-
-› Is this site ready to launch?
-  Launch list · picks 1 of 12
-  ·····•······
-
-› This page looks AI-made, redo it
-  Design list · picks 1 of 35
-  ·············•····
-  ·················
-
-› Trim our AGENTS.md
-  Codebase list · picks 1 of 36
-  ··················
-  ········•·········
-──────────────────────────────────
-  then names the tip, and why,
-  and works through its steps
-```
 
 ## Install
 
@@ -75,6 +61,27 @@ Members install `copybook` once. ChatGPT syncs the marketplace daily. A ZIP uplo
 
 ## How it works
 
+```text
+copybook ───────────────────
+
+› Ready to launch this site?
+  Launch · 1 of 12
+  ······•·····
+
+› This page looks AI-made
+  Design · 1 of 35
+  ·················•
+  ·················
+
+› Trim our AGENTS.md
+  Codebase · 1 of 36
+  ··················
+  ········•·········
+────────────────────────────
+  says which one, and why,
+  then follows its steps
+```
+
 It starts when you ask your coding agent for something Copybook has a tip for: review a PR, get a site ready to launch, trim an AGENTS.md. Before it starts on the work, the agent opens the list for that topic and reads all of it, because a tip's name doesn't say what the tip does. Then it picks one.
 
 It tells you in one sentence which tip it picked and why. If a second tip would change the result, it names that one too and says how the two differ.
@@ -108,6 +115,9 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 ### Codebase
 
 `/copybook:codebase-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -148,9 +158,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>The agent keeps making one mistake: the right way in a helper, the old way banned by lint, an error that names the helper to use. | 184 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
 
+</details>
+
 ### Review
 
 `/copybook:review-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -173,9 +188,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 143 |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 
+</details>
+
 ### Design
 
 `/copybook:design-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -215,9 +235,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
 
+</details>
+
 ### Long runs
 
 `/copybook:long-run-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -244,9 +269,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 257 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one session, or several parallel agents overwriting each other on one repo: a brief with boundaries per lane. |  |
 
+</details>
+
 ### Models and cost
 
 `/copybook:model-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -276,9 +306,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Token waste audit for Claude Code on Opus 5.5](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Where your setup wastes tokens each turn: measured, each instruction line marked Keep, Move or Cut, applied on your OK. | 348 |
 | **[Rules check for Sol and Luna after Astra cleanup](./plugins/copybook/skills/model-tips/references/rules-check-for-sol-and-luna.md)** `rules-check-for-sol-and-luna`<br>Rules trimmed for Astra can drop checks Sol and Luna still need: Astra finds what was lost, each model's rules kept apart. | 318 |
 
+</details>
+
 ### Launch
 
 `/copybook:launch-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -295,9 +330,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Market read before you build](./plugins/copybook/skills/launch-tips/references/market-read-before-you-build.md)** `market-read-before-you-build`<br>Advice with no research behind it: 25-40 competitors indexed, recurring complaints ranked, then where your direction will die. | 173 |
 | **[Scaling check: cache, queue, load balancer](./plugins/copybook/skills/launch-tips/references/scaling-check.md)** `scaling-check`<br>Whether your app needs them yet: six scaling fixes judged from your code, the file behind each answer, the monthly cost of each. | 79 |
 
+</details>
+
 ### Writing
 
 `/copybook:writing-tips`
+
+<details>
+<summary>Open the list</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -306,6 +346,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[One line against AI prose](./plugins/copybook/skills/writing-tips/references/one-line-against-ai-prose.md)** `one-line-against-ai-prose`<br>'It's not X, it's Y' is gone and it still reads like AI: Anthropic's Fable 5.1 guide has a more direct one-line prompt. | 558 |
 | **[README rewrite prompt and Impeccable polish](./plugins/copybook/skills/writing-tips/references/readme-rewrite-and-polish.md)** `readme-rewrite-and-polish`<br>Rewrite the whole README for first-time readers when a full rewrite is requested. Single-section edits stay local. | 235 |
 | **[Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)** `content-team-of-9-skill-sets`<br>Making content solo: skills for topics, writing, visuals, video, sound and scheduling, installed and tried on one topic. | 176 |
+
+</details>
 
 ## When something goes wrong
 
@@ -332,6 +374,9 @@ To suggest a tip, open "Suggest a tip" with a link to the post. Copybook takes t
 ## Updating
 
 First public release: [1.0.0](CHANGELOG.md), 14 Nov 2026, 134 tips.
+
+<details>
+<summary>Update commands</summary>
 
 Refresh the marketplace and update the plugin using the commands below for a user install; use the recorded scope for another install. Start a new session, check the installed version and compare its router and one reference file with the same files in the published tag. For a skills.sh copy, use [its update command](#skillssh) and verify the refreshed commit and files. For ChatGPT, use Sync now and inspect the import report; upload a new ZIP for a ZIP install. What changed is in the [changelog](CHANGELOG.md).
 
@@ -373,6 +418,8 @@ codex plugin marketplace remove copybook
 codex plugin marketplace add Heyvhuang/copybook-skills
 codex plugin add copybook@copybook
 ```
+
+</details>
 
 ## License
 
