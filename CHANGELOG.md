@@ -2,15 +2,13 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 23 Nov 2026 · 1.0.11 to 1.0.27
+## Week of 23 Nov 2026 · 1.0.11 to 1.0.34
 
 **Added**
 
 - [1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)
 - [5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)
-- [Delete-first prompt for your messiest project](./plugins/copybook/skills/codebase-tips/references/delete-first-project-prompt.md)
 - [HTML page prompt: less text, more diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)
-- [Mac disk reconciliation for hidden usage](./plugins/copybook/skills/codebase-tips/references/mac-disk-reconciliation.md)
 - [Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)
 - [Overnight market research for startup ideas](./plugins/copybook/skills/launch-tips/references/overnight-startup-idea-research.md)
 - [Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)
@@ -28,6 +26,31 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)
 - [Tailscale preview links on your phone: a rule](./plugins/copybook/skills/review-tips/references/tailscale-preview-links.md)
 
+**Retired**
+
+- [/advisor: Opus 5.5 works, Fable on call](https://copybook.page/t/put-fable-on-call-with-advisor)
+- [A designer's landing-page skill](https://copybook.page/t/build-a-landing-page-with-a-designers-skill)
+- [Awwwards scoring loop](https://copybook.page/t/score-sites-on-the-awwwards-sheet-until-7-5)
+- [Camera moves to name in video prompts](https://copybook.page/t/camera-moves-to-name-in-video-prompts)
+- [Clickable repo map with words vs names](https://copybook.page/t/clickable-repo-map-with-words-vs-names)
+- [Code cleanup prompt: fewer, deeper modules](https://copybook.page/t/clean-up-code-into-fewer-deeper-modules)
+- [Codex remote workflow from OpenAI's guide](https://copybook.page/t/design-a-codex-remote-workflow-from-openais-guide)
+- [Codex: GPT-6.1 Sol main, medium subagents, Astra review](https://copybook.page/t/switch-codex-to-gpt-6-1-sol-with-an-astra-reviewer)
+- [Fable 5 plans, Codex builds the backend](https://copybook.page/t/keep-fable-on-planning-and-send-backend-to-codex)
+- [Fable 5.2 plans, Opus 5.5 or Codex builds](https://copybook.page/t/keep-fable-5-2-on-planning-and-hand-builds-to-opus)
+- [GPT-6 Pro plan in Chat, handed to Codex](https://copybook.page/t/plan-with-gpt-6-pro-in-chat-then-hand-off-to-codex)
+- [Happy-path debt, found and fixed](https://copybook.page/t/fix-happy-path-debt-across-your-app)
+- [Herdr overnight: Opus 5.5 builds, Sol reviews](https://copybook.page/t/run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr)
+- [Herdr: Astra coordinating Claude Code workers](https://copybook.page/t/let-codex-astra-run-claude-code-workers-with-herdr)
+- [Luna Max as a Codex subagent](https://copybook.page/t/configure-luna-max-as-a-codex-subagent)
+- [Mod request for Claude Code itself](https://copybook.page/t/ask-claude-code-to-build-a-mod-for-itself)
+- [Opus 5.5 main model, medium subagents](https://copybook.page/t/switch-claude-code-to-opus-5-5-with-medium-subagents)
+- [Orca: one task split across CLI agents](https://copybook.page/t/split-a-task-across-cli-agents-with-orca)
+- [Page design as an image first, in Codex](https://copybook.page/t/have-codex-design-the-page-as-an-image-first)
+- [Rules check for Sol and Luna after Astra cleanup](https://copybook.page/t/check-astra-rule-cleanups-still-work-for-sol-and-luna)
+- [Setup review by the Opus 5.5 cost guide](https://copybook.page/t/review-your-setup-with-the-opus-5-5-cost-guide)
+- [Whole-project audit with ASCII diagrams](https://copybook.page/t/audit-your-messiest-project-on-fable-5-2)
+
 ## Week of 16 Nov 2026 · 1.0.2 to 1.0.10
 
 **Added**
@@ -35,7 +58,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)
 - [Codex setup review by OpenAI's GPT-6.2 guide](./plugins/copybook/skills/model-tips/references/codex-setup-vs-the-gpt-6-2-guide.md)
 - [Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)
-- [Herdr overnight: Opus 5.5 builds, Sol reviews](./plugins/copybook/skills/long-run-tips/references/herdr-overnight-opus-and-sol.md)
+- [Herdr overnight: Opus 5.5 builds, Sol reviews](https://copybook.page/t/run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr)
 - [iOS simulator UI bug check with iPhone Duo](./plugins/copybook/skills/review-tips/references/ios-simulator-ui-bug-check.md)
 - [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
 - [Open-Source Scout and Closer prompts](./plugins/copybook/skills/codebase-tips/references/open-source-scout-and-closer.md)

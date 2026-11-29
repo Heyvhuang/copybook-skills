@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 153 tips (of the 160 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 129 tips (of the 160 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
 
@@ -87,14 +87,14 @@ copybook ───────────────────
   ······•·····
 
 › This page looks AI-made
-  Design · 1 of 35
-  ·················•
-  ·················
+  Design · 1 of 30
+  ··············•
+  ···············
 
 › Trim our AGENTS.md
-  Codebase · 1 of 36
-  ··················
-  ········•·········
+  Codebase · 1 of 30
+  ···············
+  ······•········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -118,11 +118,11 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 ## What's inside
 
-- **[Codebase](#codebase)** · 36 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 30 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 18 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 35 tips: image-first pages, motion libraries, reference sites, design skills.
-- **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
-- **[Models and cost](#models-and-cost)** · 25 tips: model pairings, effort, cache timing, leftover quota.
+- **[Design](#design)** · 30 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
+- **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 5 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
@@ -143,7 +143,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | :-- | :-: |
 | **[Open-Source Scout and Closer prompts](./plugins/copybook/skills/codebase-tips/references/open-source-scout-and-closer.md)** `open-source-scout-and-closer`<br>Unfamiliar features written from scratch, offers to continue: GitHub searched first, then the whole job done and a plain recap. | 15K |
 | **[codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)** `codebase-memory-repo-index`<br>Dozens of grep and read turns per question: the repo as one graph of functions, files and dependencies; dead code found too. | 8.4K |
-| **[Delete-first prompt for your messiest project](./plugins/copybook/skills/codebase-tips/references/delete-first-project-prompt.md)** `delete-first-project-prompt`<br>Broken or unneeded code, pages with hierarchy problems: deleting preferred, what it's sure about fixed, the rest listed. | 7.3K |
 | **[4 Karpathy-inspired coding principles for CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/4-karpathy-inspired-principles.md)** `4-karpathy-inspired-principles`<br>The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work. | 6.7K |
 | **[Vibe-coding cleanup: 5 Codex /goal prompts](./plugins/copybook/skills/codebase-tips/references/vibe-coding-cleanup-prompts.md)** `vibe-coding-cleanup-prompts`<br>Half your quota left at reset: dead code, duplicates and unneeded dependencies cut; scheduled tasks and old worktrees sorted. | 3.9K |
 | **[Clickable repo map](./plugins/copybook/skills/codebase-tips/references/clickable-repo-map.md)** `clickable-repo-map`<br>Before you change a repo: click any module for its callers, dependencies, tests and source evidence; a rule keeps it current. | 2.7K |
@@ -156,24 +155,19 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Archify: system diagrams from code](./plugins/copybook/skills/codebase-tips/references/archify-system-diagrams.md)** `archify-system-diagrams`<br>A system you have to explain: an HTML diagram you can search, trace up and downstream, compare across versions, export as PNG. | 1.6K |
 | **[REA: take apart another app's feature](./plugins/copybook/skills/codebase-tips/references/rea-take-apart-a-feature.md)** `rea-take-apart-a-feature`<br>A feature you like and can't see how it's built: taken down layer by layer, each finding with evidence, then a plan for your own. | 1.5K |
 | **[Less defensive code: 4 AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/less-defensive-code.md)** `less-defensive-code`<br>Even a tiny change gets null checks at every layer: Codex checks data once where it comes in, then just uses it. | 1.4K |
-| **[Code cleanup prompt: fewer, deeper modules](./plugins/copybook/skills/codebase-tips/references/fewer-deeper-modules.md)** `fewer-deeper-modules`<br>A feature works, but the code repeats itself: duplicates wiped out and the core logic in one place. | 1.3K |
 | **[CI time audit: 150 runs, 9 checks](./plugins/copybook/skills/codebase-tips/references/ci-time-audit.md)** `ci-time-audit`<br>Code takes minutes, then each PR waits on CI: the 5 slowest jobs split into queue, setup and run, and the line to change per fix. | 1.2K |
 | **[Agent workspace audit](./plugins/copybook/skills/codebase-tips/references/agent-workspace-audit.md)** `agent-workspace-audit`<br>Your agent feels dumber over time: every instruction, skill, MCP and memory marked KEEP or REMOVE, cleared on your OK. | 887 |
 | **[Agent memory tools: 8 repos in 4 kinds](./plugins/copybook/skills/codebase-tips/references/agent-memory-tools-8-repos.md)** `agent-memory-tools-8-repos`<br>No memory of code, notes, sessions or long tasks: 8 repos in those 4 kinds, one of each installed on your OK. | 869 |
-| **[Mac disk reconciliation for hidden usage](./plugins/copybook/skills/codebase-tips/references/mac-disk-reconciliation.md)** `mac-disk-reconciliation`<br>Disk nearly full and Finder doesn't show why: the disk reconciled for hidden usage, a cleanup plan checked against your projects. | 849 |
-| **[Whole-project audit with ASCII diagrams](./plugins/copybook/skills/codebase-tips/references/whole-project-audit.md)** `whole-project-audit`<br>Broken, inconsistent or unneeded code: how it connects explained before any change, what it's sure about fixed, the rest listed. | 785 |
 | **[3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)** `3-slimmer-agents-md-plans`<br>AGENTS.md past 200 lines gets followed less: 3 slimmer versions, each more aggressive, nothing lost, shown before changes. | 781 |
 | **[No compatibility code yet: AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/no-compatibility-code-yet.md)** `no-compatibility-code-yet`<br>No users yet, but the agent adds compatibility code and migrations: skip both, then docs, tests, smallest change and cleanup. | 756 |
 | **[Claude Code permissions: deny, ask and allow commands](./plugins/copybook/skills/codebase-tips/references/deny-ask-and-allow-permissions.md)** `deny-ask-and-allow-permissions`<br>Claude deleted a config that 'looked unused': risky commands blocked, pushes ask first, routine ones run, deny always wins. | 662 |
 | **[Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)** `ask-before-edge-case-code`<br>The agent codes for races that never happen: one line makes it state the risk and the odds, then wait for your OK. | 598 |
 | **[Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)** `instructions-from-your-sessions`<br>Background you re-explain every new session: pulled from your last 20 sessions and written up as project instructions. | 490 |
-| **[Mod request for Claude Code itself](./plugins/copybook/skills/codebase-tips/references/mod-request-for-claude-code.md)** `mod-request-for-claude-code`<br>Something in Claude Code's interface you want changed: a prompt that finds an existing Mod or proposes the smallest one. | 395 |
 | **[\~/.codex and \~/.claude sorted before cleanup](./plugins/copybook/skills/codebase-tips/references/codex-and-claude-sorted.md)** `codex-and-claude-sorted`<br>A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. | 367 |
 | **[Mod ideas from your last 20 sessions](./plugins/copybook/skills/codebase-tips/references/mod-ideas-from-20-sessions.md)** `mod-ideas-from-20-sessions`<br>Requests you repeat, commands you stop or undo, how you check changes: ranked by how much each would help, your words quoted. | 354 |
 | **[/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)** `teach-strategic-programming`<br>Spend tokens learning what AI can't replace: 3 questions about your codebase, then MISSION.md, a curriculum and lessons on it. | 326 |
 | **[Bug-fix loop rules for CLAUDE.md or AGENTS.md](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)** `bug-fix-loop-rules`<br>Agents that both fix and review can't stop going back and forth: stop after two failed fixes, review only this round's changes. | 325 |
 | **[ub-mode: the Clean Code author's agent rules](./plugins/copybook/skills/codebase-tips/references/ub-mode-clean-code-agent-rules.md)** `ub-mode-clean-code-agent-rules`<br>Your agent's code hides bugs and its tests fool you: a skill it follows on every change, with crapper, dryer and mutator checks. | 312 |
-| **[Clickable repo map with words vs names](./plugins/copybook/skills/codebase-tips/references/repo-map-words-vs-names.md)** `repo-map-words-vs-names`<br>What you call a module isn't what the code calls it: every mismatch marked in red, those likeliest to cause a wrong edit first. | 303 |
 | **[Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)** `outdated-claude-md-review`<br>Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | 216 |
 | **[Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>The agent keeps making one mistake: the right way in a helper, the old way banned by lint, an error that names the helper to use. | 184 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
@@ -220,7 +214,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | Tip | Saves |
 | :-- | :-: |
 | **[Two AGENTS.md lines: less text, UX/DX/AX](./plugins/copybook/skills/design-tips/references/two-agents-md-lines.md)** `two-agents-md-lines`<br>Clean up decorative page copy such as a redundant tagline or eyebrow. Keep functional labels and instructions. | 15K |
-| **[Page design as an image first, in Codex](./plugins/copybook/skills/design-tips/references/page-design-as-an-image-first.md)** `page-design-as-an-image-first`<br>Pages designed from text come out plain: Codex's image model draws the page first, then the coding model builds it, one line. | 4.2K |
 | **[huashu-art-motion: animation in 35 art styles](./plugins/copybook/skills/design-tips/references/huashu-art-motion-35-art-styles.md)** `huashu-art-motion-35-art-styles`<br>You want Van Gogh, Monet or Bauhaus moving: drawn in code, and a delivery check rejects any film where almost nothing moves. | 3.8K |
 | **[8 frontend reference sites for CLAUDE.md](./plugins/copybook/skills/design-tips/references/8-frontend-reference-sites.md)** `8-frontend-reference-sites`<br>Stuck on style, components, motion, a demo video or polish: 8 sites sorted by that, saved so Claude Code knows which to use. | 1.7K |
 | **[Clickable library of 120 motion samples](./plugins/copybook/skills/design-tips/references/120-sample-motion-library.md)** `120-sample-motion-library`<br>Motion effects you pick by clicking: 120 labelled samples in 5 packs; tick the ones you like and Claude Code builds them in. | 1.7K |
@@ -238,20 +231,16 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[lemo-opuscar: narrated launch films in code](./plugins/copybook/skills/design-tips/references/lemo-opuscar-launch-films.md)** `lemo-opuscar-launch-films`<br>No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. | 634 |
 | **[4 starting points for a code-only animation](./plugins/copybook/skills/design-tips/references/4-starts-for-code-only-animation.md)** `4-starts-for-code-only-animation`<br>An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. | 589 |
 | **[awesome-design-md and the shadcn skill](./plugins/copybook/skills/design-tips/references/awesome-design-md-shadcn-skill.md)** `awesome-design-md-shadcn-skill`<br>Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. | 538 |
-| **[Awwwards scoring loop](./plugins/copybook/skills/design-tips/references/awwwards-scoring-loop.md)** `awwwards-scoring-loop`<br>Only on an explicit request for Awwwards scoring during visual exploration. Scores guide design discussion. | 536 |
 | **[Component stress test in every state](./plugins/copybook/skills/design-tips/references/component-stress-test.md)** `component-stress-test`<br>Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. | 487 |
 | **[6 ChatGPT photo prompts](./plugins/copybook/skills/design-tips/references/6-chatgpt-photo-prompts.md)** `6-chatgpt-photo-prompts`<br>A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. | 412 |
 | **[Every UI state mocked up with Claude Design](./plugins/copybook/skills/design-tips/references/every-ui-state-with-design.md)** `every-ui-state-with-design`<br>Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. | 386 |
 | **[Image options in one grid: an AGENTS.md rule](./plugins/copybook/skills/design-tips/references/image-options-in-one-grid.md)** `image-options-in-one-grid`<br>Image options drawn one at a time burn your limits: a global rule puts them all in one numbered grid, then builds your pick. | 379 |
-| **[Camera moves to name in video prompts](./plugins/copybook/skills/design-tips/references/camera-moves-for-video-prompts.md)** `camera-moves-for-video-prompts`<br>Opus 5.5 videos that look like a slideshow: six camera moves by name with what each one does, plus seconds and speed to add. | 354 |
 | **[/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)** `learn-taste-design-corrections`<br>You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. | 340 |
 | **[Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)** `pixel-art-rendering-rules`<br>Pixels crisp in your sprites but blurry on screen: textures on Nearest, whole-number scaling, camera and sprites rounded alike. | 310 |
 | **[5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)** `5-design-prompts`<br>A site that looks like every other AI site: a DESIGN.md from 10 real sites, 3 mockups to choose from and a harsh 1 to 10 score. | 305 |
-| **[Happy-path debt, found and fixed](./plugins/copybook/skills/design-tips/references/happy-path-debt-found-and-fixed.md)** `happy-path-debt-found-and-fixed`<br>Screens that only work when data loads fast and nothing fails: missing states and layout breaks fixed per component, design kept. | 260 |
 | **[Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)** `unslop-prompt`<br>Pages that scream AI at first glance: every slop sign listed, a five-line direction for your OK, then fixes pass by pass. | 240 |
 | **[703 Opus 5.5 video prompts, one remade for you](./plugins/copybook/skills/design-tips/references/703-video-prompts-one-remade.md)** `703-video-prompts-one-remade`<br>A product video like the viral ones: the 5 of 703 prompts that fit your product, your pick remade as one HTML file. | 212 |
 | **[Hallmark: audit and redesign AI-looking pages](./plugins/copybook/skills/design-tips/references/hallmark-audit-and-redesign.md)** `hallmark-audit-and-redesign`<br>A tiny label above every heading gives AI away: one command lists what's wrong with a page, another rebuilds it, content kept. | 185 |
-| **[A designer's landing-page skill](./plugins/copybook/skills/design-tips/references/designers-landing-page-skill.md)** `designers-landing-page-skill`<br>A landing page that looks designed: layout, copy, fonts and spacing handled after one round of questions. | 161 |
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
 
@@ -271,18 +260,14 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Later items from your last 20 Claude Code sessions](./plugins/copybook/skills/long-run-tips/references/later-items-from-20-sessions.md)** `later-items-from-20-sessions`<br>What you said you'd do later and forgot: past sessions searched, items ranked, each one a card that opens its own session. | 1.4K |
 | **[Herdr app: Opus 5.5 coordinating workers](./plugins/copybook/skills/long-run-tips/references/herdr-app-opus-5-5-coordinates.md)** `herdr-app-opus-5-5-coordinates`<br>Running more agents without leaving Claude Code: Opus 5.5 coordinates up to 10 workers through Herdr, and a Codex worker reviews. | 1.2K |
 | **[7 role prompts from idea to done](./plugins/copybook/skills/long-run-tips/references/7-role-prompts-from-idea-to-done.md)** `7-role-prompts-from-idea-to-done`<br>Still walking a senior AI through every step: tech lead, requirements, debugging, performance, frontend, backend, reviewer. | 1.1K |
-| **[Herdr: Astra coordinating Claude Code workers](./plugins/copybook/skills/long-run-tips/references/herdr-astra-coordinates-workers.md)** `herdr-astra-coordinates-workers`<br>Your Claude Code subscription, used from Codex: Astra runs up to 10 Opus workers through Herdr and hands them the heavy work. | 1.1K |
 | **[Progress dashboard subagent for long tasks](./plugins/copybook/skills/long-run-tips/references/progress-dashboard-subagent.md)** `progress-dashboard-subagent`<br>Where a long task stands while you wait: an HTML dashboard of progress, blockers and open questions, built by a side subagent. | 887 |
 | **[Herdr: one task across Claude and Codex panes](./plugins/copybook/skills/long-run-tips/references/herdr-claude-and-codex-panes.md)** `herdr-claude-and-codex-panes`<br>Relaying conclusions between windows by hand: the task split, a worktree and outcome per agent, one executes, one reviews. | 884 |
 | **[To-dos first in long reports: an AGENTS.md rule](./plugins/copybook/skills/long-run-tips/references/to-dos-first-in-long-reports.md)** `to-dos-first-in-long-reports`<br>What it needs from you is buried mid-report: one AGENTS.md section puts the to-dos, numbered, at the top of every report. | 782 |
 | **[Slow-computer audit when agents run](./plugins/copybook/skills/long-run-tips/references/slow-computer-audit-for-agents.md)** `slow-computer-audit-for-agents`<br>Many agents open and the Mac bogs down: a dry-run map of processes and startup items, cleaned only where you approve. | 673 |
 | **[The job worth a dynamic workflow in Claude Code](./plugins/copybook/skills/long-run-tips/references/job-worth-a-dynamic-workflow.md)** `job-worth-a-dynamic-workflow`<br>Which job is worth many agents: repo-wide checks, migrations or fix loops, planned on one directory with at most 10 agents. | 670 |
-| **[Herdr overnight: Opus 5.5 builds, Sol reviews](./plugins/copybook/skills/long-run-tips/references/herdr-overnight-opus-and-sol.md)** `herdr-overnight-opus-and-sol`<br>One stuck step eating your whole night: at most 3 attempts per step, then its error recorded and the next independent step begun. | 661 |
 | **[Bedtime report of tasks safe to run overnight](./plugins/copybook/skills/long-run-tips/references/bedtime-report-of-safe-tasks.md)** `bedtime-report-of-safe-tasks`<br>Unused quota overnight: an hour before bed, 3-5 reversible, verifiable tasks from today, prompts ready, nothing changed. | 570 |
-| **[Orca: one task split across CLI agents](./plugins/copybook/skills/long-run-tips/references/orca-a-task-across-cli-agents.md)** `orca-a-task-across-cli-agents`<br>Who finished what across several CLI agents: a goal each, read-only reviewers, worktrees for writers, one owner integrates. | 495 |
 | **[HANDOFF.md for the next agent](./plugins/copybook/skills/long-run-tips/references/handoff-md-for-the-next-agent.md)** `handoff-md-for-the-next-agent`<br>A task longer than one session: progress, decisions, files, checks and next steps kept current for the next agent. | 429 |
 | **[Decision page rule for long tasks](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)** `decision-page-for-long-tasks`<br>A summary saying all went well hides the agent's choices: one screen of the ones that change the result, those to confirm in red. | 383 |
-| **[Codex remote workflow from OpenAI's guide](./plugins/copybook/skills/long-run-tips/references/codex-remote-workflow.md)** `codex-remote-workflow`<br>Projects that keep moving while you're out: OpenAI's Remote guide applied, what runs alone and what you decide by phone. | 381 |
 | **[Scheduled-agents review by Anthropic's guide](./plugins/copybook/skills/long-run-tips/references/scheduled-agents-review.md)** `scheduled-agents-review`<br>'The last 24 hours' in a scheduled task skips or repeats work: fixed windows, silent read failures and risky posting flagged. | 380 |
 | **[Overnight /goal for open issues and TODOs](./plugins/copybook/skills/long-run-tips/references/overnight-goal-for-open-issues.md)** `overnight-goal-for-open-issues`<br>Before bed: each issue and TODO taken as far as it can go without you, then one HTML board of what's done, stuck or your call. | 315 |
 | **[Goal wrapper and 5 prompts built on it](./plugins/copybook/skills/long-run-tips/references/goal-wrapper-and-5-prompts.md)** `goal-wrapper-and-5-prompts`<br>One preference typed in three places: a goal wrapper, plus prompts for components, parallel runs, review, states and corrections. | 309 |
@@ -300,31 +285,22 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Luna Max as a Codex subagent](./plugins/copybook/skills/model-tips/references/luna-max-as-a-codex-subagent.md)** `luna-max-as-a-codex-subagent`<br>Bounded delegated work at max reasoning: a luna_worker custom agent, checked against your Codex version, diff shown first. | 6.1K |
-| **[/advisor: Opus 5.5 works, Fable on call](./plugins/copybook/skills/model-tips/references/advisor-fable-on-call.md)** `advisor-fable-on-call`<br>Fable quota idle while Opus 5.5 does the work: Fable called in before a plan, when an error repeats and before 'done'. | 5.5K |
 | **[Old-rules review for Astra, by OpenAI's guide](./plugins/copybook/skills/model-tips/references/old-rules-review-for-astra.md)** `old-rules-review-for-astra`<br>Rules from older models make Astra over-read or stop early: the triggers, required reading, checks and stop rules to cut. | 5K |
 | **[Setup review by Anthropic's model guide](./plugins/copybook/skills/model-tips/references/setup-review-by-the-model-guide.md)** `setup-review-by-the-model-guide`<br>Explore burning big-model quota on every file read: wrong-model subagents and ill-fitting effort found, a config fix each. | 3.4K |
 | **[5 /goal prompts for leftover Codex quota](./plugins/copybook/skills/model-tips/references/leftover-quota-5-goal-prompts.md)** `leftover-quota-5-goal-prompts`<br>Quota unused before it resets: a UI/UX audit, a clickable code map, measurable speedups, a workspace and a Codex cleanup. | 2.6K |
 | **[Cache countdown in the status line](./plugins/copybook/skills/model-tips/references/status-line-cache-countdown.md)** `status-line-cache-countdown`<br>The cache expires without warning: the status line shows minutes left, then what the next message re-caches. | 2.5K |
-| **[Fable 5 plans, Codex builds the backend](./plugins/copybook/skills/model-tips/references/fable-plans-codex-builds.md)** `fable-plans-codex-builds`<br>Fable 5 burns tokens fast: planning and frontend stay with it, the backend goes to Codex by /goal; a redesign prompt too. | 2.5K |
-| **[Setup review by the Opus 5.5 cost guide](./plugins/copybook/skills/model-tips/references/setup-review-by-the-cost-guide.md)** `setup-review-by-the-cost-guide`<br>Settings carried over from Opus 5 cost more on 5.5: effort, subagents, MCP servers and CLAUDE.md checked, a small fix each. | 2.2K |
 | **[Think-carefully cleanup for Opus 5.5](./plugins/copybook/skills/model-tips/references/think-carefully-cleanup.md)** `think-carefully-cleanup`<br>Opus 5.5 already thinks before it answers: rules that push extra thinking, dole out steps or stop to confirm, quoted with a fix. | 2.1K |
 | **[Codex setup review by OpenAI's GPT-6.2 guide](./plugins/copybook/skills/model-tips/references/codex-setup-vs-the-gpt-6-2-guide.md)** `codex-setup-vs-the-gpt-6-2-guide`<br>Maxing out Astra when Sol would do: model, effort, subagent and AGENTS.md problems found, each with a config fix to paste. | 1.9K |
 | **[hillclimb: a cheaper Claude API feature](./plugins/copybook/skills/model-tips/references/hillclimb-a-cheaper-feature.md)** `hillclimb-a-cheaper-feature`<br>Your costliest Claude API feature: a test set first, then cheaper models and lower effort step by step while accuracy holds. | 1.7K |
 | **[Fable 5.2 agent tree with Opus 5.5 and Haiku](./plugins/copybook/skills/model-tips/references/fable-5-2-agent-tree.md)** `fable-5-2-agent-tree`<br>Picking a model and effort per role: Haiku 5.5 finds files and runs tests, Opus 5.5 edits code, Fable on high only if stuck. | 1.3K |
-| **[Codex: GPT-6.1 Sol main, medium subagents, Astra review](./plugins/copybook/skills/model-tips/references/gpt-6-1-sol-main-astra-reviews.md)** `gpt-6-1-sol-main-astra-reviews`<br>Astra eats a week's quota: 6.1 Sol on high as orchestrator, on medium for 3 subagents, Astra only to review big changes. | 1.1K |
 | **[/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)** `advisor-opus-on-call`<br>$20 plan on Opus 5.5 by default: Haiku reads code, looks up docs; Opus advises before plans, on repeat errors, before 'done'. | 968 |
-| **[Fable 5.2 plans, Opus 5.5 or Codex builds](./plugins/copybook/skills/model-tips/references/fable-5-2-plans-opus-builds.md)** `fable-5-2-plans-opus-builds`<br>Fable 5.2 burns tokens fast: planning stays with it, the hardest parts may too, the rest goes to an Opus 5.5 subagent or Codex. | 893 |
 | **[Old-rules review for Fable 5.2](./plugins/copybook/skills/model-tips/references/old-rules-review-for-fable-5-2.md)** `old-rules-review-for-fable-5-2`<br>Rules hard-coded for older models work against Fable 5.2: delegation, think-less, style-limit and 'never' lines quoted with a fix. | 863 |
 | **[3 habits burning your Claude Code usage](./plugins/copybook/skills/model-tips/references/3-habits-burning-your-usage.md)** `3-habits-burning-your-usage`<br>Keep hitting the usage limit: 7 days of session logs scanned, the 3 costliest habits and their share, rules to plug them. | 722 |
 | **[Fable main, Opus subagents: 3 settings](./plugins/copybook/skills/model-tips/references/fable-main-opus-subagents.md)** `fable-main-opus-subagents`<br>Fable quota going fast: 3 settings send reading and lookups to half-price Opus subagents; Fable keeps the judgment. | 715 |
 | **[Setup check: OpenAI's 5 cheap-harness rules](./plugins/copybook/skills/model-tips/references/openais-5-cheap-harness-rules.md)** `openais-5-cheap-harness-rules`<br>Is your setup as cheap as OpenAI's harness: pass or fail on each of its 5 rules, with the file and the one thing to change. | 715 |
 | **[STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)** `state-md-and-new-session-rules`<br>Using up your Claude Code limit: a STATE.md per task, a summary to switch chats at each approved milestone or 200 thousand tokens. | 697 |
 | **[Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)** `astra-without-default-subagents`<br>Astra burns quota faster than Sol: default-subagent rules gone, one line so it does the task and the checks itself. | 686 |
-| **[Opus 5.5 main model, medium subagents](./plugins/copybook/skills/model-tips/references/opus-5-5-main-medium-subagents.md)** `opus-5-5-main-medium-subagents`<br>Usage that lasts longer: Opus 5.5 as main model, Opus 5.5 on medium as default subagent; hard-coded model IDs found first. | 437 |
-| **[GPT-6 Pro plan in Chat, handed to Codex](./plugins/copybook/skills/model-tips/references/gpt-6-pro-plan-handed-to-codex.md)** `gpt-6-pro-plan-handed-to-codex`<br>Plans made blind to your code and logs: connected to ChatGPT, GPT-6 Pro plans from real PRs and records, then briefs Codex. | 371 |
 | **[Token waste audit for Claude Code on Opus 5.5](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Where your setup wastes tokens each turn: measured, each instruction line marked Keep, Move or Cut, applied on your OK. | 348 |
-| **[Rules check for Sol and Luna after Astra cleanup](./plugins/copybook/skills/model-tips/references/rules-check-for-sol-and-luna.md)** `rules-check-for-sol-and-luna`<br>Rules trimmed for Astra can drop checks Sol and Luna still need: Astra finds what was lost, each model's rules kept apart. | 318 |
 
 </details>
 

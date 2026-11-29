@@ -371,6 +371,158 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.34",
+      "date": "2026-11-29",
+      "added": [],
+      "changed": [],
+      "retired": [
+        {
+          "slug": "ask-claude-code-to-build-a-mod-for-itself",
+          "title": {
+            "en": "Mod request for Claude Code itself"
+          }
+        },
+        {
+          "slug": "audit-your-messiest-project-on-fable-5-2",
+          "title": {
+            "en": "Whole-project audit with ASCII diagrams"
+          }
+        },
+        {
+          "slug": "build-a-landing-page-with-a-designers-skill",
+          "title": {
+            "en": "A designer's landing-page skill"
+          }
+        },
+        {
+          "slug": "camera-moves-to-name-in-video-prompts",
+          "title": {
+            "en": "Camera moves to name in video prompts"
+          }
+        },
+        {
+          "slug": "check-astra-rule-cleanups-still-work-for-sol-and-luna",
+          "title": {
+            "en": "Rules check for Sol and Luna after Astra cleanup"
+          }
+        },
+        {
+          "slug": "clean-up-code-into-fewer-deeper-modules",
+          "title": {
+            "en": "Code cleanup prompt: fewer, deeper modules"
+          }
+        },
+        {
+          "slug": "clickable-repo-map-with-words-vs-names",
+          "title": {
+            "en": "Clickable repo map with words vs names"
+          }
+        },
+        {
+          "slug": "configure-luna-max-as-a-codex-subagent",
+          "title": {
+            "en": "Luna Max as a Codex subagent"
+          }
+        },
+        {
+          "slug": "design-a-codex-remote-workflow-from-openais-guide",
+          "title": {
+            "en": "Codex remote workflow from OpenAI's guide"
+          }
+        },
+        {
+          "slug": "fix-happy-path-debt-across-your-app",
+          "title": {
+            "en": "Happy-path debt, found and fixed"
+          }
+        },
+        {
+          "slug": "have-codex-design-the-page-as-an-image-first",
+          "title": {
+            "en": "Page design as an image first, in Codex"
+          }
+        },
+        {
+          "slug": "keep-fable-5-2-on-planning-and-hand-builds-to-opus",
+          "title": {
+            "en": "Fable 5.2 plans, Opus 5.5 or Codex builds"
+          }
+        },
+        {
+          "slug": "keep-fable-on-planning-and-send-backend-to-codex",
+          "title": {
+            "en": "Fable 5 plans, Codex builds the backend"
+          }
+        },
+        {
+          "slug": "let-codex-astra-run-claude-code-workers-with-herdr",
+          "title": {
+            "en": "Herdr: Astra coordinating Claude Code workers"
+          }
+        },
+        {
+          "slug": "plan-with-gpt-6-pro-in-chat-then-hand-off-to-codex",
+          "title": {
+            "en": "GPT-6 Pro plan in Chat, handed to Codex"
+          }
+        },
+        {
+          "slug": "put-fable-on-call-with-advisor",
+          "title": {
+            "en": "/advisor: Opus 5.5 works, Fable on call"
+          }
+        },
+        {
+          "slug": "reconcile-your-mac-disk-to-find-hidden-usage",
+          "title": {
+            "en": "Mac disk reconciliation for hidden usage"
+          }
+        },
+        {
+          "slug": "review-your-setup-with-the-opus-5-5-cost-guide",
+          "title": {
+            "en": "Setup review by the Opus 5.5 cost guide"
+          }
+        },
+        {
+          "slug": "run-a-delete-first-pass-when-a-new-model-drops",
+          "title": {
+            "en": "Delete-first prompt for your messiest project"
+          }
+        },
+        {
+          "slug": "run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr",
+          "title": {
+            "en": "Herdr overnight: Opus 5.5 builds, Sol reviews"
+          }
+        },
+        {
+          "slug": "score-sites-on-the-awwwards-sheet-until-7-5",
+          "title": {
+            "en": "Awwwards scoring loop"
+          }
+        },
+        {
+          "slug": "split-a-task-across-cli-agents-with-orca",
+          "title": {
+            "en": "Orca: one task split across CLI agents"
+          }
+        },
+        {
+          "slug": "switch-claude-code-to-opus-5-5-with-medium-subagents",
+          "title": {
+            "en": "Opus 5.5 main model, medium subagents"
+          }
+        },
+        {
+          "slug": "switch-codex-to-gpt-6-1-sol-with-an-astra-reviewer",
+          "title": {
+            "en": "Codex: GPT-6.1 Sol main, medium subagents, Astra review"
+          }
+        }
+      ]
     }
   ],
   "tips": {
@@ -410,12 +562,6 @@
         "en": "Ask before edge-case code: one AGENTS.md line"
       }
     },
-    "ask-claude-code-to-build-a-mod-for-itself": {
-      "en": "f860890d8fd752a4",
-      "title": {
-        "en": "Mod request for Claude Code itself"
-      }
-    },
     "ask-gpt-6-pro-for-an-engineer-task-brief": {
       "en": "b7abb90cb503e665",
       "title": {
@@ -452,12 +598,6 @@
         "en": "Agent workspace audit"
       }
     },
-    "audit-your-messiest-project-on-fable-5-2": {
-      "en": "70e7421c605e0038",
-      "title": {
-        "en": "Whole-project audit with ASCII diagrams"
-      }
-    },
     "audit-your-skills-with-claude-api-prompt-audit": {
       "en": "58069b87f3fc48cf",
       "title": {
@@ -488,12 +628,6 @@
         "en": "A free tool page for users from Google search"
       }
     },
-    "build-a-landing-page-with-a-designers-skill": {
-      "en": "4dc869eeb9c67eb0",
-      "title": {
-        "en": "A designer's landing-page skill"
-      }
-    },
     "build-a-progress-dashboard-before-a-long-task": {
       "en": "45d9c278c8c68975",
       "title": {
@@ -510,12 +644,6 @@
       "en": "e796a6ecef4acaf9",
       "title": {
         "en": "Builder on low effort, verifier on high"
-      }
-    },
-    "camera-moves-to-name-in-video-prompts": {
-      "en": "d20f308273bfe038",
-      "title": {
-        "en": "Camera moves to name in video prompts"
       }
     },
     "check-20-things-before-shipping-a-vibe-coded-site": {
@@ -542,12 +670,6 @@
         "en": "Pre-launch check: 6 legal traps"
       }
     },
-    "check-astra-rule-cleanups-still-work-for-sol-and-luna": {
-      "en": "d7b5fd881aebed44",
-      "title": {
-        "en": "Rules check for Sol and Luna after Astra cleanup"
-      }
-    },
     "check-whether-your-app-needs-a-cache-queue-or-load-balancer": {
       "en": "0c7778bfd4115627",
       "title": {
@@ -572,24 +694,6 @@
         "en": "TasteSkill v2 AI-look check"
       }
     },
-    "clean-up-code-into-fewer-deeper-modules": {
-      "en": "2be30ea4bb1de285",
-      "title": {
-        "en": "Code cleanup prompt: fewer, deeper modules"
-      }
-    },
-    "clickable-repo-map-with-words-vs-names": {
-      "en": "bc288ca57e7976f6",
-      "title": {
-        "en": "Clickable repo map with words vs names"
-      }
-    },
-    "configure-luna-max-as-a-codex-subagent": {
-      "en": "a1a6951ad658ea88",
-      "title": {
-        "en": "Luna Max as a Codex subagent"
-      }
-    },
     "content-team-of-9-skill-sets-in-claude-code": {
       "en": "d380f7b3f492bb90",
       "title": {
@@ -606,12 +710,6 @@
       "en": "92fe78189633517f",
       "title": {
         "en": "Logging plan and daily fix list"
-      }
-    },
-    "design-a-codex-remote-workflow-from-openais-guide": {
-      "en": "bd91f485561f859c",
-      "title": {
-        "en": "Codex remote workflow from OpenAI's guide"
       }
     },
     "draw-system-diagrams-with-the-archify-skill": {
@@ -686,12 +784,6 @@
         "en": "Plan review: 5 methods in one message"
       }
     },
-    "fix-happy-path-debt-across-your-app": {
-      "en": "4162da9219c5f896",
-      "title": {
-        "en": "Happy-path debt, found and fixed"
-      }
-    },
     "four-ways-to-make-a-code-only-animation": {
       "en": "536b08e933ca8de2",
       "title": {
@@ -720,12 +812,6 @@
       "en": "1455a8c23b0c6e16",
       "title": {
         "en": "Clickable repo map"
-      }
-    },
-    "have-codex-design-the-page-as-an-image-first": {
-      "en": "31c0e8c694de5922",
-      "title": {
-        "en": "Page design as an image first, in Codex"
       }
     },
     "have-codex-put-image-options-in-one-grid": {
@@ -782,22 +868,10 @@
         "en": "STATE.md and new-session rules for CLAUDE.md"
       }
     },
-    "keep-fable-5-2-on-planning-and-hand-builds-to-opus": {
-      "en": "d9a788d79dfdea8a",
-      "title": {
-        "en": "Fable 5.2 plans, Opus 5.5 or Codex builds"
-      }
-    },
     "keep-fable-as-main-and-delegate-to-opus-subagents": {
       "en": "def057feb798cca4",
       "title": {
         "en": "Fable main, Opus subagents: 3 settings"
-      }
-    },
-    "keep-fable-on-planning-and-send-backend-to-codex": {
-      "en": "349567a7fbf99162",
-      "title": {
-        "en": "Fable 5 plans, Codex builds the backend"
       }
     },
     "lead-with-what-you-need-from-me-in-long-reports": {
@@ -810,12 +884,6 @@
       "en": "168b517d802d6a65",
       "title": {
         "en": "/teach: strategic programming on your project"
-      }
-    },
-    "let-codex-astra-run-claude-code-workers-with-herdr": {
-      "en": "4b5df8bd7601dd35",
-      "title": {
-        "en": "Herdr: Astra coordinating Claude Code workers"
       }
     },
     "list-every-decision-made-without-asking": {
@@ -932,12 +1000,6 @@
         "en": "Pixel art rendering rules for CLAUDE.md"
       }
     },
-    "plan-with-gpt-6-pro-in-chat-then-hand-off-to-codex": {
-      "en": "c223275ec235ead8",
-      "title": {
-        "en": "GPT-6 Pro plan in Chat, handed to Codex"
-      }
-    },
     "profile-the-5-slowest-spots-instead-of-adding-a-cache": {
       "en": "f2e3c1fe1179f119",
       "title": {
@@ -950,12 +1012,6 @@
         "en": "Internet Archive public-domain clips and music"
       }
     },
-    "put-fable-on-call-with-advisor": {
-      "en": "9a2a67f033f98a00",
-      "title": {
-        "en": "/advisor: Opus 5.5 works, Fable on call"
-      }
-    },
     "readme-rewrite-prompt-and-impeccable-polish": {
       "en": "a658f344b75b0cbb",
       "title": {
@@ -966,12 +1022,6 @@
       "en": "bacb1def23a40e66",
       "title": {
         "en": "Code and direction review prompts"
-      }
-    },
-    "reconcile-your-mac-disk-to-find-hidden-usage": {
-      "en": "e5a0b7a8a8292da3",
-      "title": {
-        "en": "Mac disk reconciliation for hidden usage"
       }
     },
     "refero-style-prompt-with-a-design-plan-first": {
@@ -1040,12 +1090,6 @@
         "en": "Setup review by Anthropic's model guide"
       }
     },
-    "review-your-setup-with-the-opus-5-5-cost-guide": {
-      "en": "258dc48592e5d1eb",
-      "title": {
-        "en": "Setup review by the Opus 5.5 cost guide"
-      }
-    },
     "route-every-skill-by-situation": {
       "en": "c1658cc9df48bfe1",
       "title": {
@@ -1064,22 +1108,10 @@
         "en": "1:1 on your week from git log and sessions"
       }
     },
-    "run-a-delete-first-pass-when-a-new-model-drops": {
-      "en": "3792621f9a60b519",
-      "title": {
-        "en": "Delete-first prompt for your messiest project"
-      }
-    },
     "run-one-task-across-claude-and-codex-with-herdr": {
       "en": "07bc11d4af9bd978",
       "title": {
         "en": "Herdr: one task across Claude and Codex panes"
-      }
-    },
-    "run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr": {
-      "en": "6aef061e7d43a9e0",
-      "title": {
-        "en": "Herdr overnight: Opus 5.5 builds, Sol reviews"
       }
     },
     "schedule-a-bedtime-report-of-overnight-tasks": {
@@ -1098,12 +1130,6 @@
       "en": "bcd09f7f58c53083",
       "title": {
         "en": "Skill score with yes/no questions"
-      }
-    },
-    "score-sites-on-the-awwwards-sheet-until-7-5": {
-      "en": "f9266845f6b6d60f",
-      "title": {
-        "en": "Awwwards scoring loop"
       }
     },
     "screenshot-every-page-then-rebuild-the-ui": {
@@ -1160,12 +1186,6 @@
         "en": "~/.codex and ~/.claude sorted before cleanup"
       }
     },
-    "split-a-task-across-cli-agents-with-orca": {
-      "en": "46004d7de38a9594",
-      "title": {
-        "en": "Orca: one task split across CLI agents"
-      }
-    },
     "start-a-grok-bot-team-with-six-roles": {
       "en": "aec17e7993600c17",
       "title": {
@@ -1200,18 +1220,6 @@
       "en": "c5485918ffb81fd2",
       "title": {
         "en": "Component stress test in every state"
-      }
-    },
-    "switch-claude-code-to-opus-5-5-with-medium-subagents": {
-      "en": "7e6240883bbf096d",
-      "title": {
-        "en": "Opus 5.5 main model, medium subagents"
-      }
-    },
-    "switch-codex-to-gpt-6-1-sol-with-an-astra-reviewer": {
-      "en": "b09b2018d9b40419",
-      "title": {
-        "en": "Codex: GPT-6.1 Sol main, medium subagents, Astra review"
       }
     },
     "switch-to-sonnet-5-5-with-opus-on-call": {
