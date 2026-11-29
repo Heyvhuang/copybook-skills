@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 23 Nov 2026 · 1.0.11 to 1.0.35
+## Week of 23 Nov 2026 · 1.0.11 to 1.0.36
 
 **Added**
 
@@ -29,6 +29,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 **Retired**
 
 - [/advisor: Opus 5.5 works, Fable on call](https://copybook.page/t/put-fable-on-call-with-advisor)
+- [4 Karpathy-inspired coding principles for CLAUDE.md](https://copybook.page/t/karpathy-coding-principles-for-claude-md)
 - [A designer's landing-page skill](https://copybook.page/t/build-a-landing-page-with-a-designers-skill)
 - [Awwwards scoring loop](https://copybook.page/t/score-sites-on-the-awwwards-sheet-until-7-5)
 - [Camera moves to name in video prompts](https://copybook.page/t/camera-moves-to-name-in-video-prompts)
@@ -49,6 +50,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Opus 5.5 main model, medium subagents](https://copybook.page/t/switch-claude-code-to-opus-5-5-with-medium-subagents)
 - [Orca: one task split across CLI agents](https://copybook.page/t/split-a-task-across-cli-agents-with-orca)
 - [Page design as an image first, in Codex](https://copybook.page/t/have-codex-design-the-page-as-an-image-first)
+- [Plan review: 5 methods in one message](https://copybook.page/t/five-thinking-shortcuts-to-send-after-the-plan)
 - [Rules check for Sol and Luna after Astra cleanup](https://copybook.page/t/check-astra-rule-cleanups-still-work-for-sol-and-luna)
 - [Setup review by the Opus 5.5 cost guide](https://copybook.page/t/review-your-setup-with-the-opus-5-5-cost-guide)
 - [Whole-project audit with ASCII diagrams](https://copybook.page/t/audit-your-messiest-project-on-fable-5-2)

@@ -543,6 +543,26 @@
           }
         }
       ]
+    },
+    {
+      "version": "1.0.36",
+      "date": "2026-11-29",
+      "added": [],
+      "changed": [],
+      "retired": [
+        {
+          "slug": "five-thinking-shortcuts-to-send-after-the-plan",
+          "title": {
+            "en": "Plan review: 5 methods in one message"
+          }
+        },
+        {
+          "slug": "karpathy-coding-principles-for-claude-md",
+          "title": {
+            "en": "4 Karpathy-inspired coding principles for CLAUDE.md"
+          }
+        }
+      ]
     }
   ],
   "tips": {
@@ -798,12 +818,6 @@
         "en": "Blast radius, red team and 3 more prompts"
       }
     },
-    "five-thinking-shortcuts-to-send-after-the-plan": {
-      "en": "d6dc669f3e15aeea",
-      "title": {
-        "en": "Plan review: 5 methods in one message"
-      }
-    },
     "four-ways-to-make-a-code-only-animation": {
       "en": "536b08e933ca8de2",
       "title": {
@@ -868,12 +882,6 @@
       "en": "f930c0371d1c99b7",
       "title": {
         "en": "ub-mode: the Clean Code author's agent rules"
-      }
-    },
-    "karpathy-coding-principles-for-claude-md": {
-      "en": "45b0869e5addaf20",
-      "title": {
-        "en": "4 Karpathy-inspired coding principles for CLAUDE.md"
       }
     },
     "keep-a-handoff-md-while-the-agent-works": {

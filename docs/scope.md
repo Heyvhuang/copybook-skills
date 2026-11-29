@@ -11,6 +11,7 @@ A tip comes into these plugins when its post gives text an agent can carry out: 
 - [Clickable repo map with words vs names](https://copybook.page/t/clickable-repo-map-with-words-vs-names) (retired)
 - [Luna Max as a Codex subagent](https://copybook.page/t/configure-luna-max-as-a-codex-subagent) (retired)
 - [Codex remote workflow from OpenAI's guide](https://copybook.page/t/design-a-codex-remote-workflow-from-openais-guide) (retired)
+- [Plan review: 5 methods in one message](https://copybook.page/t/five-thinking-shortcuts-to-send-after-the-plan) (retired)
 - [Happy-path debt, found and fixed](https://copybook.page/t/fix-happy-path-debt-across-your-app) (retired)
 - [Page design as an image first, in Codex](https://copybook.page/t/have-codex-design-the-page-as-an-image-first) (retired)
 - [awesome-gamedev-agent-skills: 70+ game-dev skills](https://copybook.page/t/install-70-game-dev-skills-before-you-make-a-game) (retired)
@@ -18,6 +19,7 @@ A tip comes into these plugins when its post gives text an agent can carry out: 
 - [OpenAI's Game Studio plugin for Codex](https://copybook.page/t/install-openai-game-studio-plugin-for-codex)
 - [Ponytail 5: reuse what exists before writing](https://copybook.page/t/install-ponytail-so-your-agent-looks-before-it-writes) · Third-party plugin installation.
 - [Interview to 95% confidence before planning](https://copybook.page/t/interview-me-to-95-confidence-before-you-plan) · An open-ended interview intended for a dedicated planning session.
+- [4 Karpathy-inspired coding principles for CLAUDE.md](https://copybook.page/t/karpathy-coding-principles-for-claude-md) (retired)
 - [Fable 5.2 plans, Opus 5.5 or Codex builds](https://copybook.page/t/keep-fable-5-2-on-planning-and-hand-builds-to-opus) (retired)
 - [Fable 5 plans, Codex builds the backend](https://copybook.page/t/keep-fable-on-planning-and-send-backend-to-codex) (retired)
 - [Herdr: Astra coordinating Claude Code workers](https://copybook.page/t/let-codex-astra-run-claude-code-workers-with-herdr) (retired)

@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 127 tips (of the 160 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 125 tips (of the 160 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
 
@@ -92,9 +92,9 @@ copybook ───────────────────
   ···············
 
 › Trim our AGENTS.md
-  Codebase · 1 of 29
-  ···············
-  ·····•········
+  Codebase · 1 of 28
+  ··············
+  ······•·······
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -118,8 +118,8 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 ## What's inside
 
-- **[Codebase](#codebase)** · 29 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 18 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Codebase](#codebase)** · 28 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Review](#review)** · 17 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 30 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
@@ -142,7 +142,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | Tip | Saves |
 | :-- | :-: |
 | **[codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)** `codebase-memory-repo-index`<br>Dozens of grep and read turns per question: the repo as one graph of functions, files and dependencies; dead code found too. | 8.4K |
-| **[4 Karpathy-inspired coding principles for CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/4-karpathy-inspired-principles.md)** `4-karpathy-inspired-principles`<br>The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work. | 6.7K |
 | **[Vibe-coding cleanup: 5 Codex /goal prompts](./plugins/copybook/skills/codebase-tips/references/vibe-coding-cleanup-prompts.md)** `vibe-coding-cleanup-prompts`<br>Half your quota left at reset: dead code, duplicates and unneeded dependencies cut; scheduled tasks and old worktrees sorted. | 3.9K |
 | **[Clickable repo map](./plugins/copybook/skills/codebase-tips/references/clickable-repo-map.md)** `clickable-repo-map`<br>Before you change a repo: click any module for its callers, dependencies, tests and source evidence; a rule keeps it current. | 2.7K |
 | **[Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)** `scope-guard-rules`<br>Asked to change a config, it builds a framework: minimum sufficient change, reuse first, ask before widening, test narrowly. | 2.1K |
@@ -194,7 +193,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Fake busy check from today's git history](./plugins/copybook/skills/review-tips/references/fake-busy-check.md)** `fake-busy-check`<br>A pile of sessions and nothing done: today's merges told apart from busywork, then one sentence on tomorrow's first task. | 394 |
 | **[Nightly routine reviewing the day's pushes](./plugins/copybook/skills/review-tips/references/nightly-push-review-routine.md)** `nightly-push-review-routine`<br>Today's pushes to main, reviewed while you sleep: a draft PR per bug with a test that fails first, in the cloud, laptop closed. | 387 |
 | **[Logging plan and daily fix list](./plugins/copybook/skills/review-tips/references/logging-plan-and-daily-fix-list.md)** `logging-plan-and-daily-fix-list`<br>Broken features, stuck users, slow steps: ranked by users affected, with log lines; the worst one already has a test. | 363 |
-| **[Plan review: 5 methods in one message](./plugins/copybook/skills/review-tips/references/plan-review-5-methods.md)** `plan-review-5-methods`<br>Plan written, no code yet: one message for first principles, adversarial review, ablation, Occam's razor and loose coupling. | 361 |
 | **[Skill score with yes/no questions](./plugins/copybook/skills/review-tips/references/skill-score-by-yes-no-questions.md)** `skill-score-by-yes-no-questions`<br>Did the skill edit help: 10 real tasks, 8 yes/no questions, a blind judge subagent; keep only a fix that raises the score. | 315 |
 | **[3 checks before installing a skill](./plugins/copybook/skills/review-tips/references/3-checks-before-a-skill-install.md)** `3-checks-before-a-skill-install`<br>Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. | 308 |
 | **[1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)** `1-1-on-your-week-from-git-log`<br>Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. | 184 |
