@@ -1,13 +1,13 @@
 # Copybook
 
-<a href="https://copybook.page/t/search-github-first-and-finish-the-whole-job">
+<a href="https://copybook.page/t/two-agents-md-lines-for-vibecoders">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
-    <img alt="Don't write an unfamiliar feature from scratch. Search GitHub for open-source projects, compare their approaches, then start." src=".github/assets/header-light.png" width="830">
+    <img alt="Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout." src=".github/assets/header-light.png" width="830">
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 129 tips (of the 160 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 127 tips (of the 160 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
 
@@ -92,9 +92,9 @@ copybook ───────────────────
   ···············
 
 › Trim our AGENTS.md
-  Codebase · 1 of 30
+  Codebase · 1 of 29
   ···············
-  ······•········
+  ·····•········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -118,13 +118,13 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 ## What's inside
 
-- **[Codebase](#codebase)** · 30 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 29 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 18 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 30 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
-- **[Writing](#writing)** · 5 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
+- **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
 To open Copybook yourself, type `/copybook:copybook` (or `/copybook`). In Codex, type `$copybook`. To browse a topic, use a command such as `/copybook:design-tips`. Add the tip's name to use it.
 
@@ -141,7 +141,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Open-Source Scout and Closer prompts](./plugins/copybook/skills/codebase-tips/references/open-source-scout-and-closer.md)** `open-source-scout-and-closer`<br>Unfamiliar features written from scratch, offers to continue: GitHub searched first, then the whole job done and a plain recap. | 15K |
 | **[codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)** `codebase-memory-repo-index`<br>Dozens of grep and read turns per question: the repo as one graph of functions, files and dependencies; dead code found too. | 8.4K |
 | **[4 Karpathy-inspired coding principles for CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/4-karpathy-inspired-principles.md)** `4-karpathy-inspired-principles`<br>The agent over-designs and edits what it wasn't asked to: think before coding, simplicity first, surgical edits, goal-driven work. | 6.7K |
 | **[Vibe-coding cleanup: 5 Codex /goal prompts](./plugins/copybook/skills/codebase-tips/references/vibe-coding-cleanup-prompts.md)** `vibe-coding-cleanup-prompts`<br>Half your quota left at reset: dead code, duplicates and unneeded dependencies cut; scheduled tasks and old worktrees sorted. | 3.9K |
@@ -339,7 +338,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | :-- | :-: |
 | **[Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](./plugins/copybook/skills/writing-tips/references/orwells-6-writing-rules.md)** `orwells-6-writing-rules`<br>Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | 12K |
 | **[Engineer's task brief from GPT-6 Pro](./plugins/copybook/skills/writing-tips/references/task-brief-from-gpt-6-pro.md)** `task-brief-from-gpt-6-pro`<br>Before a task goes to Codex: GPT-6 Pro finds what you haven't thought through and writes a brief an engineer could take. | 1.5K |
-| **[One line against AI prose](./plugins/copybook/skills/writing-tips/references/one-line-against-ai-prose.md)** `one-line-against-ai-prose`<br>'It's not X, it's Y' is gone and it still reads like AI: Anthropic's Fable 5.1 guide has a more direct one-line prompt. | 558 |
 | **[README rewrite prompt and Impeccable polish](./plugins/copybook/skills/writing-tips/references/readme-rewrite-and-polish.md)** `readme-rewrite-and-polish`<br>Rewrite the whole README for first-time readers when a full rewrite is requested. Single-section edits stay local. | 235 |
 | **[Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)** `content-team-of-9-skill-sets`<br>Making content solo: skills for topics, writing, visuals, video, sound and scheduling, installed and tried on one topic. | 176 |
 

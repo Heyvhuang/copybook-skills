@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 23 Nov 2026 · 1.0.11 to 1.0.34
+## Week of 23 Nov 2026 · 1.0.11 to 1.0.35
 
 **Added**
 
@@ -44,6 +44,8 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Herdr: Astra coordinating Claude Code workers](https://copybook.page/t/let-codex-astra-run-claude-code-workers-with-herdr)
 - [Luna Max as a Codex subagent](https://copybook.page/t/configure-luna-max-as-a-codex-subagent)
 - [Mod request for Claude Code itself](https://copybook.page/t/ask-claude-code-to-build-a-mod-for-itself)
+- [One line against AI prose](https://copybook.page/t/remove-mannered-prose-with-one-line)
+- [Open-Source Scout and Closer prompts](https://copybook.page/t/search-github-first-and-finish-the-whole-job)
 - [Opus 5.5 main model, medium subagents](https://copybook.page/t/switch-claude-code-to-opus-5-5-with-medium-subagents)
 - [Orca: one task split across CLI agents](https://copybook.page/t/split-a-task-across-cli-agents-with-orca)
 - [Page design as an image first, in Codex](https://copybook.page/t/have-codex-design-the-page-as-an-image-first)
@@ -61,7 +63,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Herdr overnight: Opus 5.5 builds, Sol reviews](https://copybook.page/t/run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr)
 - [iOS simulator UI bug check with iPhone Duo](./plugins/copybook/skills/review-tips/references/ios-simulator-ui-bug-check.md)
 - [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
-- [Open-Source Scout and Closer prompts](./plugins/copybook/skills/codebase-tips/references/open-source-scout-and-closer.md)
+- [Open-Source Scout and Closer prompts](https://copybook.page/t/search-github-first-and-finish-the-whole-job)
 - [Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)
 - [Screenshot-first UI rebuild prompt](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)
 - [Tailscale preview links on your phone: a rule](./plugins/copybook/skills/review-tips/references/tailscale-preview-links.md)

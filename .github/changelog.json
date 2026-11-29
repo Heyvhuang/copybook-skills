@@ -523,6 +523,26 @@
           }
         }
       ]
+    },
+    {
+      "version": "1.0.35",
+      "date": "2026-11-29",
+      "added": [],
+      "changed": [],
+      "retired": [
+        {
+          "slug": "remove-mannered-prose-with-one-line",
+          "title": {
+            "en": "One line against AI prose"
+          }
+        },
+        {
+          "slug": "search-github-first-and-finish-the-whole-job",
+          "title": {
+            "en": "Open-Source Scout and Closer prompts"
+          }
+        }
+      ]
     }
   ],
   "tips": {
@@ -1036,12 +1056,6 @@
         "en": "703 Opus 5.5 video prompts, one remade for you"
       }
     },
-    "remove-mannered-prose-with-one-line": {
-      "en": "2091d245e7cc4741",
-      "title": {
-        "en": "One line against AI prose"
-      }
-    },
     "restyle-shadcn-from-a-design-md": {
       "en": "e4b8f7a8023592d6",
       "title": {
@@ -1136,12 +1150,6 @@
       "en": "c2c6f505af2a2153",
       "title": {
         "en": "Screenshot-first UI rebuild prompt"
-      }
-    },
-    "search-github-first-and-finish-the-whole-job": {
-      "en": "2f0f91943cd6b5d5",
-      "title": {
-        "en": "Open-Source Scout and Closer prompts"
       }
     },
     "send-4-subagents-to-break-your-app-before-shipping": {
