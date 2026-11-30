@@ -54,4 +54,4 @@ Your AI-built site is live, and you can't even find it by Googling its name.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/google-search-check-for-a-live-site): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116304148228722833) on 30 Oct 2026, 829 saves as of 6 Nov 2026. For Claude Code.
+From [Copybook](https://copybook.page/t/google-search-check-for-a-live-site): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116304148228722833) on 30 Oct 2026, 822 saves as of 27 Nov 2026. For Claude Code.

@@ -88,4 +88,4 @@ It works the other way around, too: Codex coordinates and Claude Code executes. 
 
 ## Source
 
-From [Copybook](https://copybook.page/t/herdr-app-with-opus-5-5-coordinating-workers): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116575932957762004) on 31 Oct 2026, 1.2K saves as of 7 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/herdr-app-with-opus-5-5-coordinating-workers): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116575932957762004) on 31 Oct 2026, 1.2K saves as of 28 Nov 2026. For Claude Code and Codex.

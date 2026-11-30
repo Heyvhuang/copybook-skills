@@ -38,4 +38,4 @@ Before you log off each day, have Claude Code or Codex check your git history.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/fake-busy-check-from-todays-git-history): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116545745658806490) on 31 Oct 2026, 394 saves as of 7 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/fake-busy-check-from-todays-git-history): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116545745658806490) on 31 Oct 2026, 395 saves as of 28 Nov 2026. For Claude Code and Codex.

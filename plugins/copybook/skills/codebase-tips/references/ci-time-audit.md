@@ -42,4 +42,4 @@ Find out where your CI time goes first, then cut it down one piece at a time.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/audit-where-your-ci-time-goes): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116636332344889391) on 31 Oct 2026, 1.2K saves as of 7 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/audit-where-your-ci-time-goes): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116636332344889391) on 31 Oct 2026, 1.2K saves as of 28 Nov 2026. For Claude Code and Codex.

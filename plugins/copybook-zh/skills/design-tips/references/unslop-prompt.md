@@ -60,4 +60,4 @@ If that's still not enough, install the full skill. It'll even make the before/a
 
 ## Source
 
-From [Copybook](https://copybook.page/t/unslop-prompt-for-pages-that-look-ai-made): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116515537496993856) on 31 Oct 2026, 240 saves as of 7 Nov 2026. For Claude Code.
+From [Copybook](https://copybook.page/t/unslop-prompt-for-pages-that-look-ai-made): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116515537496993856) on 31 Oct 2026, 238 saves as of 28 Nov 2026. For Claude Code.

@@ -47,4 +47,4 @@ Then polish it with a frontend design skill:
 
 ## Source
 
-From [Copybook](https://copybook.page/t/readme-rewrite-prompt-and-impeccable-polish): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116183356496830536) on 30 Oct 2026, 235 saves as of 6 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/readme-rewrite-prompt-and-impeccable-polish): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116183356496830536) on 30 Oct 2026, 237 saves as of 27 Nov 2026. For Claude Code and Codex.

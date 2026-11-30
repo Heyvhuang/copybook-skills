@@ -563,6 +563,20 @@
           }
         }
       ]
+    },
+    {
+      "version": "1.0.38",
+      "date": "2026-11-30",
+      "added": [
+        {
+          "slug": "check-coupling-with-an-axiomatic-design-matrix",
+          "title": {
+            "en": "MIT axiomatic design check for coupled code"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -708,6 +722,12 @@
       "en": "98d6800dcc595559",
       "title": {
         "en": "Pre-launch check: 6 legal traps"
+      }
+    },
+    "check-coupling-with-an-axiomatic-design-matrix": {
+      "en": "031803484df87791",
+      "title": {
+        "en": "MIT axiomatic design check for coupled code"
       }
     },
     "check-whether-your-app-needs-a-cache-queue-or-load-balancer": {
