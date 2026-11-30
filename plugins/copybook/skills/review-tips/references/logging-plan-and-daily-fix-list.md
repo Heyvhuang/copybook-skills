@@ -22,6 +22,12 @@ The user chose this tip. The steps above are written for a person; do them for t
 Help me plan logging for this app so we can fully replay one user's experience: what they did, the key steps inside the app, and what they saw in the end. Give every session an ID, and never log passwords, tokens or personal data. Store the logs where an agent running on a daily schedule can read them. Show me the plan first, and don't write any code until I approve it.
 ```
 
+Copybook’s notes for the agent:
+Show me the plan as a short list: what each log line records, where it is stored, what is never logged, and one example of what a replayed session will look like.
+I'll approve it or name one thing to change. Change only that, then show the plan again.
+Leave a short note in docs/logging.md: what is logged, where, what is never logged, and what I left out and why.
+Give every log line a timestamp, and say in the note where a daily reader should keep the time of the last line it read.
+
 ## Step 2: run once a day
 
 ```text

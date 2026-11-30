@@ -28,6 +28,11 @@ Run an eval on [skill name], then improve it:
 6. Save the new version as a new file. At the end, give me the before-and-after scores and the lines you changed.
 ```
 
+Copybook’s notes for the agent:
+Show me the scores as a table, one row per question, before and after, with the task that changed most quoted under it.
+Never overwrite the original skill. Ask before running any step a task would post or pay for.
+Leave a short note in evals/README.md: the questions, my grades, how often the judge agreed with me, and the questions still failing. The next round starts from the lowest one.
+
 ## Background
 
 Mike Taylor, head of evals at Every and author of O'Reilly's book on prompt engineering, says that if you can use scores to improve your own prompts and skills, you're already in the top 5% of AI users.

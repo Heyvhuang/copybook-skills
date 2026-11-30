@@ -31,6 +31,11 @@ For every item, quote my words or the commit, and say what I'd no longer have to
 Show me the list and the project instructions first. Don't change anything yet.
 ```
 
+Copybook’s notes for the agent:
+Show the project instructions first as the exact text to paste, then the list under it with counts and quotes.
+If I name one instruction that's wrong, change only that and show the text again.
+Never put a secret, token or customer name from the sessions into the instructions.
+
 ## Background
 
 Anthropic shared its full guide to Claude Code Projects, and every Pro and Max user on the waitlist got in the same day. You can have Opus 5.5 follow it to go through your recent sessions and turn the background you re-explain every time you start a new session into a set of project instructions.

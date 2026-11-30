@@ -31,6 +31,12 @@ For each issue, quote the line, explain what could go wrong, and suggest the sma
 Show me the recommendations first. Don't change anything yet.
 ```
 
+Copybook’s notes for the agent:
+Rank the issues by the harm they could do, grouped by task, each with its quoted line and the smallest change.
+When I pick fixes, change one task at a time and show me its next run, or a dry run if it posts or spends money.
+Ask before changing anything that posts, spends money or runs on a server. Say which tasks you couldn't see.
+Leave a short note in the project's brief, or in docs/scheduled-agents.md if there is none: each task, its fixes, what is still open, and what I left as is and why. The next review starts from the open ones.
+
 ## Background
 
 Anthropic just published an official full guide to scheduled agents. It calls out a common mistake: telling the agent to read "the last 24 hours." You can ask Opus 5.5 to use it to review the scheduled tasks you have running.

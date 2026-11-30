@@ -28,6 +28,11 @@ Add sound to this video. You can't hear, so measure every step and don't go by f
 6. Use ffmpeg to grab one frame before and after every cue from the exported MP4, and plot a waveform to compare. Then pick 5 timestamps for me to check with headphones. Don't tell me it sounds good.
 ```
 
+Copybook’s notes for the agent:
+Show me the waveform plot with every cue marked, the loudness numbers from the exported MP4, and the 5 timestamps, each with what I should hear there.
+When I name one cue that's off, change only that one, export again, and give me its timestamp to check again.
+Say which cues you couldn't put on a beat, and list the source and license of every file you used.
+
 ## Background
 
 If you still think Opus 5.5's motion videos sound like cheap electronic beeps, try this prompt.

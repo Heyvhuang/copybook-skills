@@ -38,6 +38,11 @@ The user chose this tip. The steps above are written for a person; do them for t
 </prompt>
 ```
 
+Copybook’s notes for the agent:
+Ignore the model named in the role: whichever model you are, do the same job.
+Ask before signing up for anything, paying, or contacting anyone.
+When I reply about one idea, research only that one further and send it again in the same format.
+
 ## Background
 
 Send this to Claude Fable 5.2 before bed. Answer its 4 questions, approve the plan, go to sleep, and let it spend the night digging up startup ideas you can start building right away.

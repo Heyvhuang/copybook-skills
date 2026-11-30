@@ -33,6 +33,11 @@ First decide whether something needs to stay, then consider simplifying it. Disc
 For now, return the list only. Do not edit files. After I choose the items to proceed with, make only those changes in a separate worktree. Preserve security and compatibility requirements, verify the relevant tests and key user flows, and report anything still unverified. If nothing is worth changing, say so.
 ```
 
+Copybook’s notes for the agent:
+Show the list as one numbered table: location, change, evidence, what we'd lose, and how to verify it.
+After the changes, give me one line per item: done and how it was verified, or still unverified.
+Leave a short note in the project's brief, or in docs/first-principles.md if there is none: items changed, items I declined with my reason, and assumptions still untested. The next review skips the declined ones.
+
 ## Prompt: direction review
 
 ```text

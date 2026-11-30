@@ -42,6 +42,12 @@ if the audit shows the documented design system is itself the problem, revise th
 deliver a report ranked by impact: the taste baseline you derived, what you improved and why, L2 evidence, L3 proposals, and a correctness table (page, viewport, issue, severity, status).
 ```
 
+Copybook’s notes for the agent:
+Open the report with screenshots: each L2 change as a before-and-after pair at the width it was found, then the correctness table. Put tests and build in one line under them.
+I'll accept or name one change that's off. Redo or revert only that commit, then show the same screenshot again.
+Ask before any L3 change and before deleting a page or feature. Say which paths and widths you couldn't check.
+Leave a short note in the project's brief, or in docs/ui-audit.md if there is none: the taste baseline, changes I accepted, rows still open, and what I called intended with my reason. The next audit starts from the open rows.
+
 ## Background
 
 A full UI/UX audit, with the model acting as a senior designer with real authority. It derives a taste baseline first, fixes correctness issues unconditionally, uses taste to find what works but feels cheap, and only proposes the biggest changes.

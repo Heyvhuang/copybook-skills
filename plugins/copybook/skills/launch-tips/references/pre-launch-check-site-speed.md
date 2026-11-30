@@ -55,6 +55,11 @@ Send this whole post to Claude Code. If you need to, add this line at the end ðŸ
 "Send one subagent per group to check it without editing anything, and note which file each issue is in and which page it affects. Run the database subagent at high effort. Before changing anything, run a production build (next build && next start in Next.js) or use a preview link, then run Lighthouse three times in mobile mode on the homepage and the two or three slowest pages and note the median. Then fix everything yourself from their lists, measure again the same way, and give me the before-and-after numbers. Don't remove features to gain speed. Ask me before removing dependencies, changing the deploy region or changing the database."
 ```
 
+Copybookâ€™s notes for the agent:
+Show the medians as one table: page, LCP, CLS and total blocking time, before and after, then the fixes with the file each one touched.
+Say which items didn't apply to this stack and which you couldn't measure.
+Leave a short note in the project's brief, or in docs/speed.md if there is none: the medians, the fixes made, and the items I declined with my reason. The next check measures the same pages the same way.
+
 ## Background
 
 Before you ship a vibe-coded site, have Opus 5.5 send out 4 subagents to check these 20 things that slow it down, then fix them all in one pass.

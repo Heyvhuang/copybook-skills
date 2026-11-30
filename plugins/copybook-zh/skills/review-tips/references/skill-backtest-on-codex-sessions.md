@@ -47,6 +47,11 @@ finally, based on how fast new sessions accumulate, suggest a weekly or biweekly
 every scheduled review outputs a dry run only. no auto-modifying the skill without confirmation.
 ```
 
+Copybook’s notes for the agent:
+Show the dry run as one table: keep, modify, add or remove, each row with its session and that session's date, then the diff.
+If I name one row that's wrong, change or drop only that row and show the diff again.
+Leave a short note beside the skill, in its folder as backtest.md: rows I accepted, and rows I declined with my reason. Each scheduled review reads it first and skips the declined rows.
+
 ## Background
 
 Take a skill or automation workflow you already wrote, throw it back at Codex, and have it run a backtest against your past sessions. It rewrites the skill into how you actually work.

@@ -26,6 +26,12 @@ I want to build ___. No advice yet:
 4. Once I settle on a direction, first make the strongest case for it like a top VC would, then tell me where it will die. Finally, list 3 questions I should take to real customers.
 ```
 
+Copybook’s notes for the agent:
+Show me the top lines of both files and the answers to step 3 on one screen, each claim with its source.
+Say which competitors or review sites you couldn't read, and how many reviews you actually read.
+Ask before signing up for anything, paying or contacting anyone.
+Leave a short note in market/notes.md: the direction I chose, the three questions for customers, and the assumptions still open. A later read starts from the open ones.
+
 ## Background
 
 Opus 5.5 can give you a 10-year veteran's market read, as long as you let it read the market first.

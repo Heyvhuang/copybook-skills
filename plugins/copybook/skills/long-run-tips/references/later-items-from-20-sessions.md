@@ -31,6 +31,11 @@ For each one, quote my exact words, say which session and which file it was in, 
 Show me the list first. For each one I pick, give me a new-session card I can start with one click.
 ```
 
+Copybook’s notes for the agent:
+Show the list on one screen, ranked, each with the quote, the session's date and the file.
+Say how many sessions you searched and which ones you couldn't open.
+Leave a short note in docs/later.md: items started, items crossed off as done, and items I dropped with my reason. The next run skips those.
+
 ## Background
 
 Anthropic just shipped a big update to the Claude Code desktop app and updated its full getting-started guide. You can ask Opus 5.5 to use it to go through your past sessions, find everything you said you'd "get to later" and then forgot, and start the ones you pick as new sessions.

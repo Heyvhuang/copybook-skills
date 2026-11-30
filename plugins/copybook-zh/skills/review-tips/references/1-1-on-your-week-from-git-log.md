@@ -31,6 +31,10 @@ Give it to me in this structure:
 5. 3 commitments for the next two weeks: concrete changes I can check against git log in two weeks.
 ```
 
+Copybook’s notes for the agent:
+Read only, except one file: save the 3 commitments word for word, with today's date, at the top of docs/one-on-one.md.
+If that file already holds an earlier week's commitments, open with each one checked against this week's commits: kept, partly kept or not kept, with the evidence.
+
 ## Background
 
 This weekend, have Fable 5.2 dig through your week of sessions and commits and run a 1:1 on you that's harsher than any real boss.

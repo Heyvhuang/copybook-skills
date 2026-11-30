@@ -53,6 +53,11 @@ Before every launch, run the app locally or in a test environment and have each 
 For every issue, write the steps to reproduce, a screenshot and the fix. Combine them, rank them by severity and hand them to the main session to fix. Mark anything you can't test as "untested" with the reason. Show me the files you'll create first, and don't write them until I confirm."
 ```
 
+Copybook’s notes for the agent:
+Show the ranked issues as one list, each with its screenshot and steps, and the untested ones in their own group with the reason.
+When the main session fixes one, run that question's test again and show the same steps passing.
+Leave a short note in the project's brief, or in docs/break-tests.md if there is none: questions that failed and were fixed, still open, and untested with the reason. The next launch starts from the open and untested ones.
+
 ## Background
 
 Before you ship, have Opus 5.5 send out 4 subagents whose only job is to break your app, and split 16 questions between them: security, data, flows and environment.

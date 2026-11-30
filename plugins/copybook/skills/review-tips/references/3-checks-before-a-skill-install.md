@@ -24,6 +24,10 @@ The user chose this tip. The steps above are written for a person; do them for t
 3. permissions: does it need file system access? shell? why?
 ```
 
+Copybook’s notes for the agent:
+Give me one line per check: pass, flag or can't tell, with the file and line for each flag. Then one sentence: install, install with changes, or don't.
+Don't run the skill or any of its scripts while checking. Say which files you couldn't read.
+
 ## Check: skill scan script
 
 ```bash

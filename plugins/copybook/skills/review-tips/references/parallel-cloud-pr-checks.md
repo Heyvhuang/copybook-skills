@@ -29,6 +29,9 @@ Cloud check for PR #<N> at head <SHA>. Run this repo's gate on that exact commit
 6. Post exactly one comment on PR #<N>, with the GitHub tools or gh api (gh pr and gh issue commands are refused in a cloud session). First line: "Cloud check (#<N> on <SHA>, main <the origin/main commit>): PASS" or the same line ending in FAIL. PASS only when every step ran and passed. Then one row per step with its result and time, the gate's exit code, and the first 60 lines of output from any failing step.
 ```
 
+Copybook’s notes for the agent:
+After step 2, look for a Cloud check comment on PR #<N> whose first line names this head and this main commit and ends in PASS. If there is one, post nothing, say so, and stop.
+
 ## Start command
 
 ```bash

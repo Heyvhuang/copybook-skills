@@ -29,6 +29,11 @@ Set up a subagent that only builds weekly calendars:
 Show me the contents of the files you'll create or change, then explain the whole flow in words a 10-year-old could follow. Don't write anything until I confirm.
 ```
 
+Copybook’s notes for the agent:
+Once it's set up, build this week's calendar and show it to me opened in a browser, with the 3-line report under it.
+If I name one thing that's off, change only that, save the correction to its memory, and show the calendar again.
+Say which session logs you skipped or couldn't read, and how many sessions the week holds. Never copy a secret or token from a log into the calendar.
+
 ## Background
 
 A week of Claude Code sessions is too much to remember. Every weekend, have Opus 5.5 vibe-code a quick weekly calendar from your local session logs.

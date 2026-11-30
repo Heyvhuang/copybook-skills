@@ -25,6 +25,11 @@ Read these two docs, then read my AGENTS.md (and CLAUDE.md, if the project has o
 Have three subagents each write one version, each more aggressive than the last. This step is proposals only, so don't change any files. For each version, list what was deleted, where things moved, and the main file's line count and size in KiB before and after. Don't lose a single useful rule. Show me the three versions side by side first, I'll pick one, and then open a PR.
 ```
 
+Copybook’s notes for the agent:
+In the side-by-side view, mark every rule a version drops, so I can see what goes before I pick.
+After I pick, open the PR with that version only, and list in its description each rule that moved and where it went.
+Ask before dropping a rule about safety, secrets or anything the project says it requires. If I name one rule that's wrong in the result, fix only that and show the diff again.
+
 ## Background
 
 Claude Code's docs say to keep each AGENTS.md under 200 lines, since the longer it gets, the less Claude follows it. Codex reads 32 KiB at most by default and skips anything past that.

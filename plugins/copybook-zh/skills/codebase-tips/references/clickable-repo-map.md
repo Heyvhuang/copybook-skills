@@ -126,6 +126,10 @@ Finally, show:
 - the complete diff
 ```
 
+Copybook’s notes for the agent:
+Open codemap.html for me in a browser and show it as a screenshot, with one module clicked.
+If I name one module or flow that's wrong, fix only that, in all three files together, then show the same view again.
+
 ## AGENTS.md rule
 
 ```markdown

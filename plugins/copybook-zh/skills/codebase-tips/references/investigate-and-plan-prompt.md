@@ -74,6 +74,10 @@ Run the tests you promised in Assumptions and paste the output. List every file 
 Change only what the plan names. A drive-by refactor is work I didn't order. Code without evidence is a claim, not a deliverable.
 ```
 
+Copybook’s notes for the agent:
+After proving it worked, also show me what a person meets: the screen, the output or the response, not only the test output.
+If I name one thing that's off, fix only that and prove it again the same way.
+
 ## Background
 
 This prompt makes Codex work like a contractor who pays for rework. It investigates the repository before asking anything, restates the task, lists only load-bearing assumptions, writes a plan and stops. Small, obvious changes skip the process. Risky ones, like auth, money, migrations or deletions, get the full process.

@@ -30,6 +30,11 @@ read through this project's agent config. that includes mcp settings, skills, pl
 trace each one: pass or fail, the exact file or entry, and the one thing to change. if you can't find it, say you can't find it. don't make it up.
 ```
 
+Copybook’s notes for the agent:
+Show the five results as one table: the rule, pass or fail, the file or entry, and the one change.
+When I pick changes, make one at a time, then check that rule again and show me its row again.
+Ask before removing any tool, skill or hook. Say which rules you couldn't check, such as the tool order without two starts.
+
 ## Background
 
 OpenAI published the five rules that keep their own agent harness cheap:

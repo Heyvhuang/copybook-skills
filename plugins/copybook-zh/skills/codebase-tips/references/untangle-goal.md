@@ -24,6 +24,12 @@ The user chose this tip. The steps above are written for a person; do them for t
 Then, on a new branch, untangle them starting with the worst. After each one, run the tests and the build (if there are no tests, at least make sure the build passes), and if anything fails, roll that one back. Don't push, and don't merge. At the end, give me one comparison image: before on the left, after on the right.
 ```
 
+Copybook’s notes for the agent:
+Show me the wiring diagram page and the before-and-after image, with each knot marked fixed, rolled back or skipped. Put tests and build in one line under them.
+I'll accept or name one knot that's off. Redo only that one, then show the same part of the diagram again.
+Ask before touching a public interface, stored data or anything outside this repo. Say which knots you couldn't check.
+Leave a short note in the project's brief, or in docs/knots.md if there is none: the knots fixed, the ones rolled back and why, the ones I left out. Next run starts from the rolled-back ones.
+
 ## Background
 
 Completely untangle the spaghetti code months of vibe coding left behind.

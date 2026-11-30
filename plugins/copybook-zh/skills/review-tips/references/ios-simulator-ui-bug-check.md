@@ -26,6 +26,12 @@ For each issue, take a screenshot, explain what the user would see, and suggest 
 Show me the recommendations first. Don't modify anything yet.
 ```
 
+Copybook’s notes for the agent:
+Rank the issues by what a user meets first, each with its screenshot, the screen and the smallest change.
+When I pick issues to fix, fix one at a time, run that screen again in the simulator, and show me the same screenshot after the change.
+Say which screens you couldn't reach and why.
+Leave a short note in the project's brief, or in docs/ios-review.md if there is none: issues fixed, still open, and left out with my reason. Next run starts from the open ones.
+
 ## Background
 
 Anthropic just published [a guide to the iOS simulator in Claude Code](https://code.claude.com/docs/en/desktop-ios-simulator). You can ask Claude to use it to tap through your whole app in the simulator and find the UI and interaction bugs.

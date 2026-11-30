@@ -28,6 +28,10 @@ Once you have enough information, write a task brief I can send directly to that
 Make the brief understandable without reading our conversation. Leave implementation details to the engineer’s judgment. Don’t prescribe every step or expand the scope. At the end, output only the task brief.
 ```
 
+Copybook’s notes for the agent:
+Ask one question at a time, the one that changes the brief most first, and stop asking once the brief can stand on its own.
+Before you write the brief, show me in a few lines what you assumed and what is still open. If I correct one, change only that.
+
 ## Background
 
 Before you start coding, have GPT-6 Pro point out what you haven't thought through. Don't ask Pro to "optimize my prompt". Ask it to "write a task brief I can hand directly to an engineer".

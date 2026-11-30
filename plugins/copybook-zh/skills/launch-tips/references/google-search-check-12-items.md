@@ -43,6 +43,11 @@ Send this whole post to Claude Code and add this line at the end 👇
 "Send one subagent per group to check without editing anything, and list the URLs with problems and the files behind them. Then fix everything yourself from their lists in one pass. Before changing anything, curl every main page and note its title and how its body text starts. Curl them again when you're done and show me the before and after. Skip anything that doesn't apply, and at the end tell me which ones I have to log in to Search Console to confirm."
 ```
 
+Copybook’s notes for the agent:
+Show the before and after as one table: URL, status code, title and how the body text starts, each before and after.
+Ask before changing how pages are rendered, or before a redirect that moves a URL people already link to.
+Leave a short note in the project's brief, or in docs/search-check.md if there is none: what was fixed, what didn't apply and why, and what waits on Search Console. The next check starts from what waits.
+
 ## Background
 
 Your AI-built site is live, and you can't even find it by Googling its name.

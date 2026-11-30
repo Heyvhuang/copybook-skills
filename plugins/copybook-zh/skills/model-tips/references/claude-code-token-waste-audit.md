@@ -75,6 +75,11 @@ These make the next request re-read the whole session uncached: switching /model
 Back up every file before touching it. Apply nothing until I approve.
 ```
 
+Copybook’s notes for the agent:
+Put the baseline and the ranked changes on one screen as two tables.
+After I approve, apply one change at a time, then show the same baseline row again.
+Leave a short note in the project's brief, or in docs/token-audit.md if there is none: the baseline, changes applied, and changes I declined with my reason. The next audit compares against this baseline.
+
 ## Background
 
 This Claude Code prompt is a token auditor for Opus 5.5. It looks for what in your setup still wastes tokens on every turn. The goal is the lowest cost per finished task, and the agent must stay as thorough as it is now.

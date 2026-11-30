@@ -34,6 +34,10 @@ Never delete, change, or skip existing tests. Push only to claude/ branches. Don
 Finish with a handoff note: the commits you checked, the PRs you opened, and anything that looked like a bug but couldn't be proven.
 ```
 
+Copybook’s notes for the agent:
+When you save the prompt, change "in the last 24 hours" to "since the commit named in .nightly-bookmark on the claude/nightly-bookmark branch (the last 24 hours if there is none)".
+Also add "After the handoff note, write the newest commit you checked to .nightly-bookmark and push it to claude/nightly-bookmark." Save everything else word for word.
+
 ## Background
 
 Opus 5.5 is really good at automation, so before you go to bed, put it on the night shift too.

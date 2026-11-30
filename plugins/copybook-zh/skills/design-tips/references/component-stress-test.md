@@ -68,6 +68,12 @@ DONE WHEN:
 Every applicable state has been rendered, every confirmed problem has been fixed and retested, the existing tests pass, and the build succeeds.
 ```
 
+Copybook’s notes for the agent:
+Show me the test page as screenshots at 320px and full width, then the before-and-after pair for each fix. Put tests and build in one line under them.
+I'll accept or name one thing that's off. Fix only that, then show the same state again.
+Say which states you couldn't render. Ask before deleting the test page.
+Leave a short note in the project's brief, or in docs/states.md if there is none: the component, the states I accepted, the states still open, the states left out and why. Rewrite it each run, and next time start from the open states.
+
 ## Background
 
 Before you ship, use `/goal` to stress-test your app's most important component in every state that matters. A component working with sample data only proves that the sample didn't break it. What happens with no data? Does a long title push the button off a phone screen? When the API fails, does the user still have a next step?

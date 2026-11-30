@@ -31,6 +31,11 @@ For each idea, give it a name, quote my words, and write a few 'What it should s
 Show me the ideas first. Don't build anything until I pick.
 ```
 
+Copybook’s notes for the agent:
+Show the ideas as one ranked list on one screen, each with its count and one quote.
+When I pick one, build only that and show it running. If I name one thing that's off, change only that.
+Leave a short note in docs/mod-ideas.md: ideas built, and ideas I passed on with my reason. The next run skips those.
+
 ## Background
 
 Have Opus 5.5 go through your last 20 Claude Code sessions, and it can tell you **which mod you most need** to build for yourself.

@@ -24,6 +24,11 @@ Create static UI mockups for [page or feature]. First, read [requirements files 
 Use my project’s content and functionality, and make the primary actions and feedback clear. Alongside the default view, use separate artboards for any loading, empty, error, and success states relevant to this feature. Show me the design first. Don’t modify the application code yet.
 ```
 
+Copybook’s notes for the agent:
+Show me each artboard as a screenshot labeled with its state, side by side.
+I'll accept or name one thing that's off on one artboard. Change only that, then show the same artboard again.
+Say which states you left out as not relevant to this feature, and why.
+
 ## Background
 
 Claude Design already has a strong eye for design. Now that it's built into Claude Code, I think this is going to be huge for frontend work. You can discuss a feature, have Claude Design create the UI mockups, and refine them all in the same development conversation.

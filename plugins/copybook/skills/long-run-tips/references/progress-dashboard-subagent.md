@@ -29,6 +29,11 @@ Set up a subagent that only builds progress dashboards:
 Show me the contents of the files you'll create or change, then explain the whole flow in words a 10-year-old could follow. Don't write anything until I confirm.
 ```
 
+Copybook’s notes for the agent:
+Once it's set up, run it on a small made-up task and show me the dashboard it builds, opened in a browser.
+If I name one thing that's off, change only that, save the correction to its memory, and show the dashboard again.
+Say where each file was written and how to turn the rule off.
+
 ## Background
 
 Every time you let Fable 5.2 run a long task on its own, have it vibe-code a quick HTML dashboard first.

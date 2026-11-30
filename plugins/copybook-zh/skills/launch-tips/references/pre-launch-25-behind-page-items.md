@@ -62,6 +62,11 @@ Send this whole post to Claude Code. If you need to, add this line at the end ðŸ
 "Send one subagent per group to check it without editing anything, and note which file or dashboard each issue is in. Run the keys and payments subagents at high effort. When you find a secret, report only where it is and never paste its value. Then fix everything yourself from their lists, so no two agents edit the same file. For things I have to do in a dashboard, like rotating keys, turning on two-factor auth or setting spending caps, give me the steps and I'll do them. For things only I know, like what the caps should be or how many AI calls per day to allow, ask me first and don't make them up. Don't rewrite git history, don't touch the production database, and only test payments in test mode. Show me the list of issues first, don't change anything until I confirm, and when you're done, tell me what you changed and what's left for me to do."
 ```
 
+Copybookâ€™s notes for the agent:
+Show the results as one table: group, item, where it is, and fixed or waiting on me. The dashboard steps I have to do go in their own list under it.
+Say which items you couldn't check from the code.
+Leave a short note in the project's brief, or in docs/launch-checks.md if there is none: items fixed, items waiting on me, and items I declined with my reason. The next check starts from the waiting ones.
+
 ## Background
 
 Part 2: before you ship a vibe-coded site, have Opus 5.5 send out 5 subagents to check these 25 things behind the pages, then fix them all in one pass.

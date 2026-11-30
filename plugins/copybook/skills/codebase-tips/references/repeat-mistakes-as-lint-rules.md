@@ -26,6 +26,11 @@ Go through the corrections in AGENTS.md or CLAUDE.md and the last 50 commits in 
 Finally, add a line to AGENTS.md or CLAUDE.md (whichever the project uses): after writing code, run lint and switch to the helper the error points to. If the project has no lint tool, tell me first. Show me the list first, with where each pattern came from and how many current violations it has. Change nothing until I confirm.
 ```
 
+Copybook’s notes for the agent:
+Show the list as one table: the pattern, where it came from, current violations, the helper and the rule.
+After I confirm, do one pattern at a time: show the new rule's error on one old line, then lint and tests in one line after the replacement.
+Leave a short note in the project's brief, or in docs/lint-rules.md if there is none: each rule and why, and patterns I declined with my reason. The next run skips those.
+
 ## Check: pre-commit hook
 
 ```bash

@@ -52,6 +52,11 @@ Before launch
 - Delete all placeholder text
 ```
 
+Copybook’s notes for the agent:
+Show me screenshots of the main pages at desktop and phone width, before and after, with the 20 items marked done, not applicable or open under them. Put the build in one line under them.
+I'll accept or name one thing that's off. Fix only that, then show the same screenshot again.
+Ask before deleting a page, a feature or any text that isn't a placeholder.
+
 ## Line to add at the end
 
 ```text

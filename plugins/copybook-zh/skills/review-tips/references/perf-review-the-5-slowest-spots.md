@@ -31,6 +31,11 @@ Do a performance review of this project:
 Give me the report first. Don't change anything.
 ```
 
+Copybook’s notes for the agent:
+Show the report as a table, slowest first, with the profile's numbers and how you ran it, so the same run can be repeated.
+When I pick a spot, change only that one, profile again the same way, and show me the time before and after. Put tests and build in one line under it.
+Leave a short note in the project's brief, or in docs/performance.md if there is none: spots fixed with their measured speedup, still open, and left out with my reason. The next review starts from the open ones.
+
 ## Background
 
 Tell Claude Code to "make it faster" and it'll probably add a cache. People who actually do perf work name the exact structure they want instead.

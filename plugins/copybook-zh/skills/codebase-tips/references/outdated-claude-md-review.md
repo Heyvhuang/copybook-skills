@@ -24,6 +24,11 @@ Read this paper and review my project's CLAUDE.md and AGENTS.md against the exis
 For each issue, quote the original instruction, explain its potential impact, and suggest the smallest change needed. List any proposals involving safety, permission boundaries, or reduced verification separately for me to decide. Show me the recommendations first. Don't modify anything yet.
 ```
 
+Copybook’s notes for the agent:
+Show the issues as one table: the quoted rule, where the code does otherwise, the impact, and the smallest change.
+When I pick changes, make one at a time and show me the diff of the instruction file.
+Leave a short note in the project's brief, or in docs/instructions-review.md if there is none: rules changed, and rules I kept on purpose with my reason. The next review skips those.
+
 ## Global CLAUDE.md rule
 
 ```text

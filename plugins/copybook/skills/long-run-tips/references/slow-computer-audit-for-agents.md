@@ -83,6 +83,10 @@ Do not disable FileVault, BitLocker, firewalls, Defender, or other system securi
 After I approve the plan, handle one group at a time and remeasure after each. Once done, reboot, wait 5-10 minutes, and measure again. Use the computer normally for a day, then repeat the audit. Show the before / after results and flag any processes or services that returned.
 ```
 
+Copybook’s notes for the agent:
+Show the dry run as one table on one screen, biggest expected gain first, with the before numbers each row rests on.
+Save the before and after numbers in a file in your home folder, such as agent-perf-audit.md, so the next audit compares against them and flags what came back.
+
 ## Background
 
 I kept more sessions and subagents running at once. My Mac bogged down. It's an M1 Max with 64GB of unified memory. Lower-memory machines will hit memory pressure and swap sooner under the same load.

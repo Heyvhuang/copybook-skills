@@ -37,6 +37,10 @@ Report first. Change nothing until I approve.
 4. Stop. Run only the numbers I approve, then show before and after.
 ```
 
+Copybook’s notes for the agent:
+Say which items you couldn't size because they needed a permission prompt.
+Leave the sizes in ~/disk-report/codex-claude.md, rewritten each run, so the next audit shows what grew.
+
 ## Background
 
 Before you clean up ~/.codex, have Codex sort out what's safe to delete and what would take your chat history with it.

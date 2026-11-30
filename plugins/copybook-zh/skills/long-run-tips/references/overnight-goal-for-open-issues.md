@@ -35,6 +35,11 @@ At the end, give me a one-page Overnight Review board in HTML, with the total an
 → Waiting on my call, with your recommendation
 ```
 
+Copybook’s notes for the agent:
+In the morning, open the board for me in a browser, with tests and build for each worktree in one line on its card.
+When I make a call on a card, carry only that card to its next level and show me the same card again.
+Leave a short note in the project's brief, or in docs/overnight.md if there is none: each card's level, what is stuck, what waits on me, and what I closed. The next night starts from the stuck and waiting cards.
+
 ## Background
 
 Send this to Claude Code or Codex before bed.

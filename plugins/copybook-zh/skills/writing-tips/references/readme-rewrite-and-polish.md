@@ -22,6 +22,10 @@ End with the install steps, and put the requirements in a table.
 Move all version history into CHANGELOG.md.
 ```
 
+Copybook’s notes for the agent:
+Show me the new README's first screen as it renders on GitHub, and list what moved to CHANGELOG.md.
+Keep every install step and requirement that is still true; ask before dropping one. If I name one part that's off, change only that and show it again.
+
 ### Install command
 
 ```bash

@@ -30,6 +30,11 @@ After cleanup, reread my current task. Focus on three things: the final outcome,
 Choose the implementation yourself. When finished, show the diff and run the project's existing checks. If anything is unclear, ask. Don't guess.
 ```
 
+Copybook’s notes for the agent:
+Group the KEEP / REMOVE list by where each item lives, so I can approve a group at once.
+Say which configuration you couldn't read, such as settings outside this workspace.
+Leave a short note in the project's brief, or in docs/workspace-audit.md if there is none: what was removed, what I kept against your advice and why. The next audit skips what I kept.
+
 ## Background
 
 Codex can feel worse over time. I check the workspace before blaming the model. I don't wipe everything: I keep the skills, MCPs and AGENTS.md rules the project uses, then remove most of the rest.

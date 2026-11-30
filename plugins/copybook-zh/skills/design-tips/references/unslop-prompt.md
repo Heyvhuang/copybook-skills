@@ -41,6 +41,11 @@ Signature: one small detail only this product would have
 4. Check: swap in another company's product name. If the page still makes sense, it isn't distinctive enough yet. Push World and Signature further.
 ```
 
+Copybook’s notes for the agent:
+After each pass, show me a screenshot of the same part of the page at desktop and phone width, before and after.
+I'll accept or name one thing that's off. Fix only that, then show the same screenshot again.
+At the end, say which signs from the audit you left in place and why.
+
 ## Install command
 
 ```bash

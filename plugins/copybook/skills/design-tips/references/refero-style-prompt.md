@@ -35,6 +35,11 @@ Redo it if the same plan would work unchanged for another startup.
 After I approve it, save the final plan to DESIGN.md, then implement it. When finished, capture desktop and mobile screenshots. Check color, typography, spacing, and layout against DESIGN.md.
 ```
 
+Copybook’s notes for the agent:
+Show me the desktop and phone screenshots beside the reference, each check against DESIGN.md marked as matching or off.
+I'll accept or name one thing that's off. Fix only that, then show the same screenshot again.
+Ask before adding a font, package or service that costs money or needs an account.
+
 ## Background
 
 2,000+ complete design systems for Claude Code and Codex, all in one site: [Refero Styles](https://styles.refero.design). Open one and you get:

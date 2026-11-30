@@ -22,6 +22,10 @@ The user chose this tip. The steps above are written for a person; do them for t
 Treat the repo as read-only. Pick the feature with the most states and draw every state and transition it has, from the UI to the server, as a single HTML page that fits on one screen. Mark the transitions that shouldn't happen in red and number them. Underneath, list the file, the line and why each one is wrong. For any you can reproduce, write a small script and run it.
 ```
 
+Copybook’s notes for the agent:
+Open the chart in a browser and show it to me as a screenshot, with each reproduction script's output under it.
+Say which transitions you couldn't reproduce, and which states you inferred without finding them in the code.
+
 ## /goal prompt
 
 ```text

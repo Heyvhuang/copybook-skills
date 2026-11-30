@@ -30,6 +30,11 @@ Check this repo against these six common scaling fixes:
 Start from the code, and only ask me what it can't tell you, like our traffic numbers or which host we're on. For each one, tell me whether we need it today and show the file or query that proves it. If our host already handles one of these, say so and skip it. For the ones we need, give the smallest fix and a rough monthly cost on our current host. Rank them by which part of the app would break first if traffic spiked. For the ones we don't need yet, one line is enough. Don't change any code.
 ```
 
+Copybook’s notes for the agent:
+Show the six as one table: needed today or not, the file or query that proves it, the smallest fix and its monthly cost.
+Say which numbers are guesses, such as traffic or host prices, and what would change the ranking.
+When I pick a fix, make only that one on a new branch, run the tests and build, and show me the diff. Ask before anything that changes the hosting or its bill.
+
 ## Background
 
 Does your app actually need a cache, a queue or a load balancer yet?

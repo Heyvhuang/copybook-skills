@@ -26,6 +26,12 @@ Audit this repo's CI:
 Give me the report first. Don't change anything.
 ```
 
+Copybook’s notes for the agent:
+Put the report on one screen: the 5 slowest jobs as a table, then the fixes ranked by seconds saved, each with its file and line.
+When I pick fixes, make one at a time in its own commit, and show the same job's time from a fresh run before and after.
+Say which runs or jobs you couldn't read, and which savings are estimates.
+Leave a short note in the project's brief, or in docs/ci-time.md if there is none: fixes made with their measured savings, fixes still open, and the ones I declined and why. The next audit starts from the open ones.
+
 ## Background
 
 Claude Code and Codex can push dozens of PRs a day now. Writing the code takes minutes, and the rest of the time goes to waiting on CI, the checks and tests GitHub runs every time you push.

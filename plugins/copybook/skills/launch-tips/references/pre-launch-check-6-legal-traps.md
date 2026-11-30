@@ -44,6 +44,11 @@ User uploads, but no registered DMCA agent
 Most of these amounts are counted per instance: each child, each recording and each email can count as one, even with zero sales. This follows US and EU rules and isn't legal advice. If you're not sure, ask a lawyer.
 ```
 
+Copybook’s notes for the agent:
+Show the results as one table: the trap, where it is (file or dashboard), whether it applies, and what you'd change.
+Ask before changing signup, payment or email flows. Anything that needs an account or a fee, such as the DMCA registration, goes to me as a step to do myself.
+Say which traps you couldn't check, such as a setting outside the code, and where a rule is unclear for this app, say so instead of guessing.
+
 ### Line to add at the end
 
 ```text

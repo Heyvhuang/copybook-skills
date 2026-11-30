@@ -58,6 +58,10 @@ If nothing is suitable, write: “No tasks are safe to run overnight.” Don’t
 Stop after writing the report. Don’t edit files, start an agent, or run any candidate task.
 ```
 
+Copybook’s notes for the agent:
+Put the ranking on one screen first: task, why it's safe, and its verify command. The prompts go under it.
+Keep each night's report in docs/bedtime.md, newest first. Before writing tonight's, read the last one and don't propose a task I passed on unless something about it changed.
+
 ## Background
 
 If your Claude Code or Codex quota keeps going unused, schedule this automation for one hour before bed. It scans that day's unfinished work and returns 3-5 tasks that are safe to leave running overnight.
