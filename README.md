@@ -344,6 +344,41 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
+## Skills
+
+Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `skills`.
+
+In Claude Code:
+
+```text
+/plugin marketplace add Heyvhuang/copybook-skills
+```
+
+```text
+/plugin install skills@copybook
+```
+
+In Codex:
+
+```bash
+codex plugin marketplace add Heyvhuang/copybook-skills
+codex plugin add skills@copybook
+```
+
+If you added the copybook marketplace before skills was in it, refresh it first (`/plugin marketplace update copybook`, in Codex `codex plugin marketplace upgrade copybook`), or the install says the plugin is not found.
+
+| Skill | What it does | Licence |
+| :-- | :-- | :-- |
+| **[verify-work-done](./plugins/skills/skills/verify-work-done/SKILL.md)** | Runs the check behind each claim before your agent says the work is done, and names what it did not run. | [MIT](./plugins/skills/skills/verify-work-done/LICENSE) |
+| **[ship-web-video](./plugins/skills/skills/ship-web-video/SKILL.md)** | Gets a finished video onto a web page: small files with no audio track, a poster, the markup and the checks. | [Apache-2.0](./plugins/skills/skills/ship-web-video/LICENSE) |
+| **[find-root-cause](./plugins/skills/skills/find-root-cause/SKILL.md)** | Reproduces a bug, traces it to the line where it starts, proves one cause and fixes every copy; stops after two failed fixes. | [MIT](./plugins/skills/skills/find-root-cause/LICENSE) |
+| **[optimize-react](./plugins/skills/skills/optimize-react/SKILL.md)** | Measures one slow React or Next.js route, fixes the main cause and reports the before and after medians. | [MIT](./plugins/skills/skills/optimize-react/LICENSE) |
+| **[test-in-browser](./plugins/skills/skills/test-in-browser/SKILL.md)** | Clicks through a web flow with Playwright, asserts each step and reports what passed, what failed and what was not checked. | [Apache-2.0](./plugins/skills/skills/test-in-browser/LICENSE.txt) |
+| **[write-video-brief](./plugins/skills/skills/write-video-brief/SKILL.md)** | Plans a launch film or product video before it is built: one message, the beats with seconds, every on-screen line and a SPEC.md. | [Apache-2.0](./plugins/skills/skills/write-video-brief/LICENSE) |
+| **[polish-video-motion](./plugins/skills/skills/polish-video-motion/SKILL.md)** | Polishes a rendered film in three measured rounds (easing, cursor, holds) and lists each change with its second. | [Apache-2.0](./plugins/skills/skills/polish-video-motion/LICENSE) |
+
+Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video and polish-video-motion's, which run on your own files when their steps call them.
+
 ## When something goes wrong
 
 Sometimes a tip misbehaves: on a new model it no longer does what its steps say. [Open an issue](https://github.com/Heyvhuang/copybook-skills/issues/new/choose) and choose "Tip stopped working". Say which tip, which agent and model, and what happened.

@@ -1,0 +1,31 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
+  "author": {
+    "name": "Copybook",
+    "url": "https://copybook.page"
+  },
+  "homepage": "https://github.com/Heyvhuang/copybook-skills/tree/main/plugins/skills",
+  "repository": "https://github.com/Heyvhuang/copybook-skills",
+  "license": "MIT AND Apache-2.0",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "skills",
+    "coding-agents"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://copybook.page/support",
+  "privacyPolicyUrl": "https://copybook.page/privacy",
+  "termsOfServiceUrl": "https://copybook.page/terms",
+  "skills": [
+    "./skills/verify-work-done",
+    "./skills/ship-web-video",
+    "./skills/find-root-cause",
+    "./skills/optimize-react",
+    "./skills/test-in-browser",
+    "./skills/write-video-brief",
+    "./skills/polish-video-motion"
+  ]
+}

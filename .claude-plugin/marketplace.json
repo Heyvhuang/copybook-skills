@@ -37,6 +37,18 @@
       ]
     },
     {
+      "name": "skills",
+      "source": "./plugins/skills",
+      "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
+      "category": "development",
+      "keywords": [
+        "claude-code",
+        "codex",
+        "skills",
+        "coding-agents"
+      ]
+    },
+    {
       "name": "copybook-zh",
       "source": "./plugins/copybook-zh",
       "description": "The Chinese edition of Copybook has ended, and this plugin now carries the same English skills as copybook: install copybook and remove copybook-zh. Prompts, rules and skills for coding agents, as one plugin for Claude Code and Codex.",
