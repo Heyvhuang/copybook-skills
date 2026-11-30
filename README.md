@@ -1,20 +1,5 @@
 # Copybook
 
-<a href="https://copybook.page/t/two-agents-md-lines-for-vibecoders">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
-    <img alt="Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout." src=".github/assets/header-light.png" width="830">
-  </picture>
-</a>
-
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 126 tips (of the 161 on copybook.page) and follows it.
-
-https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
-
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 242K+ saves, as of 29 Nov 2026.
-
-[copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
-
 ## Coordinator
 
 One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.
@@ -30,6 +15,23 @@ In Claude Code:
 ```
 
 It is a plugin of its own, with scripts, and its workers run with full access: read [its README](plugins/coordinator/README.md) before the first run; it also covers Codex and other agents.
+
+## The Copybook plugin
+
+<a href="https://copybook.page/t/two-agents-md-lines-for-vibecoders">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
+    <img alt="Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout." src=".github/assets/header-light.png" width="830">
+  </picture>
+</a>
+
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 126 tips (of the 161 on copybook.page) and follows it.
+
+https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
+
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 242K+ saves, as of 29 Nov 2026.
+
+[copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
 ## Install
 
