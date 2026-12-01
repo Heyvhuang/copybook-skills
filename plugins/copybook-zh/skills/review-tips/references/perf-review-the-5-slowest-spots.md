@@ -44,4 +44,4 @@ Four of the five cases are adapted from a [Jarred Sumner](https://x.com/jarredsu
 
 ## Source
 
-From [Copybook](https://copybook.page/t/profile-the-5-slowest-spots-instead-of-adding-a-cache): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2117342228767281487) on 2 Nov 2026, 849 saves as of 9 Nov 2026. For Claude Code.
+From [Copybook](https://copybook.page/t/profile-the-5-slowest-spots-instead-of-adding-a-cache): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2117342228767281487) on 2 Nov 2026, 840 saves as of 30 Nov 2026. For Claude Code.
