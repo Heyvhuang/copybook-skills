@@ -577,6 +577,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.41",
+      "date": "2026-12-01",
+      "added": [
+        {
+          "slug": "name-12-motions-to-make-a-landing-page-move",
+          "title": {
+            "en": "12 named motions for a landing page"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -992,6 +1006,12 @@
       "en": "e62f61b402af623c",
       "title": {
         "en": "Mod ideas from your last 20 sessions"
+      }
+    },
+    "name-12-motions-to-make-a-landing-page-move": {
+      "en": "bc4be0ab896f5c68",
+      "title": {
+        "en": "12 named motions for a landing page"
       }
     },
     "one-agents-md-for-claude-code-and-codex": {
