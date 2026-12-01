@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -26,6 +26,8 @@
     "./skills/optimize-react",
     "./skills/test-in-browser",
     "./skills/write-video-brief",
-    "./skills/polish-video-motion"
+    "./skills/polish-video-motion",
+    "./skills/test-ui-worst-case",
+    "./skills/review-my-changes"
   ]
 }

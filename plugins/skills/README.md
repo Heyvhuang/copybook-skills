@@ -34,5 +34,7 @@ If you added the copybook marketplace before skills was in it, refresh it first 
 | **[test-in-browser](./skills/test-in-browser/SKILL.md)** | Clicks through a web flow with Playwright, asserts each step and reports what passed, what failed and what was not checked. | [Apache-2.0](./skills/test-in-browser/LICENSE.txt) |
 | **[write-video-brief](./skills/write-video-brief/SKILL.md)** | Plans a launch film or product video before it is built: one message, the beats with seconds, every on-screen line and a SPEC.md. | [Apache-2.0](./skills/write-video-brief/LICENSE) |
 | **[polish-video-motion](./skills/polish-video-motion/SKILL.md)** | Polishes a rendered film in three measured rounds (easing, cursor, holds) and lists each change with its second. | [Apache-2.0](./skills/polish-video-motion/LICENSE) |
+| **[test-ui-worst-case](./skills/test-ui-worst-case/SKILL.md)** | Renders a component with the worst real data at phone and desktop width, measures what breaks and fixes the component, not the data. | [MIT](./skills/test-ui-worst-case/LICENSE) |
+| **[review-my-changes](./skills/review-my-changes/SKILL.md)** | Reviews a branch before merge: follows each changed function to its callers outside the diff, proves each bug by running it and ranks them. | [MIT](./skills/review-my-changes/LICENSE) |
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video and polish-video-motion's, which run on your own files when their steps call them.
