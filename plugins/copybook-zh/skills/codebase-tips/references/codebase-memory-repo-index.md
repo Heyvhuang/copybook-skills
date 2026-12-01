@@ -53,4 +53,4 @@ Send these two prompts straight to your agent.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/index-your-repo-with-codebase-memory): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2070495084374581535) on 26 Jun 2026, 8.4K saves as of 24 Jul 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/index-your-repo-with-codebase-memory): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2070495084374581535) on 26 Jun 2026, 8.4K saves as of 24 Jul 2026. Last check: works on Opus 5.5, 1 Dec 2026. For Claude Code and Codex.
