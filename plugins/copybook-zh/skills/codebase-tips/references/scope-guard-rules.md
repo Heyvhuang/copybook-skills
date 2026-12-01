@@ -5,7 +5,7 @@ Asked to change a config, it builds a framework: minimum sufficient change, reus
 ## Steps
 
 1. Copy the Scope Guard rules.
-2. Paste them into the AGENTS.md at the top of your project.
+2. Paste them into your AI.
 3. You get: The agent finishes small tasks with the smallest change and asks before it grows the scope.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -77,6 +77,9 @@ and confirm the new scope.
 - No debug code, backup copies, dead paths, or scratch files remain
 - Assumptions, limitations, and unverified runtime behavior are stated plainly
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

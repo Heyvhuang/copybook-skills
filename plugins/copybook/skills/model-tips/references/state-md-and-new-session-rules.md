@@ -5,7 +5,7 @@ Using up your Claude Code limit: a STATE.md per task, a summary to switch chats 
 ## Steps
 
 1. Copy the CLAUDE.md rules.
-2. Paste them into your CLAUDE.md.
+2. Paste them into your AI.
 3. You get: A STATE.md for each task, and new sessions that start from it instead of a fork.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -25,6 +25,9 @@ from now on, in this project:
 - every image analysis runs in a subagent, which gives me back only text.
 - no forking to continue. a new session starts from zero, reading the STATE.md.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

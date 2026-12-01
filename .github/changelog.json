@@ -605,6 +605,86 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.46",
+      "date": "2026-12-01",
+      "added": [],
+      "changed": [
+        {
+          "slug": "ask-before-adding-code-for-unlikely-edge-cases",
+          "title": {
+            "en": "Ask before edge-case code: one AGENTS.md line"
+          }
+        },
+        {
+          "slug": "ask-what-a-passing-check-would-miss",
+          "title": {
+            "en": "Passing-check rule: what each check misses"
+          }
+        },
+        {
+          "slug": "end-bug-fix-loops-with-4-rules",
+          "title": {
+            "en": "Bug-fix loop rules for CLAUDE.md or AGENTS.md"
+          }
+        },
+        {
+          "slug": "keep-a-state-md-and-start-new-sessions-to-cut-usage",
+          "title": {
+            "en": "STATE.md and new-session rules for CLAUDE.md"
+          }
+        },
+        {
+          "slug": "lead-with-what-you-need-from-me-in-long-reports",
+          "title": {
+            "en": "To-dos first in long reports: an AGENTS.md rule"
+          }
+        },
+        {
+          "slug": "list-every-decision-made-without-asking",
+          "title": {
+            "en": "Decision page rule for long tasks"
+          }
+        },
+        {
+          "slug": "pixel-art-rendering-rules-for-claude-md",
+          "title": {
+            "en": "Pixel art rendering rules for CLAUDE.md"
+          }
+        },
+        {
+          "slug": "route-every-skill-by-situation",
+          "title": {
+            "en": "Situation routing rules for skills"
+          }
+        },
+        {
+          "slug": "scope-guard-rules-for-agents-md",
+          "title": {
+            "en": "Scope Guard: AGENTS.md rules for small tasks"
+          }
+        },
+        {
+          "slug": "stop-codex-astra-spawning-subagents-by-default",
+          "title": {
+            "en": "Codex: Astra without default subagents"
+          }
+        },
+        {
+          "slug": "stop-codex-writing-code-too-defensively",
+          "title": {
+            "en": "Less defensive code: 4 AGENTS.md rules"
+          }
+        },
+        {
+          "slug": "walk-through-two-way-doors-stop-at-one-way-doors",
+          "title": {
+            "en": "One-way door rules for AGENTS.md: when to ask"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -639,7 +719,7 @@
       }
     },
     "ask-before-adding-code-for-unlikely-edge-cases": {
-      "en": "adff56c30cabca63",
+      "en": "9d933525ccf148bd",
       "title": {
         "en": "Ask before edge-case code: one AGENTS.md line"
       }
@@ -651,7 +731,7 @@
       }
     },
     "ask-what-a-passing-check-would-miss": {
-      "en": "18a97d9e8ffbbe0c",
+      "en": "eca8fb51dffb96e2",
       "title": {
         "en": "Passing-check rule: what each check misses"
       }
@@ -813,7 +893,7 @@
       }
     },
     "end-bug-fix-loops-with-4-rules": {
-      "en": "0ff13315fd99aea1",
+      "en": "e594774391313f26",
       "title": {
         "en": "Bug-fix loop rules for CLAUDE.md or AGENTS.md"
       }
@@ -945,7 +1025,7 @@
       }
     },
     "keep-a-state-md-and-start-new-sessions-to-cut-usage": {
-      "en": "c1ae8e3f63c1ffd4",
+      "en": "86f9c19186190f19",
       "title": {
         "en": "STATE.md and new-session rules for CLAUDE.md"
       }
@@ -957,7 +1037,7 @@
       }
     },
     "lead-with-what-you-need-from-me-in-long-reports": {
-      "en": "6ec9b40b313d5db4",
+      "en": "edd9ad4d66001517",
       "title": {
         "en": "To-dos first in long reports: an AGENTS.md rule"
       }
@@ -969,7 +1049,7 @@
       }
     },
     "list-every-decision-made-without-asking": {
-      "en": "02e118e58486f1f0",
+      "en": "6114bb60d16e8000",
       "title": {
         "en": "Decision page rule for long tasks"
       }
@@ -1083,7 +1163,7 @@
       }
     },
     "pixel-art-rendering-rules-for-claude-md": {
-      "en": "33138d76431a26a9",
+      "en": "d9a435d985eb03b8",
       "title": {
         "en": "Pixel art rendering rules for CLAUDE.md"
       }
@@ -1173,7 +1253,7 @@
       }
     },
     "route-every-skill-by-situation": {
-      "en": "c1658cc9df48bfe1",
+      "en": "0b1d4a1bc9debad2",
       "title": {
         "en": "Situation routing rules for skills"
       }
@@ -1203,7 +1283,7 @@
       }
     },
     "scope-guard-rules-for-agents-md": {
-      "en": "6b31e803a755815a",
+      "en": "9b295f23bdc2d520",
       "title": {
         "en": "Scope Guard: AGENTS.md rules for small tasks"
       }
@@ -1281,13 +1361,13 @@
       }
     },
     "stop-codex-astra-spawning-subagents-by-default": {
-      "en": "2601274fd5528ca8",
+      "en": "502347ba87f9aa60",
       "title": {
         "en": "Codex: Astra without default subagents"
       }
     },
     "stop-codex-writing-code-too-defensively": {
-      "en": "190f06e62a3bdb83",
+      "en": "ffdc7babac63f9fe",
       "title": {
         "en": "Less defensive code: 4 AGENTS.md rules"
       }
@@ -1365,7 +1445,7 @@
       }
     },
     "walk-through-two-way-doors-stop-at-one-way-doors": {
-      "en": "448a74abd2da557c",
+      "en": "cf8f3e0a1eda01a4",
       "title": {
         "en": "One-way door rules for AGENTS.md: when to ask"
       }

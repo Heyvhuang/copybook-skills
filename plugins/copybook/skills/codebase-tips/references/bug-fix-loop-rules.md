@@ -5,7 +5,7 @@ Agents that both fix and review can't stop going back and forth: stop after two 
 ## Steps
 
 1. Copy the bug-fix rules.
-2. Add them to the CLAUDE.md or AGENTS.md in your project.
+2. Paste them into your AI.
 3. You get: The agent fixes every copy of a bug, stops after two failed fixes and reviews only new changes.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -25,6 +25,9 @@ When fixing bugs, follow these rules:
 3. When you find a problem, search for the same pattern first and fix every copy at once, not one spot at a time.
 4. When reviewing, whether you do it yourself or hand it to another agent, look only at this round's changes. Don't repeat findings already raised.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

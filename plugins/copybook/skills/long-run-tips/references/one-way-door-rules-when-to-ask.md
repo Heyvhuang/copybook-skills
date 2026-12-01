@@ -5,7 +5,7 @@ Questions you'd only rubber-stamp: work you can undo done and shown after, a sto
 ## Steps
 
 1. Copy the AGENTS.md rules.
-2. Add them to the AGENTS.md in your project.
+2. Paste them into your AI.
 3. You get: Questions saved for taste and product calls only you can make, one at a time, with a recommendation.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -26,6 +26,9 @@ One-way door: anything you can't. Prod data, deploys to users, force-pushing a s
 
 If my answer would be a rubber stamp, don't ask. If running something could answer the question, run it instead. Save questions for taste and product calls only I can make. Ask one at a time, with your recommendation, using your built-in question tool.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Check: PreToolUse hook
 

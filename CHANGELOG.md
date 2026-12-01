@@ -2,13 +2,27 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 30 Nov 2026 · 1.0.38 to 1.0.43
+## Week of 30 Nov 2026 · 1.0.38 to 1.0.46
 
 **Added**
 
 - [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
 - [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)
 - [Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)
+
+**Changed**
+
+- [Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)
+- [Bug-fix loop rules for CLAUDE.md or AGENTS.md](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)
+- [Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)
+- [Decision page rule for long tasks](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)
+- [Less defensive code: 4 AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/less-defensive-code.md)
+- [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
+- [Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)
+- [Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)
+- [Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)
+- [STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)
+- [To-dos first in long reports: an AGENTS.md rule](./plugins/copybook/skills/long-run-tips/references/to-dos-first-in-long-reports.md)
 
 ## Week of 23 Nov 2026 · 1.0.11 to 1.0.36
 

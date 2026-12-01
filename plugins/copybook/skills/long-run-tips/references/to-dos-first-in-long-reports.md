@@ -5,7 +5,7 @@ What it needs from you is buried mid-report: one AGENTS.md section puts the to-d
 ## Steps
 
 1. Copy the AGENTS.md section.
-2. Add it to your AGENTS.md as a new section.
+2. Paste it into your AI.
 3. You get: Long reports open with numbered to-dos for you, the most blocking first.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -22,6 +22,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 ## 7. Lead with what you need from me
 When a long task is done, or you're stuck and need me to do something, list what you need from me at the very top of your reply. One thing per item, numbered. Spell out what I should do, where, and what to send back to you when I'm done, e.g. "Log into Stripe, export the September refunds CSV, put it in inbox/". Whatever's blocking you most goes first. If you don't need anything from me, just say so.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

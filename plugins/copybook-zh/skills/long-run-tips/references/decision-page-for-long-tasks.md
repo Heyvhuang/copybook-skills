@@ -5,7 +5,7 @@ A summary saying all went well hides the agent's choices: one screen of the ones
 ## Steps
 
 1. Copy the decision page rule.
-2. Add it to your AGENTS.md or CLAUDE.md.
+2. Paste it into your AI.
 3. You get: Before saying it's done, the agent fixes what it missed and lists decisions it made without asking.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -22,6 +22,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 ## Before you say a long task is done
 Over a long task you make a lot of small decisions for me: the defaults, what's out of scope, which request wins when two of them clash. A summary that says everything went well hides all of that. So before you say it's done, ask yourself "Did I miss anything?" and fix what you find. Then put every decision you made without asking on a one-screen HTML page outside the repo, in words a 10-year-old can follow. Only the ones that change the result, with the ones I need to confirm at the top, in red.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

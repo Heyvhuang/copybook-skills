@@ -18,6 +18,9 @@ The excerpts below are for reference. Follow the scoped steps above.
 Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout.
 ```
 
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
+
 ### AGENTS.md rule: decisions
 
 ```text

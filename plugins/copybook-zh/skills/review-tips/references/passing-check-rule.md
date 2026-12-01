@@ -5,7 +5,7 @@ All checks pass and a bug still ships: each check's command, output and coverage
 ## Steps
 
 1. Copy the rule.
-2. Add it to your AGENTS.md or CLAUDE.md.
+2. Paste it into your AI.
 3. You get: Each check's command, output and what it covers, and for each pass one bug that could still ship.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -22,6 +22,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 ## When a check passes
 Before your summary, report each check's command, the last lines of its output, and what it covers. For each passing check, name one bug that could still ship. If you can't name one, tell me which part to inspect and leave the work open.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

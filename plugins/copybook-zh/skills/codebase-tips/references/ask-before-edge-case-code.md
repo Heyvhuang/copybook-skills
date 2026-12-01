@@ -5,7 +5,7 @@ The agent codes for races that never happen: one line makes it state the risk an
 ## Steps
 
 1. Copy the line.
-2. Add it to the AGENTS.md in your project.
+2. Paste it into your AI.
 3. You get: No extra code for problems that only exist in theory until you give your OK.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -21,6 +21,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 ```text
 Before you add code for a race condition or security edge case that is unlikely or purely hypothetical, tell me exactly what would go wrong, how likely that is, and how much complexity the extra code adds, in words a 10-year-old could understand. Then wait for my OK. Don't quietly widen the scope to guard against problems that only exist in theory.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

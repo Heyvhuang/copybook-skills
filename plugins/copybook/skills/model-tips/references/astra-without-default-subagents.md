@@ -5,7 +5,7 @@ Astra burns quota faster than Sol: default-subagent rules gone, one line so it d
 ## Steps
 
 1. Copy the rule.
-2. Add it to AGENTS.md in your project.
+2. Paste it into your AI.
 3. You get: Astra handles the task and checks itself, and only spawns subagents for reviews or when you ask.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -21,6 +21,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 ```text
 Handle the task and verification yourself by default. Do not spawn subagents except for necessary independent reviews or when I explicitly ask you to.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

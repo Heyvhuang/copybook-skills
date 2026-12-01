@@ -5,7 +5,7 @@ Your agent often forgets to use what you install, so you call each by name: the 
 ## Steps
 
 1. Copy the skill routing rules.
-2. Add them to the CLAUDE.md or AGENTS.md in your project.
+2. Paste them into your AI.
 3. You get: The agent picks the best skill for each task, if one fits, and tells you in one line which and why.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -26,6 +26,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 - Follow-ups and small edits on the same task keep the same skill
 - If none fits, don't bring it up, just keep working
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 

@@ -5,7 +5,7 @@ Even a tiny change gets null checks at every layer: Codex checks data once where
 ## Steps
 
 1. Copy the AGENTS.md rules.
-2. Add them to the AGENTS.md in your project.
+2. Paste them into your AI.
 3. You get: Codex checks data once where it comes in, inlines one-off logic and skips try/catch wherever it can.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -24,6 +24,9 @@ The user chose this tip. The steps above are written for a person; do them for t
 - Do not extract single-use helpers preemptively. Inline the logic at the call site unless the helper is reused, hides a genuinely complex boundary, or has a clear independent name that improves the caller.
 - Avoid `try`/`catch` where possible
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Check: ESLint rule
 

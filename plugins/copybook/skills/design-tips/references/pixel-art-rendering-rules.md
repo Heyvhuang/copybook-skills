@@ -5,7 +5,7 @@ Pixels crisp in your sprites but blurry on screen: textures on Nearest, whole-nu
 ## Steps
 
 1. Copy the pixel art rendering rules.
-2. Send them to Claude Code and have it add them to CLAUDE.md.
+2. Paste them into your AI.
 3. You get: Same-size square pixels and a camera that stops jittering when it follows your character.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -29,6 +29,9 @@ Pixel art rendering rules:
 7. Pixel fonts at their native size, with antialiasing off
 8. After the fix, take a screenshot and zoom in: every pixel is a square of the same size, none two pixels wide, no blurry edges. From now on, before a new asset goes in, put it next to a tile at its original size and check the pixel grid matches
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Godot, Unity and Phaser settings
 
