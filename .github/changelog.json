@@ -591,6 +591,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.43",
+      "date": "2026-12-01",
+      "added": [
+        {
+          "slug": "ask-what-a-passing-check-would-miss",
+          "title": {
+            "en": "Passing-check rule: what each check misses"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -634,6 +648,12 @@
       "en": "b7abb90cb503e665",
       "title": {
         "en": "Engineer's task brief from GPT-6 Pro"
+      }
+    },
+    "ask-what-a-passing-check-would-miss": {
+      "en": "18a97d9e8ffbbe0c",
+      "title": {
+        "en": "Passing-check rule: what each check misses"
       }
     },
     "audit-and-redesign-ai-looking-pages-with-hallmark": {

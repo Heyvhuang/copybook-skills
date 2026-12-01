@@ -2,12 +2,13 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 30 Nov 2026 · 1.0.38 to 1.0.41
+## Week of 30 Nov 2026 · 1.0.38 to 1.0.43
 
 **Added**
 
 - [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
 - [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)
+- [Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)
 
 ## Week of 23 Nov 2026 · 1.0.11 to 1.0.36
 
