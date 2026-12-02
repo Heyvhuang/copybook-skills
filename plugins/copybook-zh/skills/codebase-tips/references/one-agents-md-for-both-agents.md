@@ -106,10 +106,10 @@ Six sections:
 
 The file gets better the more you use it. Each correction makes it fit you a little better.
 
-Original is in an image, transcribed verbatim.
+The original text is in an image.
 
 Claude Code users: also install the official plugin, then ask it to "recommend automations for this project". It scans your codebase and recommends the hooks, skills and subagents worth adding.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/one-agents-md-for-claude-code-and-codex): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2105367927394615364) on 30 Sep 2026, 1.9K saves as of 28 Oct 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/one-agents-md-for-claude-code-and-codex): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2105367927394615364) on 30 Sep 2026, 1.9K saves as of 28 Oct 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

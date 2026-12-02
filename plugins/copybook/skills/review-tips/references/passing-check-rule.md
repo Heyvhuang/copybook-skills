@@ -34,4 +34,4 @@ This rule puts the evidence before the summary and makes the agent name, for eac
 
 ## Source
 
-From [Copybook](https://copybook.page/t/ask-what-a-passing-check-would-miss), published on 1 Dec 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/ask-what-a-passing-check-would-miss), published on 1 Dec 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

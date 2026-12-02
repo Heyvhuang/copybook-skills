@@ -66,7 +66,7 @@ Opus reads the whole session and gives advice. Sonnet still writes the code.
 
 The advisor docs: https://code.claude.com/docs/en/advisor
 
-Original is in an image, transcribed verbatim.
+The original text is in an image.
 
 ## Source
 

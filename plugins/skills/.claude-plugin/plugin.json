@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/Heyvhuang/copybook-skills/tree/main/plugins/skills",
   "repository": "https://github.com/Heyvhuang/copybook-skills",
-  "license": "MIT AND Apache-2.0",
+  "license": "MIT AND Apache-2.0 AND CC-BY-4.0",
   "keywords": [
     "claude-code",
     "codex",
@@ -28,6 +28,21 @@
     "./skills/write-video-brief",
     "./skills/polish-video-motion",
     "./skills/test-ui-worst-case",
-    "./skills/review-my-changes"
+    "./skills/review-my-changes",
+    "./skills/write-session-handoff",
+    "./skills/build-throwaway-prototype",
+    "./skills/write-issue-briefs",
+    "./skills/write-domain-glossary",
+    "./skills/stop-destructive-git",
+    "./skills/check-skill-before-install",
+    "./skills/check-current-docs",
+    "./skills/plan-fixes-for-agents",
+    "./skills/add-pre-commit-checks",
+    "./skills/polish-ui-details",
+    "./skills/check-live-deploy",
+    "./skills/split-boolean-props",
+    "./skills/run-affected-tests",
+    "./skills/find-stale-docs",
+    "./skills/optimize-hot-path"
   ]
 }

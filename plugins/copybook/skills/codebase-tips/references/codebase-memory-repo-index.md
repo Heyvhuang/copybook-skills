@@ -22,9 +22,10 @@ The user chose this tip. The steps above are written for a person; do them for t
 Set up codebase-memory on this repo for me and show me the map.
 
 Install it from https://github.com/DeusData/codebase-memory-mcp:
-curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash -s -- --ui
+curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash
 
-Then restart, index this project, and open localhost:9749 so I can see the graph.
+Then restart your agent and index this project. Start the graph with:
+"$HOME/.local/bin/codebase-memory-mcp" daemon start --open --port=9749
 ```
 
 ## Prompt: find dead functions with a parallel /goal

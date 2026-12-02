@@ -39,4 +39,4 @@ When you need parallel work, explicitly ask for subagents. Not every task needs 
 
 ## Source
 
-From [Copybook](https://copybook.page/t/stop-codex-astra-spawning-subagents-by-default): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2097025858867429396) on 7 Sep 2026, 686 saves as of 14 Sep 2026. For Codex.
+From [Copybook](https://copybook.page/t/stop-codex-astra-spawning-subagents-by-default): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2097025858867429396) on 7 Sep 2026, 686 saves as of 14 Sep 2026. Last check: works on GPT-6.2 Astra, 2 Dec 2026. For Codex.

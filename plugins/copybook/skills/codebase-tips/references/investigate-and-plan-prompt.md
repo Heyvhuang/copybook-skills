@@ -84,4 +84,4 @@ This prompt makes Codex work like a contractor who pays for rework. It investiga
 
 ## Source
 
-From [Copybook](https://copybook.page/t/before-implementing-prompt-for-codex): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2083950157884784774) on 2 Aug 2026, 1.7K saves as of 30 Aug 2026. For Codex.
+From [Copybook](https://copybook.page/t/before-implementing-prompt-for-codex): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2083950157884784774) on 2 Aug 2026, 1.7K saves as of 30 Aug 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Codex.

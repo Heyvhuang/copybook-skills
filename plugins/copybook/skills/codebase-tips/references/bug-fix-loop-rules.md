@@ -39,4 +39,4 @@ Add them straight to CLAUDE.md or AGENTS.md, or send them before a bug fix.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/end-bug-fix-loops-with-4-rules): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116968517157212271) on 1 Nov 2026, 317 saves as of 29 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/end-bug-fix-loops-with-4-rules): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2116968517157212271) on 1 Nov 2026, 317 saves as of 29 Nov 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

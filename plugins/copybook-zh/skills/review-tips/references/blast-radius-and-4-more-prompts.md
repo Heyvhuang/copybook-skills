@@ -71,4 +71,4 @@ Also drop old lines like "you are an expert", "think step by step" and "don't ma
 
 ## Source
 
-From [Copybook](https://copybook.page/t/five-prompts-that-let-the-model-judge): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2074894179000311845) on 8 Jul 2026, 1.4K saves as of 5 Aug 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/five-prompts-that-let-the-model-judge): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2074894179000311845) on 8 Jul 2026, 1.4K saves as of 5 Aug 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

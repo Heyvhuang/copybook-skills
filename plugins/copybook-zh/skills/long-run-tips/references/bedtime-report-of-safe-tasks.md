@@ -75,4 +75,4 @@ How to use:
 
 ## Source
 
-From [Copybook](https://copybook.page/t/schedule-a-bedtime-report-of-overnight-tasks): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2087579867139264681) on 12 Aug 2026, 570 saves as of 9 Sep 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/schedule-a-bedtime-report-of-overnight-tasks): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2087579867139264681) on 12 Aug 2026, 570 saves as of 9 Sep 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

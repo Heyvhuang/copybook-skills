@@ -54,4 +54,4 @@ Start with the mistakes your agent keeps making. Give each one a lint rule whose
 
 ## Source
 
-From [Copybook](https://copybook.page/t/turn-repeat-agent-mistakes-into-lint-rules): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2106829206134931539) on 4 Oct 2026, 184 saves as of 1 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/turn-repeat-agent-mistakes-into-lint-rules): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2106829206134931539) on 4 Oct 2026, 184 saves as of 1 Nov 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

@@ -34,4 +34,4 @@ It used to finish a long task and send me a wall of text. What it needed me to d
 
 ## Source
 
-From [Copybook](https://copybook.page/t/lead-with-what-you-need-from-me-in-long-reports): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2107123654219743712) on 5 Oct 2026, 782 saves as of 2 Nov 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/lead-with-what-you-need-from-me-in-long-reports): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2107123654219743712) on 5 Oct 2026, 782 saves as of 2 Nov 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

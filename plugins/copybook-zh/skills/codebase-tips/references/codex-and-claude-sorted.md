@@ -55,4 +55,4 @@ To free up space, move those old chats to an external drive and move them back w
 
 ## Source
 
-From [Copybook](https://copybook.page/t/sort-codex-and-claude-folders-before-a-cleanup): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2103529972128211234) on 25 Sep 2026, 367 saves as of 23 Oct 2026. For Codex.
+From [Copybook](https://copybook.page/t/sort-codex-and-claude-folders-before-a-cleanup): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2103529972128211234) on 25 Sep 2026, 367 saves as of 23 Oct 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Codex.

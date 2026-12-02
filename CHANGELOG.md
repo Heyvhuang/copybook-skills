@@ -2,11 +2,14 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 30 Nov 2026 · 1.0.38 to 1.0.46
+## Week of 30 Nov 2026 · 1.0.38 to 1.0.49
 
 **Added**
 
 - [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
+- [Claude Code attribution off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)
+- [Divide-by-30 roadmap rewrite](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)
+- [IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)
 - [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)
 - [Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)
 
@@ -14,6 +17,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 - [Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)
 - [Bug-fix loop rules for CLAUDE.md or AGENTS.md](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)
+- [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
 - [Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)
 - [Decision page rule for long tasks](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)
 - [Less defensive code: 4 AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/less-defensive-code.md)

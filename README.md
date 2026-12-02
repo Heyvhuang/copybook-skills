@@ -1,5 +1,7 @@
 # Copybook
 
+<https://copybook.page>
+
 ## Coordinator
 
 One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.
@@ -25,7 +27,7 @@ It is a plugin of its own, with scripts, and its workers run with full access: r
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 128 tips (of the 163 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 131 tips (of the 166 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/d44853dc-3a51-4d69-b471-a171bd1f169f
 
@@ -94,9 +96,9 @@ copybook ───────────────────
   ···············
 
 › Trim our AGENTS.md
-  Codebase · 1 of 29
-  ···············
-  ·····•········
+  Codebase · 1 of 31
+  ················
+  ······•········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -106,7 +108,7 @@ It starts when you ask your coding agent for something Copybook has a tip for: r
 
 It tells you in one sentence which tip it picked and why. If a second tip would change the result, it names that one too and says how the two differ.
 
-Then it follows the tip's steps. The prompt or rule inside is the post's own text. When you ask for an ordinary edit in your project, it makes that edit and says what it did. It asks before deleting, publishing, sending, paying or making changes outside your project.
+Then it follows the tip's steps. The prompt or rule uses the current Copybook tip text. Copybook starts from the original post and updates it when it stops working. When you ask for an ordinary edit in your project, it makes that edit and says what it did. It asks before deleting, publishing, sending, paying or making changes outside your project.
 
 At its first ordinary use each session it checks the version Copybook publishes on GitHub. It asks before running an update. A read-only finish check leaves the update check for the next ordinary use.
 
@@ -115,13 +117,13 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 ## Philosophy
 
 - **Picked by saves.** Only posts people saved most on X.
-- **Word for word.** The prompts and rules are the post's own text, checked by a script.
+- **Word for word.** The export keeps the current Copybook tip text. Copy blocks start from the original post and are updated when they stop working.
 - **Re-tested on new models.** A tip that stops working comes off the list.
 
 ## What's inside
 
-- **[Codebase](#codebase)** · 29 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 18 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Codebase](#codebase)** · 31 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Review](#review)** · 19 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 31 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
@@ -172,6 +174,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)** `outdated-claude-md-review`<br>Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | 219 |
 | **[Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>The agent keeps making one mistake: the right way in a helper, the old way banned by lint, an error that names the helper to use. | 184 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
+| **[Claude Code attribution off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to its commits and a Generated line to its PRs: one setting hides both, in one repo or all. |  |
+| **[IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Failed agent tasks vanish with the session: an IMPOSSIBLE.md entry each, with prompt and failed check, to rerun on new models. |  |
 
 </details>
 
@@ -200,6 +204,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[3 checks before installing a skill](./plugins/copybook/skills/review-tips/references/3-checks-before-a-skill-install.md)** `3-checks-before-a-skill-install`<br>Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. | 308 |
 | **[1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)** `1-1-on-your-week-from-git-log`<br>Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. | 192 |
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 143 |
+| **[Divide-by-30 roadmap rewrite](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>Agents build faster but the plan runs at human pace: estimates cut to a thirtieth, blockers sorted, tests with kill dates. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 | **[Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>All checks pass and a bug still ships: each check's command, output and coverage, and for each pass one bug it would let through. |  |
 
@@ -380,6 +385,21 @@ If you added the copybook marketplace before skills was in it, refresh it first 
 | **[polish-video-motion](./plugins/skills/skills/polish-video-motion/SKILL.md)** | Polishes a rendered film in three measured rounds (easing, cursor, holds) and lists each change with its second. | [Apache-2.0](./plugins/skills/skills/polish-video-motion/LICENSE) |
 | **[test-ui-worst-case](./plugins/skills/skills/test-ui-worst-case/SKILL.md)** | Renders a component with the worst real data at phone and desktop width, measures what breaks and fixes the component, not the data. | [MIT](./plugins/skills/skills/test-ui-worst-case/LICENSE) |
 | **[review-my-changes](./plugins/skills/skills/review-my-changes/SKILL.md)** | Reviews a branch before merge: follows each changed function to its callers outside the diff, proves each bug by running it and ranks them. | [MIT](./plugins/skills/skills/review-my-changes/LICENSE) |
+| **[write-session-handoff](./plugins/skills/skills/write-session-handoff/SKILL.md)** | Writes one handoff file outside the repo that separates proven checks from stale ones, links existing specs instead of copying them, and redacts secrets so a fresh agent can resume safely. | [MIT](./plugins/skills/skills/write-session-handoff/LICENSE) |
+| **[build-throwaway-prototype](./plugins/skills/skills/build-throwaway-prototype/SKILL.md)** | Builds a throwaway prototype that answers one named design question from one command or one HTML file while leaving production code untouched. | [MIT](./plugins/skills/skills/build-throwaway-prototype/LICENSE) |
+| **[write-issue-briefs](./plugins/skills/skills/write-issue-briefs/SKILL.md)** | Sorts open issues and outside PRs into duplicate, needs info, or ready, reproduces bugs on the current code, and turns each ready item into a brief an agent can build from. | [MIT](./plugins/skills/skills/write-issue-briefs/LICENSE) |
+| **[write-domain-glossary](./plugins/skills/skills/write-domain-glossary/SKILL.md)** | Writes GLOSSARY.md with one term per concept, the aliases to stop using, and every file where two concepts share one word. | [MIT](./plugins/skills/skills/write-domain-glossary/LICENSE) |
+| **[stop-destructive-git](./plugins/skills/skills/stop-destructive-git/SKILL.md)** | Installs a Claude Code PreToolUse hook that parses Bash commands into real tokens and blocks destructive git actions, verified with piped JSON tests. | [MIT](./plugins/skills/skills/stop-destructive-git/LICENSE) |
+| **[check-skill-before-install](./plugins/skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and recommends one pick with a proposed install command. | [MIT](./plugins/skills/skills/check-skill-before-install/LICENSE) |
+| **[check-current-docs](./plugins/skills/skills/check-current-docs/SKILL.md)** | Reads the project lockfile and manifest, checks the official docs or browser guidance for the exact pinned versions, implements the current pattern without deprecated calls, and cites each choice with its URL, version, and date read. | [Apache-2.0](./plugins/skills/skills/check-current-docs/LICENSE) |
+| **[plan-fixes-for-agents](./plugins/skills/skills/plan-fixes-for-agents/SKILL.md)** | Audits the repo read-only and writes ranked, self-contained fix plans with exact verification commands so another agent can land each change cold. | [MIT](./plugins/skills/skills/plan-fixes-for-agents/LICENSE) |
+| **[add-pre-commit-checks](./plugins/skills/skills/add-pre-commit-checks/SKILL.md)** | Sets up a pre-commit hook that formats staged files, type-checks with the project config, and runs related tests, proven by blocked and fast commits. | [MIT](./plugins/skills/skills/add-pre-commit-checks/LICENSE) |
+| **[polish-ui-details](./plugins/skills/skills/polish-ui-details/SKILL.md)** | Finds and applies targeted last-10% fixes for hit areas, tabular digits, named interruptible transitions, first-load motion, reduced motion, balanced headings, and image outlines without changing project tokens or desktop layout. | [MIT](./plugins/skills/skills/polish-ui-details/LICENSE) |
+| **[check-live-deploy](./plugins/skills/skills/check-live-deploy/SKILL.md)** | Verifies that the canonical public URL serves the merged commit past any cache and that the change itself works live, reporting live, not live or unknown with evidence. | [MIT](./plugins/skills/skills/check-live-deploy/LICENSE) |
+| **[split-boolean-props](./plugins/skills/skills/split-boolean-props/SKILL.md)** | Reshapes boolean flags into explicit variants or composed parts, adds the new case without another boolean, and verifies every existing call site renders the same. | [CC-BY-4.0](./plugins/skills/skills/split-boolean-props/LICENSE) |
+| **[run-affected-tests](./plugins/skills/skills/run-affected-tests/SKILL.md)** | Selects and runs the smallest set of affected tests, states why each test belongs, and widens for blind spots the import graph misses. | [CC-BY-4.0](./plugins/skills/skills/run-affected-tests/LICENSE) |
+| **[find-stale-docs](./plugins/skills/skills/find-stale-docs/SKILL.md)** | Audits doc claims against the codebase and lists each stale line with concrete proof and a one-line fix. | [MIT](./plugins/skills/skills/find-stale-docs/LICENSE) |
+| **[optimize-hot-path](./plugins/skills/skills/optimize-hot-path/SKILL.md)** | Profiles the real workload, records real calls, and delivers one faster function backed by exact replay checks and median timings across repeated runs. | [MIT](./plugins/skills/skills/optimize-hot-path/LICENSE) |
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video and polish-video-motion's, which run on your own files when their steps call them.
 
@@ -399,7 +419,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[add-agents-md-rules](./standalone/tips/add-agents-md-rules/SKILL.md)** | Taglines, helper text and labels on every screen: one line cuts them so the layout speaks for itself; one weighs UX, DX and AX. | [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders) |
 | **[design-html-pages](./standalone/tips/design-html-pages/SKILL.md)** | Claude Code's HTML pages are a wall of text: diagrams built to fit, real photos and data, the screen checked before publishing. | [HTML page prompt: less text, more diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance) |
 | **[clean-mac-disk](./standalone/tips/clean-mac-disk/SKILL.md)** | Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | [Disk map of dev leftovers](https://copybook.page/t/map-your-disk-before-cleaning-up-dev-leftovers) |
-| **[review-claude-md-rules](./standalone/tips/review-claude-md-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
+| **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
 | **[add-writing-rules](./standalone/tips/add-writing-rules/SKILL.md)** | Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md) |
 | **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | A vibe-coded site about to go live: design, mobile, every state, real-user flows and launch details, fixed in one pass. | [Pre-launch site check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
 | **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | Looking for a startup idea people would pay for: a night of quoted, linked complaints, then 3 scored ideas nobody covers yet. | [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |

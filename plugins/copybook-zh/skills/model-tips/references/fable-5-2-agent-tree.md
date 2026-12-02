@@ -57,7 +57,7 @@ A cost-efficient Opus 5.5 + Haiku agent tree, orchestrated by Fable 5.2.
 
 Models and effort levels follow the model selection guide Anthropic published yesterday. Hand this to Claude Code to set it up.
 
-Original is in an image, transcribed verbatim.
+The original text is in an image.
 
 ## Source
 

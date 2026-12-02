@@ -28,4 +28,4 @@ One of the prompts I've been using the most lately. The agent keeps HANDOFF.md c
 
 ## Source
 
-From [Copybook](https://copybook.page/t/keep-a-handoff-md-while-the-agent-works): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2101325439805583554) on 19 Sep 2026, 429 saves as of 17 Oct 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/keep-a-handoff-md-while-the-agent-works): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2101325439805583554) on 19 Sep 2026, 429 saves as of 17 Oct 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

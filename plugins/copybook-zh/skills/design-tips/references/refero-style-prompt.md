@@ -54,4 +54,4 @@ Pick a Refero style close to your product. Anthropic's frontend-design skill add
 
 ## Source
 
-From [Copybook](https://copybook.page/t/refero-style-prompt-with-a-design-plan-first): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2087178102505926740) on 11 Aug 2026, 141 saves as of 8 Sep 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/refero-style-prompt-with-a-design-plan-first): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2087178102505926740) on 11 Aug 2026, 141 saves as of 8 Sep 2026. Last check: works on GPT-6.2 Sol, 2 Dec 2026. For Claude Code and Codex.

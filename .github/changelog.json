@@ -685,6 +685,39 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.49",
+      "date": "2026-12-02",
+      "added": [
+        {
+          "slug": "keep-an-impossible-md-of-failed-agent-tasks",
+          "title": {
+            "en": "IMPOSSIBLE.md rules for failed agent tasks"
+          }
+        },
+        {
+          "slug": "rewrite-the-roadmap-with-estimates-divided-by-30",
+          "title": {
+            "en": "Divide-by-30 roadmap rewrite"
+          }
+        },
+        {
+          "slug": "turn-off-claude-code-commit-and-pr-attribution",
+          "title": {
+            "en": "Claude Code attribution off: commits and PRs"
+          }
+        }
+      ],
+      "changed": [
+        {
+          "slug": "index-your-repo-with-codebase-memory",
+          "title": {
+            "en": "codebase-memory MCP: an index of your repo"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1007,7 +1040,7 @@
       }
     },
     "index-your-repo-with-codebase-memory": {
-      "en": "5695e57eac2dcc0d",
+      "en": "61ed16a4196c17cd",
       "title": {
         "en": "codebase-memory MCP: an index of your repo"
       }
@@ -1028,6 +1061,12 @@
       "en": "86f9c19186190f19",
       "title": {
         "en": "STATE.md and new-session rules for CLAUDE.md"
+      }
+    },
+    "keep-an-impossible-md-of-failed-agent-tasks": {
+      "en": "678fbf5ab7fb0ae1",
+      "title": {
+        "en": "IMPOSSIBLE.md rules for failed agent tasks"
       }
     },
     "keep-fable-as-main-and-delegate-to-opus-subagents": {
@@ -1252,6 +1291,12 @@
         "en": "Setup review by Anthropic's model guide"
       }
     },
+    "rewrite-the-roadmap-with-estimates-divided-by-30": {
+      "en": "1d133bf9a3cf6db7",
+      "title": {
+        "en": "Divide-by-30 roadmap rewrite"
+      }
+    },
     "route-every-skill-by-situation": {
       "en": "0b1d4a1bc9debad2",
       "title": {
@@ -1400,6 +1445,12 @@
       "en": "c491601615b7c763",
       "title": {
         "en": "/learn-taste: design corrections as rules"
+      }
+    },
+    "turn-off-claude-code-commit-and-pr-attribution": {
+      "en": "31a1691e37e6c8f4",
+      "title": {
+        "en": "Claude Code attribution off: commits and PRs"
       }
     },
     "turn-repeat-agent-mistakes-into-lint-rules": {
