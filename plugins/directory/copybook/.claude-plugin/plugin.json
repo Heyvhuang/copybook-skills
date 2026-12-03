@@ -17,12 +17,12 @@
     "agents-md",
     "coding-agents"
   ],
-  "icon": "./assets/copybook.png",
-  "documentationUrl": "https://copybook.page/skills",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://copybook.page/mcp",
   "supportUrl": "https://copybook.page/support",
   "privacyPolicyUrl": "https://copybook.page/privacy",
   "termsOfServiceUrl": "https://copybook.page/terms",
   "skills": [
-    "./skills/copybook-install"
+    "./skills/copybook"
   ]
 }
