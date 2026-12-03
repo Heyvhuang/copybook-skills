@@ -1,6 +1,6 @@
 {
   "name": "copybook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Vox"
@@ -19,5 +19,9 @@
   "displayName": "Copybook",
   "logo": "assets/copybook.png",
   "skills": "./skills/",
-  "mcpServers": "./mcp.json"
+  "mcpServers": {
+    "copybook": {
+      "url": "https://copybook.page/mcp/account"
+    }
+  }
 }

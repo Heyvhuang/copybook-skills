@@ -3,7 +3,20 @@
   "mcpServers": {
     "copybook": {
       "type": "streamable-http",
-      "url": "https://copybook.page/mcp/account"
+      "url": "https://copybook.page/mcp/account",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "client": {
+              "mode": "dcr"
+            },
+            "registrationUrl": "https://rwcyecprxonmwausvvim.supabase.co/auth/v1/oauth/clients/register",
+            "authorizationUrl": "https://rwcyecprxonmwausvvim.supabase.co/auth/v1/oauth/authorize",
+            "tokenUrl": "https://rwcyecprxonmwausvvim.supabase.co/auth/v1/oauth/token"
+          }
+        }
+      }
     }
   }
 }

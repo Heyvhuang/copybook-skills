@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "copybook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Vox",
