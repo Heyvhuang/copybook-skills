@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "copybook",
+  "version": "1.0.0",
+  "description": "Prompts, rules and skills for coding agents, ready to copy.",
+  "author": {
+    "name": "Vox",
+    "url": "https://copybook.page"
+  },
+  "homepage": "https://copybook.page",
+  "repository": "https://github.com/Heyvhuang/copybook-skills",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "skills",
+    "prompts",
+    "agents-md",
+    "coding-agents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Copybook",
+        "shortDescription": "Prompts, rules and skills",
+        "longDescription": "Copybook collects prompts, rules and skills for coding agents such as Claude Code, Codex and Cursor. Each tip began as a post by Vox (@Voxyz_ai) on X and keeps the post's date, a link back to it and the saves readers gave it.\n\nThe Copybook MCP server lets your agent search that library. It finds tips by English words, kind, topic or tool, and returns short cards that say where each text goes. It reads a whole tip with its exact copy text and steps. For one need in your repo, it returns only the parts of a tip to paste, each with an ID. It checks whether the marked text still appears in the current Copybook tip.\n\nThe read-only server needs no sign-in to search; signing in adds update checks for installed text. Its usage records hold your verified Copybook account ID when you sign in, else a weekly code made from your connection's IP address when that address is available, and for a search the words searched with (at most 200 characters, never shown on a page; some text may be replaced by a marker, and names, numbers, keys, addresses or parts of them can still appear); they are deleted after 90 days (copybook.page/privacy).",
+        "developerName": "Vox",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Search tips",
+          "Read exact tip text",
+          "Find paste-ready snippets"
+        ],
+        "websiteURL": "https://copybook.page",
+        "supportURL": "https://copybook.page/support",
+        "privacyPolicyURL": "https://copybook.page/privacy",
+        "termsOfServiceURL": "https://copybook.page/terms",
+        "defaultPrompt": [
+          "Use Copybook to stop my agent from touching unrelated files.",
+          "Add a Copybook rule that keeps my agent from fixing a bug a third time on a guess.",
+          "Find Copybook's HANDOFF.md tip for the next agent."
+        ],
+        "composerIcon": "./assets/copybook.png",
+        "logo": "./assets/copybook.png"
+      }
+    }
+  }
+}

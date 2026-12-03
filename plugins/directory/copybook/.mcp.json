@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "copybook": {
+      "type": "http",
+      "url": "https://copybook.page/mcp/account"
+    }
+  }
+}

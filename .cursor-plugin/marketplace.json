@@ -1,0 +1,13 @@
+{
+  "name": "copybook",
+  "owner": {
+    "name": "Vox"
+  },
+  "plugins": [
+    {
+      "name": "copybook",
+      "source": "plugins/directory/copybook",
+      "description": "Prompts, rules and skills for coding agents, ready to copy."
+    }
+  ]
+}
