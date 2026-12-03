@@ -1,7 +1,7 @@
 {
   "name": "copybook",
   "version": "1.0.50",
-  "description": "Find prompts, rules and skills for your project with the Copybook server.",
+  "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Copybook",
     "url": "https://copybook.page"
@@ -17,7 +17,7 @@
     "agents-md",
     "coding-agents"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/copybook.png",
   "documentationUrl": "https://copybook.page/skills",
   "supportUrl": "https://copybook.page/support",
   "privacyPolicyUrl": "https://copybook.page/privacy",

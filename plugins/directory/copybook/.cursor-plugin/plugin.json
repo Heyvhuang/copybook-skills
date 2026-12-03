@@ -1,0 +1,24 @@
+{
+  "name": "copybook",
+  "version": "1.0.50",
+  "description": "Prompts, rules and skills for coding agents, ready to copy.",
+  "author": {
+    "name": "Vox",
+    "url": "https://copybook.page"
+  },
+  "homepage": "https://copybook.page",
+  "repository": "https://github.com/Heyvhuang/copybook-skills",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "skills",
+    "prompts",
+    "agents-md",
+    "coding-agents"
+  ],
+  "displayName": "Copybook",
+  "logo": "assets/copybook.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

@@ -1,6 +1,6 @@
-# Copybook for Claude Code
+# Copybook directory edition
 
-Ask Claude Code for prompts, rules, skills or setups that fit your project. Copybook searches its online library, checks the options against what your project already uses and shows the exact text before making changes. This edition connects to the Copybook server and includes the skill that guides those steps.
+Ask your coding agent for prompts, rules, skills or setups that fit your project. Copybook searches its online library, checks the options against what your project already uses and shows the exact text before making changes. This edition connects to the Copybook server and includes the skill that guides those steps.
 
 The full offline library is available in the Copybook marketplace. Run `/plugin marketplace add Heyvhuang/copybook-skills` in Claude Code, then `/plugin install copybook@copybook`.
 
