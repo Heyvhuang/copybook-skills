@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "copybook",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Vox",
@@ -42,6 +42,56 @@
         ],
         "composerIcon": "./assets/copybook.png",
         "logo": "./assets/copybook.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search the library for a task",
+              "prompt": "Find a Copybook prompt for reviewing a plan before I start coding.",
+              "tools_triggered": "search_tips",
+              "expected_behavior": "Returns up to three tip cards, each with a title, summary, where to paste it, its saves on X and a link, marked as a match or as related."
+            },
+            {
+              "description": "Get only the part to paste for one need",
+              "prompt": "From Copybook, give me just the part I should paste to review my plan before coding.",
+              "tools_triggered": "find_snippets",
+              "expected_behavior": "Returns one tip with its link and check date, and either the exact text to paste or a short menu of its prompt blocks, each with a block ID."
+            },
+            {
+              "description": "Read a whole tip by its slug",
+              "prompt": "Show the full text of the Copybook tip five-prompts-that-let-the-model-judge.",
+              "tools_triggered": "get_tip",
+              "expected_behavior": "Returns the tip \"Blast radius, red team and 3 more prompts\" with its copy, paste and result steps and the exact text of its five prompts."
+            },
+            {
+              "description": "Browse by kind and topic, then filter",
+              "prompt": "What kinds and topics does Copybook have? Then show the most saved review tips.",
+              "tools_triggered": "list_facets, search_tips",
+              "expected_behavior": "Lists the kinds, topics and tools with a count for each, then returns review tips sorted by saves on X, most saved first."
+            },
+            {
+              "description": "List the skills this connection can use",
+              "prompt": "Which Copybook skills can I use?",
+              "tools_triggered": "list_skills",
+              "expected_behavior": "Lists the free skills with when to use each; signed in with a Copybook Pro account, the Pro skills are listed too, marked Pro. No skill is opened."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Creative writing outside coding agents",
+              "prompt": "Write me a poem about autumn."
+            },
+            {
+              "description": "A single error to explain, which needs no ready-made guidance",
+              "prompt": "Fix this TypeError in my Python script: unsupported operand type(s) for +: int and str."
+            },
+            {
+              "description": "A personal email unrelated to coding agents",
+              "prompt": "Draft an email to my landlord about the rent."
+            }
+          ]
+        }
       }
     }
   }
