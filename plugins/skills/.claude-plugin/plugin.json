@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -44,6 +44,8 @@
     "./skills/run-affected-tests",
     "./skills/find-stale-docs",
     "./skills/optimize-hot-path",
-    "./skills/trim-rules-for-model"
+    "./skills/trim-rules-for-model",
+    "./skills/optimize-agent-usage",
+    "./skills/write-codex-goal"
   ]
 }
