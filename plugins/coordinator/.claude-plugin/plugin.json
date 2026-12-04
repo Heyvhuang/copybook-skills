@@ -1,6 +1,6 @@
 {
   "name": "coordinator",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "One session runs a team of Claude Code and Codex workers through the night: it splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.",
   "author": {
     "name": "Copybook",

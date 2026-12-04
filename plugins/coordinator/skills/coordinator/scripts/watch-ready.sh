@@ -9,10 +9,23 @@
 # without a new READY line: a lane that stopped to ask a question, or crashed.
 RUN=${1:?usage: watch-ready.sh <run-dir> [timeout-seconds] [herdr-session]}
 SESSION=$3
+IFS=$' \t\n' read -r -d '' -a ready_globs <<< "${READY_GLOBS:-}"
+for g in "${ready_globs[@]}"; do
+  case "$g" in
+    /*|*..*) echo "watch-ready: invalid READY_GLOBS (use relative globs without ..)" >&2; exit 2 ;;
+  esac
+done
 mkdir -p "$RUN/tools"; SEEN="$RUN/tools/.ready-seen"
 sig() {
-  local extra=() g
-  for g in $READY_GLOBS; do extra+=("$RUN"/$g); done
+  local IFS= extra=() g path
+  for g in "${ready_globs[@]}"; do
+    for path in "$RUN"/$g; do
+      case "/${path#"$RUN"/}/" in
+        */../*) continue ;;
+      esac
+      extra+=("$path")
+    done
+  done
   { grep -h -E '^[-*>` ]*[A-Z0-9-]+-READY( |$)' "$RUN"/handover-*.md "$RUN"/review-*.md "${extra[@]}" 2>/dev/null | sed -E 's/^[-*>` ]*//'
     [ -f "$RUN/gate/queue.md" ] && awk '/^## /{d=($0 ~ /^## Done[[:space:]]*$/); next} d' "$RUN/gate/queue.md"
   } | sort
