@@ -21,7 +21,7 @@ sig() {
   for g in "${ready_globs[@]}"; do
     for path in "$RUN"/$g; do
       case "/${path#"$RUN"/}/" in
-        */../*) continue ;;
+        */./*|*/../*) continue ;;
       esac
       extra+=("$path")
     done

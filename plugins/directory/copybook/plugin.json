@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "copybook",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Vox",
@@ -54,9 +54,9 @@
             },
             {
               "description": "Get only the part to paste for one need",
-              "prompt": "From Copybook, give me just the part I should paste to review my plan before coding.",
+              "prompt": "From Copybook, give me the exact rule to paste, word for word with its source line, so my coding agent stops touching unrelated files.",
               "tools_triggered": "find_snippets",
-              "expected_behavior": "Returns one tip with its link and check date, and either the exact text to paste or a short menu of its prompt blocks, each with a block ID."
+              "expected_behavior": "Returns the rule from the Copybook tip \"Scope Guard: AGENTS.md rules for small tasks\" word for word, ready to paste into AGENTS.md or CLAUDE.md, with its source line: the tip link and an ID."
             },
             {
               "description": "Read a whole tip by its slug",

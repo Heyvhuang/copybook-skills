@@ -12,7 +12,7 @@ if (!promptPath || !outPath) fail("usage: GEMINI_ROOT=<dir> node gemini.mjs <pro
 
 const rootPath = resolve(process.env.GEMINI_ROOT ?? ".");
 let root;
-try { root = realpathSync(rootPath); } catch { fail("could not resolve GEMINI_ROOT", 2); }
+try { root = realpathSync.native(rootPath); } catch { fail("could not resolve GEMINI_ROOT", 2); }
 const inRoot = (base, file) => {
   const path = relative(base, file);
   return path !== ".." && !path.startsWith(`..${sep}`) && !isAbsolute(path);
@@ -24,15 +24,15 @@ const writeError = "could not write the output file";
 function checkedPath(file, output = false) {
   let target;
   try {
-    target = realpathSync(file);
+    target = realpathSync.native(file);
   } catch {
     const path = resolve(file);
-    if (!inRoot(root, path) && !inRoot(rootPath, path)) refuse();
-    try {
-      const parent = realpathSync(dirname(file));
-      if (!inRoot(root, parent)) refuse();
-      if (output) target = join(parent, basename(file));
-    } catch {}
+    let parent;
+    try { parent = realpathSync.native(dirname(path)); } catch {
+      if (!inRoot(root, path) && !inRoot(rootPath, path)) refuse();
+    }
+    if (parent && !inRoot(root, parent)) refuse();
+    if (parent && output) target = join(parent, basename(path));
   }
   if (target && !inRoot(root, target)) refuse();
   return target;
