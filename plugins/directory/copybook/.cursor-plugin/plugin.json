@@ -1,6 +1,6 @@
 {
   "name": "copybook",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Prompts, rules and skills for coding agents, ready to copy.",
   "author": {
     "name": "Vox"
