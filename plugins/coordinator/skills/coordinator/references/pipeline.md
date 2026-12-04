@@ -4,6 +4,12 @@ Use the project's gate, batch or per PR. Adapt the habits below from the example
 
 ## Gate
 
+`heavy.sh` uses Python 3 and a local `HEAVY_DIR`. The first explicit `HEAVY_SLOTS` sets the directory's slot count. Callers that omit it use the stored count, or two slots while there is no stored count. A different explicit count exits 2. `HEAVY_SLOTS=auto` sets the count using the host sizing rule where supported. To change the count, pause new calls and wait until there are no queued or running jobs, then rewrite `$HEAVY_DIR/slots` with the new count or remove it to use the default until the next explicit setting.
+
+`HEAVY_EXCLUSIVE=1` queues for all slots ahead of later ordinary jobs. `HEAVY_WAIT_MAX` defaults to 7,200 seconds and exits 75 when the slot wait expires. Jobs run without a time limit by default. Set `HEAVY_RUN_MAX` to a positive number of seconds to cap a job's runtime. After giving it up to two seconds to stop, the wrapper exits 124.
+
+When switching from the old shell wrapper, stop new calls and let its queued callers find slots or end before starting the new wrapper. Running holders can finish with the old wrapper. Their PID-only records still count toward capacity, including holders above the configured slot count.
+
 - **Fresh base first.** Confirm the PR head contains the required base before dispatching the gate. Send stale heads back to the owning lane to merge the base.
 - **Split build from the formal gate.** Builders run scoped checks. A separate gate lane runs the full gate and records its verdict for the tested head. On a per-PR gate, publish it on the pushed PR head. Recheck head and base before merge.
 - **What blocks a review.** Show the triggering case and consequence. Block a candidate that handles money incorrectly, loses data, breaks privacy, widens access, sends a wrong message outside the team, breaks a build, deploy or migration, or shows users wrong, missing or contradictory output. A user-visible violation of a project requirement counts. Keep failed or unverified required checks blocking under the project's gate. Put optional coverage, wording preferences and doc tidy-ups in Later. The score (`references/models.md`, Review) only ranks extra findings: a failed or unverified required check, a broken stated requirement or a crossed release boundary blocks whatever its score. The other blockers above apply at or above the project's threshold. State this rule in every review brief.

@@ -37,13 +37,13 @@ Terms: a **provider** is an agent backend with its own account (`claude`, `codex
 
 ## Brief additions
 
-- Completion stays in files. The READY line and the file path also go in the lane's final message, so the report carries them. A lane does not end its turn while a background job it started is still running.
+- Completion stays in files. The READY line and the file path also go in the lane's final message, so the report carries them. A lane waits only for PIDs it started and saved. Use `wait "$pid"` or `kill -0 "$pid"` with a deadline for the wait and for calls it makes. Never identify the job by matching a pattern in `ps` or `pgrep` output.
 - Base: `create_workspace` creates the lane branch at `baseBranch`; `origin/main` gave HEAD = the fetched SHA [trial]. A SHA as `baseBranch` is unverified. The writer brief still checks HEAD against the pinned SHA (`templates/lane-brief.md`).
 - Setup: the trial's new worktree had no `node_modules` [trial], and `P workspace setup <id>` "Allow and run setup" [CLI] suggests setup scripts may wait for approval. The brief installs through `heavy.sh` only what is missing.
 
 ## What does not carry over
 
-- **Coordinator hand-over.** A fresh coordinator session is a new agent: it checks each lane with `get_agent_status`. Reports from lanes the old coordinator started may not reach it (unverified); a follow-up from the new coordinator subscribes it [MCP: `notifyOnFinish` on `send_agent_prompt`].
+- **Coordinator hand-over.** Hand over only through the run files. The outgoing coordinator writes `HANDOVER.md` and its final run-log entry. Before archiving its own agent, it detaches each live lane with `paseo agent detach <id>` and checks with `paseo agent ls --json` that those lanes no longer carry its `paseo.parent-agent-id` label. Archiving a coordinator can otherwise archive its lanes in the same workspace. The incoming coordinator reads the files, records its receipt in the run log, and checks each lane with `get_agent_status`. Coordinators never prompt one another, even to acknowledge receipt. Mutual prompts can subscribe both agents to each other's turn ends and wake them in a loop. Reports from lanes the old coordinator started may not reach the new agent (unverified). Use the READY files and watcher to reconcile them.
 - **Idle release.** Paseo Desktop can release an idle agent's process after a set time (a desktop setting). Whether a follow-up to a released lane keeps its context is unverified: send repairs while the lane is fresh, or carry the full context in the repair.
 - **Unattended stretches.** There is no `STOPPED` signal; an error report for a quota stop or crash is documented [MCP], untested. Before one, arm one deadline wake with `create_heartbeat` (`cron`, `maxRuns: 1`, `expiresIn`) [MCP]; it wakes an idle coordinator [trial]. Delete it after use: each fire is a turn.
 - **Remote machines.** `create_workspace` and `create_agent` take a `serverId` [MCP]; remote lanes stay on Herdr until tested.

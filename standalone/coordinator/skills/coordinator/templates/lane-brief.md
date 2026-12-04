@@ -12,6 +12,9 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 - May edit: <paths>. Must not touch: <other lanes' paths>, production settings, migrations on any hosted database, paid generation, account settings.
 - Base: <sha> (do not rebase onto anything newer unless told). T3, Orca and Paseo writer lanes only: in a fresh T3, Orca or Paseo worktree, first let any running setup hook finish (Orca), then `git fetch origin`; if `<branch>` already exists at `<sha>`, switch to it, if it is absent, `git switch -c <branch> <sha>`, and if it exists at another commit, stop and say so. Then make sure dependencies are installed at that head, through `heavy.sh` if anything is still missing.
 
+## Waiting for a local job
+- Save the PID when you start your job (`cmd & pid=$!`). Wait only for that PID, using `wait "$pid"` or `kill -0 "$pid"`. Give every wait a deadline, including any command the wait calls. Never select the job by matching a command in `ps` or `pgrep` output. A pattern can match another lane or the wait itself.
+
 ## Done means
 - <exact checks, scoped>; evidence paths for each; for UI: shots at <widths> in every theme from the PR preview or a local dev server.
 
@@ -20,7 +23,7 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 - Hand-over <run-dir>/handover-<name>.md: what changed, checks with commands and real results, evidence paths, open questions. For each missing input, unavailable tool or skipped check, say what remains unverified.
 - Its last line, at the start of a line: `<NAME>-READY <PR> <head>` (add URGENT only if the run has an urgent-release grant and users are hit now).
 - Orca lanes: then send `worker_done` with the command Orca injected, `--outcome succeeded` if the brief's work is done or `failed` if not, and `--report-path <run-dir>/handover-<name>.md`.
-- Paseo lanes: then repeat the READY line and the hand-over path as your final message; Paseo hands that message to the coordinator. Don't end your turn while a background job you started is still running.
+- Paseo lanes: then repeat the READY line and the hand-over path as your final message; Paseo hands that message to the coordinator. If a deadline expires, report what is still running with its saved PID and what to do next.
 
 ## Delivery (review lanes, instead of the above)
 - State what blocks this review (`references/pipeline.md`, Gate) and which checks the project requires. Rate each finding from 1 to 10 for how often it would happen and how bad it would be, and give both scores and their product; below <threshold>, put it under Later, unless it involves money, privacy or sign-in with a severity of 8 or more (`references/models.md`, Review). The score only ranks extra findings: a failed required check, a broken stated requirement or a crossed release boundary blocks whatever its score. Put other findings under Later.
