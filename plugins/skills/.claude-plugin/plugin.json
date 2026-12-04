@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -43,6 +43,7 @@
     "./skills/split-boolean-props",
     "./skills/run-affected-tests",
     "./skills/find-stale-docs",
-    "./skills/optimize-hot-path"
+    "./skills/optimize-hot-path",
+    "./skills/trim-rules-for-model"
   ]
 }

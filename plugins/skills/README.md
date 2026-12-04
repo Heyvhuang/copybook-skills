@@ -51,5 +51,6 @@ If you added the copybook marketplace before skills was in it, refresh it first 
 | **[run-affected-tests](./skills/run-affected-tests/SKILL.md)** | Selects and runs the smallest set of affected tests, states why each test belongs, and widens for blind spots the import graph misses. | [CC-BY-4.0](./skills/run-affected-tests/LICENSE) |
 | **[find-stale-docs](./skills/find-stale-docs/SKILL.md)** | Audits doc claims against the codebase and lists each stale line with concrete proof and a one-line fix. | [MIT](./skills/find-stale-docs/LICENSE) |
 | **[optimize-hot-path](./skills/optimize-hot-path/SKILL.md)** | Profiles the real workload, records real calls, and delivers one faster function backed by exact replay checks and median timings across repeated runs. | [MIT](./skills/optimize-hot-path/LICENSE) |
+| **[trim-rules-for-model](./skills/trim-rules-for-model/SKILL.md)** | Names the new model, reads its vendor's prompting guide and removes each rule the model no longer needs from CLAUDE.md and AGENTS.md, with the guide's line quoted, while every project rule stays. | [Apache-2.0](./skills/trim-rules-for-model/LICENSE) |
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video and polish-video-motion's, which run on your own files when their steps call them.
