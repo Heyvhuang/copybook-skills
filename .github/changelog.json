@@ -718,6 +718,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.55",
+      "date": "2026-12-04",
+      "added": [],
+      "changed": [
+        {
+          "slug": "one-agents-md-for-claude-code-and-codex",
+          "title": {
+            "en": "One AGENTS.md for Claude Code and Codex"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1154,7 +1168,7 @@
       }
     },
     "one-agents-md-for-claude-code-and-codex": {
-      "en": "2735b5ec46cf7785",
+      "en": "c545b11cd56cb1ef",
       "title": {
         "en": "One AGENTS.md for Claude Code and Codex"
       }

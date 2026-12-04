@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 30 Nov 2026 · 1.0.38 to 1.0.49
+## Week of 30 Nov 2026 · 1.0.38 to 1.0.55
 
 **Added**
 
@@ -21,6 +21,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)
 - [Decision page rule for long tasks](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)
 - [Less defensive code: 4 AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/less-defensive-code.md)
+- [One AGENTS.md for Claude Code and Codex](./plugins/copybook/skills/codebase-tips/references/one-agents-md-for-both-agents.md)
 - [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
 - [Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)
 - [Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)
