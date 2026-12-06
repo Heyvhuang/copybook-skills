@@ -356,56 +356,129 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ## Skills
 
-Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `skills`.
+Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `copybook-skills`.
 
-In Claude Code:
+A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin, [Copybook in your agent](https://copybook.page/mcp) or `npx skills`. Two routes give you every skill twice.
 
-```text
-/plugin marketplace add Heyvhuang/copybook-skills
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+```bash
+claude plugin marketplace add Heyvhuang/copybook-skills
+claude plugin install copybook-skills@copybook
 ```
 
-```text
-/plugin install skills@copybook
+Then type `/find-root-cause` (in full, `/copybook-skills:find-root-cause`). To update, run `claude plugin marketplace update copybook`, then `claude plugin update copybook-skills@copybook`.
+
+</details>
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+```bash
+codex plugin marketplace add Heyvhuang/copybook-skills
+codex plugin add copybook-skills@copybook
+```
+
+Then type `$find-root-cause`. To update, run `codex plugin marketplace upgrade copybook`, then `codex plugin add copybook-skills@copybook`.
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a cursor
+```
+
+When the installer asks which skills to take, pick them from the table below. Then type `/find-root-cause` in Agent chat. To update, run `npx skills@latest update`.
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong></summary>
+
+```bash
+gemini skills install https://github.com/Heyvhuang/copybook-skills.git --path plugins/copybook-skills/skills
+```
+
+Then ask for the job and name the skill, as in `use find-root-cause on this failing test`; `/skills list` shows what Gemini CLI has. Run the command again to update.
+
+</details>
+
+<details>
+<summary><strong>GitHub Copilot</strong></summary>
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a github-copilot
+```
+
+When the installer asks which skills to take, pick them from the table below. Then name the skill in your prompt, as in `Use the /find-root-cause skill on this failing test`. To update, run `npx skills@latest update`.
+
+</details>
+
+<details>
+<summary><strong>Any other agent</strong></summary>
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a <agent>  # opencode, windsurf, amp, pi; omit -a to choose
+```
+
+When the installer asks which skills to take, pick them from the table below. Then call `find-root-cause` the way your agent calls a skill, `/find-root-cause` in most. To update, run `npx skills@latest update`.
+
+</details>
+
+If you added the copybook marketplace before copybook-skills was in it, refresh it first (`claude plugin marketplace update copybook`, in Codex `codex plugin marketplace upgrade copybook`), or the install says the plugin is not found.
+
+### Moving from `skills`
+
+This plugin was called `skills`. The skills and their names are the same; only the full command changes, from `/skills:find-root-cause` to `/copybook-skills:find-root-cause`. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
+
+```bash
+claude plugin marketplace update copybook
+claude plugin install copybook-skills@copybook --scope user
+claude plugin uninstall skills@copybook --scope user
 ```
 
 In Codex:
 
 ```bash
-codex plugin marketplace add Heyvhuang/copybook-skills
-codex plugin add skills@copybook
+codex plugin marketplace upgrade copybook
+codex plugin add copybook-skills@copybook
+codex plugin remove skills@copybook
 ```
 
-If you added the copybook marketplace before skills was in it, refresh it first (`/plugin marketplace update copybook`, in Codex `codex plugin marketplace upgrade copybook`), or the install says the plugin is not found.
+### What it holds
 
 | Skill | What it does | Licence |
 | :-- | :-- | :-- |
-| **[verify-work-done](./plugins/skills/skills/verify-work-done/SKILL.md)** | Runs the check behind each claim before your agent says the work is done, and names what it did not run. | [MIT](./plugins/skills/skills/verify-work-done/LICENSE) |
-| **[ship-web-video](./plugins/skills/skills/ship-web-video/SKILL.md)** | Gets a finished video onto a web page: small files with no audio track, a poster, the markup and the checks. | [Apache-2.0](./plugins/skills/skills/ship-web-video/LICENSE) |
-| **[find-root-cause](./plugins/skills/skills/find-root-cause/SKILL.md)** | Reproduces a bug, traces it to the line where it starts, proves one cause and fixes every copy; stops after two failed fixes. | [MIT](./plugins/skills/skills/find-root-cause/LICENSE) |
-| **[optimize-react](./plugins/skills/skills/optimize-react/SKILL.md)** | Measures one slow React or Next.js route, fixes the main cause and reports the before and after medians. | [MIT](./plugins/skills/skills/optimize-react/LICENSE) |
-| **[test-in-browser](./plugins/skills/skills/test-in-browser/SKILL.md)** | Clicks through a web flow with Playwright, asserts each step and reports what passed, what failed and what was not checked. | [Apache-2.0](./plugins/skills/skills/test-in-browser/LICENSE.txt) |
-| **[write-video-brief](./plugins/skills/skills/write-video-brief/SKILL.md)** | Plans a launch film or product video before it is built: one message, the beats with seconds, every on-screen line and a SPEC.md. | [Apache-2.0](./plugins/skills/skills/write-video-brief/LICENSE) |
-| **[polish-video-motion](./plugins/skills/skills/polish-video-motion/SKILL.md)** | Polishes a rendered film in three measured rounds (easing, cursor, holds) and lists each change with its second. | [Apache-2.0](./plugins/skills/skills/polish-video-motion/LICENSE) |
-| **[test-ui-worst-case](./plugins/skills/skills/test-ui-worst-case/SKILL.md)** | Renders a component with the worst real data at phone and desktop width, measures what breaks and fixes the component, not the data. | [MIT](./plugins/skills/skills/test-ui-worst-case/LICENSE) |
-| **[review-my-changes](./plugins/skills/skills/review-my-changes/SKILL.md)** | Reviews a branch before merge: follows each changed function to its callers outside the diff, proves each bug by running it and ranks them. | [MIT](./plugins/skills/skills/review-my-changes/LICENSE) |
-| **[write-session-handoff](./plugins/skills/skills/write-session-handoff/SKILL.md)** | Writes one handoff file outside the repo that separates proven checks from stale ones, links existing specs instead of copying them, and redacts secrets so a fresh agent can resume safely. | [MIT](./plugins/skills/skills/write-session-handoff/LICENSE) |
-| **[build-throwaway-prototype](./plugins/skills/skills/build-throwaway-prototype/SKILL.md)** | Builds a throwaway prototype that answers one named design question from one command or one HTML file while leaving production code untouched. | [MIT](./plugins/skills/skills/build-throwaway-prototype/LICENSE) |
-| **[write-issue-briefs](./plugins/skills/skills/write-issue-briefs/SKILL.md)** | Sorts open issues and outside PRs into duplicate, needs info, or ready, reproduces bugs on the current code, and turns each ready item into a brief an agent can build from. | [MIT](./plugins/skills/skills/write-issue-briefs/LICENSE) |
-| **[write-domain-glossary](./plugins/skills/skills/write-domain-glossary/SKILL.md)** | Writes GLOSSARY.md with one term per concept, the aliases to stop using, and every file where two concepts share one word. | [MIT](./plugins/skills/skills/write-domain-glossary/LICENSE) |
-| **[stop-destructive-git](./plugins/skills/skills/stop-destructive-git/SKILL.md)** | Installs a Claude Code PreToolUse hook that parses Bash commands into real tokens and blocks destructive git actions, verified with piped JSON tests. | [MIT](./plugins/skills/skills/stop-destructive-git/LICENSE) |
-| **[check-skill-before-install](./plugins/skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and recommends one pick with a proposed install command. | [MIT](./plugins/skills/skills/check-skill-before-install/LICENSE) |
-| **[check-current-docs](./plugins/skills/skills/check-current-docs/SKILL.md)** | Reads the project lockfile and manifest, checks the official docs or browser guidance for the exact pinned versions, implements the current pattern without deprecated calls, and cites each choice with its URL, version, and date read. | [Apache-2.0](./plugins/skills/skills/check-current-docs/LICENSE) |
-| **[plan-fixes-for-agents](./plugins/skills/skills/plan-fixes-for-agents/SKILL.md)** | Audits the repo read-only and writes ranked, self-contained fix plans with exact verification commands so another agent can land each change cold. | [MIT](./plugins/skills/skills/plan-fixes-for-agents/LICENSE) |
-| **[add-pre-commit-checks](./plugins/skills/skills/add-pre-commit-checks/SKILL.md)** | Sets up a pre-commit hook that formats staged files, type-checks with the project config, and runs related tests, proven by blocked and fast commits. | [MIT](./plugins/skills/skills/add-pre-commit-checks/LICENSE) |
-| **[polish-ui-details](./plugins/skills/skills/polish-ui-details/SKILL.md)** | Finds and applies targeted last-10% fixes for hit areas, tabular digits, named interruptible transitions, first-load motion, reduced motion, balanced headings, and image outlines without changing project tokens or desktop layout. | [MIT](./plugins/skills/skills/polish-ui-details/LICENSE) |
-| **[check-live-deploy](./plugins/skills/skills/check-live-deploy/SKILL.md)** | Verifies that the canonical public URL serves the merged commit past any cache and that the change itself works live, reporting live, not live or unknown with evidence. | [MIT](./plugins/skills/skills/check-live-deploy/LICENSE) |
-| **[split-boolean-props](./plugins/skills/skills/split-boolean-props/SKILL.md)** | Reshapes boolean flags into explicit variants or composed parts, adds the new case without another boolean, and verifies every existing call site renders the same. | [CC-BY-4.0](./plugins/skills/skills/split-boolean-props/LICENSE) |
-| **[run-affected-tests](./plugins/skills/skills/run-affected-tests/SKILL.md)** | Selects and runs the smallest set of affected tests, states why each test belongs, and widens for blind spots the import graph misses. | [CC-BY-4.0](./plugins/skills/skills/run-affected-tests/LICENSE) |
-| **[find-stale-docs](./plugins/skills/skills/find-stale-docs/SKILL.md)** | Audits doc claims against the codebase and lists each stale line with concrete proof and a one-line fix. | [MIT](./plugins/skills/skills/find-stale-docs/LICENSE) |
-| **[optimize-hot-path](./plugins/skills/skills/optimize-hot-path/SKILL.md)** | Profiles the real workload, records real calls, and delivers one faster function backed by exact replay checks and median timings across repeated runs. | [MIT](./plugins/skills/skills/optimize-hot-path/LICENSE) |
-| **[trim-rules-for-model](./plugins/skills/skills/trim-rules-for-model/SKILL.md)** | Names the new model, reads its vendor's prompting guide and removes each rule the model no longer needs from CLAUDE.md and AGENTS.md, with the guide's line quoted, while every project rule stays. | [Apache-2.0](./plugins/skills/skills/trim-rules-for-model/LICENSE) |
-| **[optimize-agent-usage](./plugins/skills/skills/optimize-agent-usage/SKILL.md)** | Moves routine work to a cheaper model, keeps the strongest one for plans and named reviews, sends lookups to the fastest model, and checks the config loads. | [CC-BY-4.0](./plugins/skills/skills/optimize-agent-usage/LICENSE) |
-| **[write-codex-goal](./plugins/skills/skills/write-codex-goal/SKILL.md)** | Writes one /goal prompt for an unattended Codex run that reads each named skill by its path, ends on a finish a command checks, and starts read-only jobs read-only. | [CC-BY-4.0](./plugins/skills/skills/write-codex-goal/LICENSE) |
+| **[verify-work-done](./plugins/copybook-skills/skills/verify-work-done/SKILL.md)** | Runs the check behind each claim before your agent says the work is done, and names what it did not run. | [MIT](./plugins/copybook-skills/skills/verify-work-done/LICENSE) |
+| **[ship-web-video](./plugins/copybook-skills/skills/ship-web-video/SKILL.md)** | Gets a finished video onto a web page: small files with no audio track, a poster, the markup and the checks. | [Apache-2.0](./plugins/copybook-skills/skills/ship-web-video/LICENSE) |
+| **[find-root-cause](./plugins/copybook-skills/skills/find-root-cause/SKILL.md)** | Reproduces a bug, traces it to the line where it starts, proves one cause and fixes every copy; stops after two failed fixes. | [MIT](./plugins/copybook-skills/skills/find-root-cause/LICENSE) |
+| **[optimize-react](./plugins/copybook-skills/skills/optimize-react/SKILL.md)** | Measures one slow React or Next.js route, fixes the main cause and reports the before and after medians. | [MIT](./plugins/copybook-skills/skills/optimize-react/LICENSE) |
+| **[test-in-browser](./plugins/copybook-skills/skills/test-in-browser/SKILL.md)** | Clicks through a web flow with Playwright, asserts each step and reports what passed, what failed and what was not checked. | [Apache-2.0](./plugins/copybook-skills/skills/test-in-browser/LICENSE.txt) |
+| **[write-video-brief](./plugins/copybook-skills/skills/write-video-brief/SKILL.md)** | Plans a launch film or product video before it is built: one message, the beats with seconds, every on-screen line and a SPEC.md. | [Apache-2.0](./plugins/copybook-skills/skills/write-video-brief/LICENSE) |
+| **[polish-video-motion](./plugins/copybook-skills/skills/polish-video-motion/SKILL.md)** | Polishes a rendered film in three measured rounds (easing, cursor, holds) and lists each change with its second. | [Apache-2.0](./plugins/copybook-skills/skills/polish-video-motion/LICENSE) |
+| **[test-ui-worst-case](./plugins/copybook-skills/skills/test-ui-worst-case/SKILL.md)** | Renders a component with the worst real data at phone and desktop width, measures what breaks and fixes the component, not the data. | [MIT](./plugins/copybook-skills/skills/test-ui-worst-case/LICENSE) |
+| **[review-my-changes](./plugins/copybook-skills/skills/review-my-changes/SKILL.md)** | Reviews a branch before merge: follows each changed function to its callers outside the diff, proves each bug by running it and ranks them. | [MIT](./plugins/copybook-skills/skills/review-my-changes/LICENSE) |
+| **[write-session-handoff](./plugins/copybook-skills/skills/write-session-handoff/SKILL.md)** | Writes one handoff file outside the repo that separates proven checks from stale ones, links existing specs instead of copying them, and redacts secrets so a fresh agent can resume safely. | [MIT](./plugins/copybook-skills/skills/write-session-handoff/LICENSE) |
+| **[build-throwaway-prototype](./plugins/copybook-skills/skills/build-throwaway-prototype/SKILL.md)** | Builds a throwaway prototype that answers one named design question from one command or one HTML file while leaving production code untouched. | [MIT](./plugins/copybook-skills/skills/build-throwaway-prototype/LICENSE) |
+| **[write-issue-briefs](./plugins/copybook-skills/skills/write-issue-briefs/SKILL.md)** | Sorts open issues and outside PRs into duplicate, needs info, or ready, reproduces bugs on the current code, and turns each ready item into a brief an agent can build from. | [MIT](./plugins/copybook-skills/skills/write-issue-briefs/LICENSE) |
+| **[write-domain-glossary](./plugins/copybook-skills/skills/write-domain-glossary/SKILL.md)** | Writes GLOSSARY.md with one term per concept, the aliases to stop using, and every file where two concepts share one word. | [MIT](./plugins/copybook-skills/skills/write-domain-glossary/LICENSE) |
+| **[stop-destructive-git](./plugins/copybook-skills/skills/stop-destructive-git/SKILL.md)** | Installs a Claude Code PreToolUse hook that parses Bash commands into real tokens and blocks destructive git actions, verified with piped JSON tests. | [MIT](./plugins/copybook-skills/skills/stop-destructive-git/LICENSE) |
+| **[check-skill-before-install](./plugins/copybook-skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and recommends one pick with a proposed install command. | [MIT](./plugins/copybook-skills/skills/check-skill-before-install/LICENSE) |
+| **[check-current-docs](./plugins/copybook-skills/skills/check-current-docs/SKILL.md)** | Reads the project lockfile and manifest, checks the official docs or browser guidance for the exact pinned versions, implements the current pattern without deprecated calls, and cites each choice with its URL, version, and date read. | [Apache-2.0](./plugins/copybook-skills/skills/check-current-docs/LICENSE) |
+| **[plan-fixes-for-agents](./plugins/copybook-skills/skills/plan-fixes-for-agents/SKILL.md)** | Audits the repo read-only and writes ranked, self-contained fix plans with exact verification commands so another agent can land each change cold. | [MIT](./plugins/copybook-skills/skills/plan-fixes-for-agents/LICENSE) |
+| **[add-pre-commit-checks](./plugins/copybook-skills/skills/add-pre-commit-checks/SKILL.md)** | Sets up a pre-commit hook that formats staged files, type-checks with the project config, and runs related tests, proven by blocked and fast commits. | [MIT](./plugins/copybook-skills/skills/add-pre-commit-checks/LICENSE) |
+| **[polish-ui-details](./plugins/copybook-skills/skills/polish-ui-details/SKILL.md)** | Finds and applies targeted last-10% fixes for hit areas, tabular digits, named interruptible transitions, first-load motion, reduced motion, balanced headings, and image outlines without changing project tokens or desktop layout. | [MIT](./plugins/copybook-skills/skills/polish-ui-details/LICENSE) |
+| **[check-live-deploy](./plugins/copybook-skills/skills/check-live-deploy/SKILL.md)** | Verifies that the canonical public URL serves the merged commit past any cache and that the change itself works live, reporting live, not live or unknown with evidence. | [MIT](./plugins/copybook-skills/skills/check-live-deploy/LICENSE) |
+| **[split-boolean-props](./plugins/copybook-skills/skills/split-boolean-props/SKILL.md)** | Reshapes boolean flags into explicit variants or composed parts, adds the new case without another boolean, and verifies every existing call site renders the same. | [CC-BY-4.0](./plugins/copybook-skills/skills/split-boolean-props/LICENSE) |
+| **[run-affected-tests](./plugins/copybook-skills/skills/run-affected-tests/SKILL.md)** | Selects and runs the smallest set of affected tests, states why each test belongs, and widens for blind spots the import graph misses. | [CC-BY-4.0](./plugins/copybook-skills/skills/run-affected-tests/LICENSE) |
+| **[find-stale-docs](./plugins/copybook-skills/skills/find-stale-docs/SKILL.md)** | Audits doc claims against the codebase and lists each stale line with concrete proof and a one-line fix. | [MIT](./plugins/copybook-skills/skills/find-stale-docs/LICENSE) |
+| **[optimize-hot-path](./plugins/copybook-skills/skills/optimize-hot-path/SKILL.md)** | Profiles the real workload, records real calls, and delivers one faster function backed by exact replay checks and median timings across repeated runs. | [MIT](./plugins/copybook-skills/skills/optimize-hot-path/LICENSE) |
+| **[trim-rules-for-model](./plugins/copybook-skills/skills/trim-rules-for-model/SKILL.md)** | Names the new model, reads its vendor's prompting guide and removes each rule the model no longer needs from CLAUDE.md and AGENTS.md, with the guide's line quoted, while every project rule stays. | [Apache-2.0](./plugins/copybook-skills/skills/trim-rules-for-model/LICENSE) |
+| **[optimize-agent-usage](./plugins/copybook-skills/skills/optimize-agent-usage/SKILL.md)** | Moves routine work to a cheaper model, keeps the strongest one for plans and named reviews, sends lookups to the fastest model, and checks the config loads. | [CC-BY-4.0](./plugins/copybook-skills/skills/optimize-agent-usage/LICENSE) |
+| **[write-codex-goal](./plugins/copybook-skills/skills/write-codex-goal/SKILL.md)** | Writes one /goal prompt for an unattended Codex run that reads each named skill by its path, ends on a finish a command checks, and starts read-only jobs read-only. | [CC-BY-4.0](./plugins/copybook-skills/skills/write-codex-goal/LICENSE) |
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video, polish-video-motion and optimize-agent-usage's, which run on your own files when their steps call them.
 

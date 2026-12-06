@@ -1,0 +1,51 @@
+{
+  "name": "copybook-skills",
+  "version": "1.0.8",
+  "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
+  "author": {
+    "name": "Copybook",
+    "url": "https://copybook.page"
+  },
+  "homepage": "https://github.com/Heyvhuang/copybook-skills/tree/main/plugins/copybook-skills",
+  "repository": "https://github.com/Heyvhuang/copybook-skills",
+  "license": "MIT AND Apache-2.0 AND CC-BY-4.0",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "skills",
+    "coding-agents"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://copybook.page/support",
+  "privacyPolicyUrl": "https://copybook.page/privacy",
+  "termsOfServiceUrl": "https://copybook.page/terms",
+  "skills": [
+    "./skills/verify-work-done",
+    "./skills/ship-web-video",
+    "./skills/find-root-cause",
+    "./skills/optimize-react",
+    "./skills/test-in-browser",
+    "./skills/write-video-brief",
+    "./skills/polish-video-motion",
+    "./skills/test-ui-worst-case",
+    "./skills/review-my-changes",
+    "./skills/write-session-handoff",
+    "./skills/build-throwaway-prototype",
+    "./skills/write-issue-briefs",
+    "./skills/write-domain-glossary",
+    "./skills/stop-destructive-git",
+    "./skills/check-skill-before-install",
+    "./skills/check-current-docs",
+    "./skills/plan-fixes-for-agents",
+    "./skills/add-pre-commit-checks",
+    "./skills/polish-ui-details",
+    "./skills/check-live-deploy",
+    "./skills/split-boolean-props",
+    "./skills/run-affected-tests",
+    "./skills/find-stale-docs",
+    "./skills/optimize-hot-path",
+    "./skills/trim-rules-for-model",
+    "./skills/optimize-agent-usage",
+    "./skills/write-codex-goal"
+  ]
+}

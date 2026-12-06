@@ -1,0 +1,5 @@
+interface:
+  display_name: "skills is now copybook-skills"
+  short_description: "skills is now copybook-skills: shows the commands that switch."
+policy:
+  allow_implicit_invocation: false
