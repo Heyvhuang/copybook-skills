@@ -2,12 +2,13 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 30 Nov 2026 · 1.0.38 to 1.0.55
+## Week of 30 Nov 2026 · 1.0.38 to 1.0.59
 
 **Added**
 
 - [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
 - [Claude Code attribution off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)
+- [Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)
 - [Divide-by-30 roadmap rewrite](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)
 - [IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)
 - [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)

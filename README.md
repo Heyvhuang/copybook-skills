@@ -27,7 +27,7 @@ It is a plugin of its own, with scripts, and its workers run with full access: r
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 131 tips (of the 136 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 132 tips (of the 137 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -96,9 +96,9 @@ copybook ───────────────────
   ···············
 
 › Trim our AGENTS.md
-  Codebase · 1 of 31
+  Codebase · 1 of 32
   ················
-  ······•········
+  ·······•········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -122,7 +122,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 ## What's inside
 
-- **[Codebase](#codebase)** · 31 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 32 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 19 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 31 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
@@ -173,6 +173,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Clean Code agent rules: unclebob/ub-mode](./plugins/copybook/skills/codebase-tips/references/ub-mode-clean-code-agent-rules.md)** `ub-mode-clean-code-agent-rules`<br>Your agent's code hides bugs and its tests fool you: a skill it follows on every change, with crapper, dryer and mutator checks. | 312 |
 | **[Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)** `outdated-claude-md-review`<br>Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | 219 |
 | **[Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>The agent keeps making one mistake: the right way in a helper, the old way banned by lint, an error that names the helper to use. | 184 |
+| **[Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)** `settings-that-block-env-reads`<br>Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. | 133 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
 | **[Claude Code attribution off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to its commits and a Generated line to its PRs: one setting hides both, in one repo or all. |  |
 | **[IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Failed agent tasks vanish with the session: an IMPOSSIBLE.md entry each, with prompt and failed check, to rerun on new models. |  |

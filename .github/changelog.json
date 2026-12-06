@@ -732,6 +732,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.59",
+      "date": "2026-12-06",
+      "added": [
+        {
+          "slug": "claude-code-settings-that-block-env-and-key-reads",
+          "title": {
+            "en": "Claude Code settings that block .env and key reads"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -913,6 +927,12 @@
       "en": "745beb89bbb889a3",
       "title": {
         "en": "TasteSkill v2 AI-look check"
+      }
+    },
+    "claude-code-settings-that-block-env-and-key-reads": {
+      "en": "5895383299171d76",
+      "title": {
+        "en": "Claude Code settings that block .env and key reads"
       }
     },
     "content-team-of-9-skill-sets-in-claude-code": {
