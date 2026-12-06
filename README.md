@@ -27,11 +27,11 @@ It is a plugin of its own, with scripts, and its workers run with full access: r
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 132 tips (of the 137 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 134 tips (of the 139 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 176K+ saves, as of 1 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 176K+ saves, as of 3 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -123,7 +123,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 ## What's inside
 
 - **[Codebase](#codebase)** · 32 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 19 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 21 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 31 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
@@ -132,7 +132,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 To open Copybook yourself, type `/copybook:copybook` (or `/copybook`). In Codex, type `$copybook`. To browse a topic, use a command such as `/copybook:design-tips`. Add the tip's name to use it.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 1 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 3 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -205,6 +205,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[3 checks before installing a skill](./plugins/copybook/skills/review-tips/references/3-checks-before-a-skill-install.md)** `3-checks-before-a-skill-install`<br>Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. | 308 |
 | **[1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)** `1-1-on-your-week-from-git-log`<br>Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. | 192 |
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 143 |
+| **[Skill audit: name-only and unused skills](./plugins/copybook/skills/review-tips/references/skill-audit-name-only-unused.md)** `skill-audit-name-only-unused`<br>With many skills, the least-used show by name only and get picked less: budget raised, descriptions trigger-first, unused listed. | 79 |
+| **[AI-written code review: 5 checks](./plugins/copybook/skills/review-tips/references/ai-written-code-review-5-checks.md)** `ai-written-code-review-5-checks`<br>An agent's diff can pass its tests and still break things: five checks a fresh session runs, then APPROVE or CHANGES. |  |
 | **[Divide-by-30 roadmap rewrite](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>Agents build faster but the plan runs at human pace: estimates cut to a thirtieth, blockers sorted, tests with kill dates. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 | **[Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>All checks pass and a bug still ships: each check's command, output and coverage, and for each pass one bug it would let through. |  |

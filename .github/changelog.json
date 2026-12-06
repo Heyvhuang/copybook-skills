@@ -746,6 +746,26 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.60",
+      "date": "2026-12-06",
+      "added": [
+        {
+          "slug": "audit-claude-code-skills-cut-to-bare-names",
+          "title": {
+            "en": "Skill audit: name-only and unused skills"
+          }
+        },
+        {
+          "slug": "review-an-ai-written-diff-with-five-checks",
+          "title": {
+            "en": "AI-written code review: 5 checks"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -801,6 +821,12 @@
       "en": "fcc85981c243b72a",
       "title": {
         "en": "Hallmark: audit and redesign AI-looking pages"
+      }
+    },
+    "audit-claude-code-skills-cut-to-bare-names": {
+      "en": "d0f2e6de6558c317",
+      "title": {
+        "en": "Skill audit: name-only and unused skills"
       }
     },
     "audit-claude-code-token-waste-on-opus-5-5": {
@@ -1287,6 +1313,12 @@
       "en": "e4a60b0a6cd9486d",
       "title": {
         "en": "REA: take apart another app's feature"
+      }
+    },
+    "review-an-ai-written-diff-with-five-checks": {
+      "en": "272fdc7f979b0d86",
+      "title": {
+        "en": "AI-written code review: 5 checks"
       }
     },
     "review-old-rules-with-anthropics-fable-5-2-guide": {

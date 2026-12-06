@@ -1,6 +1,6 @@
-# Review · 19 tips
+# Review · 21 tips
 
-Copybook's 19 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
+Copybook's 21 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -20,6 +20,8 @@ Copybook's 19 tips on review. The order is by saves, not by fit: read the whole 
 | 3-checks-before-a-skill-install | Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. |
 | 1-1-on-your-week-from-git-log | Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. |
 | state-machine-check | Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. |
+| skill-audit-name-only-unused | With many skills, the least-used show by name only and get picked less: budget raised, descriptions trigger-first, unused listed. |
+| ai-written-code-review-5-checks | An agent's diff can pass its tests and still break things: five checks a fresh session runs, then APPROVE or CHANGES. |
 | divide-by-30-roadmap-rewrite | Agents build faster but the plan runs at human pace: estimates cut to a thirtieth, blockers sorted, tests with kill dates. |
 | parallel-cloud-pr-checks | PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |
 | passing-check-rule | All checks pass and a bug still ships: each check's command, output and coverage, and for each pass one bug it would let through. |
