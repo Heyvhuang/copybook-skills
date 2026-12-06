@@ -27,11 +27,11 @@ It is a plugin of its own, with scripts, and its workers run with full access: r
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 134 tips (of the 139 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 135 tips (of the 140 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 176K+ saves, as of 3 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 180K+ saves, as of 4 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -123,7 +123,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 ## What's inside
 
 - **[Codebase](#codebase)** · 32 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 21 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 22 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 31 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
@@ -132,7 +132,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 To open Copybook yourself, type `/copybook` (in full, `/copybook:copybook`). In Codex, type `$copybook`. Add the tip's name to use it.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 3 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 4 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -186,6 +186,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | Tip | Saves |
 | :-- | :-: |
 | **[Tailscale preview links on your phone: a rule](./plugins/copybook/skills/review-tips/references/tailscale-preview-links.md)** `tailscale-preview-links`<br>Agent links that say localhost: Tailscale links to previews, review pages and dashboards that open right on your phone. | 4.2K |
+| **[Post-quantum encryption map for your codebase](./plugins/copybook/skills/review-tips/references/post-quantum-encryption-map.md)** `post-quantum-encryption-map`<br>Code that still relies on RSA, ECC or Diffie-Hellman: one row per use with its post-quantum replacement, long-lived secrets first. | 4K |
 | **[Bug-score rule for Astra's code reviews](./plugins/copybook/skills/review-tips/references/bug-score-rule-for-astra.md)** `bug-score-rule-for-astra`<br>Astra flags bugs that almost never happen and Opus fixes each one: bugs scored, low scores filed as issues, code left alone. | 3.2K |
 | **[Blast radius, red team and 3 more prompts](./plugins/copybook/skills/review-tips/references/blast-radius-and-4-more-prompts.md)** `blast-radius-and-4-more-prompts`<br>'Fix this bug' hands you defaults: what your diff touches, an end-to-end goal, a red-teamed plan, a user walk, a thinking budget. | 1.4K |
 | **[iOS simulator UI bug check with iPhone Duo](./plugins/copybook/skills/review-tips/references/ios-simulator-ui-bug-check.md)** `ios-simulator-ui-bug-check`<br>UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. | 984 |

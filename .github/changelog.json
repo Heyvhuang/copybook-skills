@@ -766,6 +766,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.64",
+      "date": "2026-12-06",
+      "added": [
+        {
+          "slug": "post-quantum-encryption-map-for-your-codebase",
+          "title": {
+            "en": "Post-quantum encryption map for your codebase"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1265,6 +1279,12 @@
       "en": "d9a435d985eb03b8",
       "title": {
         "en": "Pixel art rendering rules for CLAUDE.md"
+      }
+    },
+    "post-quantum-encryption-map-for-your-codebase": {
+      "en": "002f8bb029cf6449",
+      "title": {
+        "en": "Post-quantum encryption map for your codebase"
       }
     },
     "profile-the-5-slowest-spots-instead-of-adding-a-cache": {
