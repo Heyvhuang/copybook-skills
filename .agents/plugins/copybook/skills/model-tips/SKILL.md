@@ -2,6 +2,7 @@
 name: model-tips
 description: "Models and cost · 16 tips: model pairings, effort, cache timing, leftover quota."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Models and cost · 16 tips

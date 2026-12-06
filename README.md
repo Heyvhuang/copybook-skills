@@ -37,7 +37,7 @@ The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_a
 
 ## Install
 
-The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. It adds 8 skills to your agent's list: one that loads by itself and 7 topic menus you open yourself.
+The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. It adds 8 skills: `copybook`, which loads by itself, and the 7 topic lists it reads. In Claude Code's / menu only `/copybook` shows.
 
 ### Claude Code
 
@@ -130,15 +130,13 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-To open Copybook yourself, type `/copybook:copybook` (or `/copybook`). In Codex, type `$copybook`. To browse a topic, use a command such as `/copybook:design-tips`. Add the tip's name to use it.
+To open Copybook yourself, type `/copybook` (in full, `/copybook:copybook`). In Codex, type `$copybook`. Add the tip's name to use it.
 
 Grouped by topic, most saved first; saves counted between 22 Jul and 3 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
 ### Codebase
-
-`/copybook:codebase-tips`
 
 <details>
 <summary>Open the list</summary>
@@ -182,8 +180,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ### Review
 
-`/copybook:review-tips`
-
 <details>
 <summary>Open the list</summary>
 
@@ -214,8 +210,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 </details>
 
 ### Design
-
-`/copybook:design-tips`
 
 <details>
 <summary>Open the list</summary>
@@ -258,8 +252,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ### Long runs
 
-`/copybook:long-run-tips`
-
 <details>
 <summary>Open the list</summary>
 
@@ -288,8 +280,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ### Models and cost
 
-`/copybook:model-tips`
-
 <details>
 <summary>Open the list</summary>
 
@@ -316,8 +306,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ### Launch
 
-`/copybook:launch-tips`
-
 <details>
 <summary>Open the list</summary>
 
@@ -340,8 +328,6 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 ### Writing
 
-`/copybook:writing-tips`
-
 <details>
 <summary>Open the list</summary>
 
@@ -358,7 +344,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `copybook-skills`.
 
-A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin, [Copybook in your agent](https://copybook.page/mcp) or `npx skills`. Two routes give you every skill twice.
+A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either; its / menu holds only the Pro skills.
 
 <details>
 <summary><strong>Claude Code</strong></summary>

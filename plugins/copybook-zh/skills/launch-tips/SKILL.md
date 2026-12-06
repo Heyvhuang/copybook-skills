@@ -2,6 +2,7 @@
 name: launch-tips
 description: "Launch · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Launch · 12 tips

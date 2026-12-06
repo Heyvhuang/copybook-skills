@@ -2,6 +2,7 @@
 name: codebase-tips
 description: "Codebase · 32 tips: repo index and map, coding principles, AGENTS.md, scope rules."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Codebase · 32 tips

@@ -2,6 +2,7 @@
 name: design-tips
 description: "Design · 31 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Design · 31 tips

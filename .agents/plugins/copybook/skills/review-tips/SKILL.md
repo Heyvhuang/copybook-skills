@@ -2,6 +2,7 @@
 name: review-tips
 description: "Review · 21 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Review · 21 tips

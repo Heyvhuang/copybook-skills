@@ -2,6 +2,7 @@
 name: long-run-tips
 description: "Long runs · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Long runs · 18 tips

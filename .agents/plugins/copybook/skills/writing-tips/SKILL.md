@@ -2,6 +2,7 @@
 name: writing-tips
 description: "Writing · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs."
 disable-model-invocation: true
+user-invocable: false
 ---
 
 # Writing · 4 tips

@@ -4,7 +4,7 @@ Popular open-source skills for coding agents, rewritten by Copybook. Each loads 
 
 ## Install
 
-A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin, [Copybook in your agent](https://copybook.page/mcp) or `npx skills`. Two routes give you every skill twice.
+A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either; its / menu holds only the Pro skills.
 
 <details>
 <summary><strong>Claude Code</strong></summary>
