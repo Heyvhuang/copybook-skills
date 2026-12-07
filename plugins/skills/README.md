@@ -1,6 +1,6 @@
 # skills
 
-Renamed to copybook-skills, with the same 27 skills under the same names. Install copybook-skills@copybook and remove skills@copybook.
+Renamed to copybook-skills. Your existing skills keep their names. Install copybook-skills@copybook and remove skills@copybook.
 
 In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
 

@@ -78,7 +78,7 @@ If you added the copybook marketplace before copybook-skills was in it, refresh 
 
 ## Moving from `skills`
 
-This plugin was called `skills`. The skills and their names are the same; only the full command changes, from `/skills:find-root-cause` to `/copybook-skills:find-root-cause`. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
+This plugin was called `skills`. Your existing skills keep their names. The full command changes from `/skills:find-root-cause` to `/copybook-skills:find-root-cause`. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
 
 ```bash
 claude plugin marketplace update copybook
@@ -124,6 +124,9 @@ codex plugin remove skills@copybook
 | **[optimize-hot-path](./skills/optimize-hot-path/SKILL.md)** | Profiles the real workload, records real calls, and delivers one faster function backed by exact replay checks and median timings across repeated runs. | [MIT](./skills/optimize-hot-path/LICENSE) |
 | **[trim-rules-for-model](./skills/trim-rules-for-model/SKILL.md)** | Names the new model, reads its vendor's prompting guide and removes each rule the model no longer needs from CLAUDE.md and AGENTS.md, with the guide's line quoted, while every project rule stays. | [Apache-2.0](./skills/trim-rules-for-model/LICENSE) |
 | **[optimize-agent-usage](./skills/optimize-agent-usage/SKILL.md)** | Moves routine work to a cheaper model, keeps the strongest one for plans and named reviews, sends lookups to the fastest model, and checks the config loads. | [CC-BY-4.0](./skills/optimize-agent-usage/LICENSE) |
+| **[debug-flaky-tests](./skills/debug-flaky-tests/SKILL.md)** | Measures how often a test fails, isolates the cause, and repeats the failing case after fixing it. | [MIT](./skills/debug-flaky-tests/LICENSE) |
+| **[fix-failing-pr-checks](./skills/fix-failing-pr-checks/SKILL.md)** | Reads a pull request’s failed checks, fixes their causes, and checks the full set after each push. | [MIT](./skills/fix-failing-pr-checks/LICENSE) |
+| **[design-cli-for-agents](./skills/design-cli-for-agents/SKILL.md)** | Gives a command-line tool discoverable help, non-interactive input, useful errors, and safe retries. | [MIT](./skills/design-cli-for-agents/LICENSE) |
 | **[write-codex-goal](./skills/write-codex-goal/SKILL.md)** | Writes one /goal prompt for an unattended Codex run that reads each named skill by its path, ends on a finish a command checks, and starts read-only jobs read-only. | [CC-BY-4.0](./skills/write-codex-goal/LICENSE) |
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video, polish-video-motion and optimize-agent-usage's, which run on your own files when their steps call them.

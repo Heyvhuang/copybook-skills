@@ -1,7 +1,7 @@
 {
   "name": "skills",
-  "version": "1.0.9",
-  "description": "Renamed to copybook-skills, with the same 27 skills under the same names. Install copybook-skills@copybook and remove skills@copybook.",
+  "version": "1.0.10",
+  "description": "Renamed to copybook-skills. Your existing skills keep their names. Install copybook-skills@copybook and remove skills@copybook.",
   "author": {
     "name": "Copybook",
     "url": "https://copybook.page"
