@@ -2,6 +2,31 @@
 
 <https://copybook.page>
 
+## Most copied
+
+The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
+
+- [Coordinator skill for Claude Code and Codex](https://copybook.page/t/coordinator-skill-for-claude-code-and-codex)
+- [5 design prompts, from references to polish](https://copybook.page/t/five-design-prompts-from-references-to-polish)
+- [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders)
+- [HTML page prompt: less text, more diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance)
+- [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code)
+- [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md)
+- [Setup review by Anthropic's model guide](https://copybook.page/t/review-your-setup-with-anthropics-model-guide)
+- [Pre-launch site check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site)
+- [Vibe-coding cleanup: 5 Codex /goal prompts](https://copybook.page/t/five-goal-prompts-to-clean-up-after-vibe-coding)
+- [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research)
+- [codebase-memory MCP: an index of your repo](https://copybook.page/t/index-your-repo-with-codebase-memory)
+- [Parallel PR checks with claude --cloud](https://copybook.page/t/parallel-pr-checks-with-claude-cloud-sessions)
+- [Codex setup review by OpenAI's GPT-6.2 guide](https://copybook.page/t/review-your-codex-setup-with-openais-gpt-6-2-guide)
+- [Unslop prompt for pages that look AI-made](https://copybook.page/t/unslop-prompt-for-pages-that-look-ai-made)
+- [UI/UX audit as a senior designer](https://copybook.page/t/ui-ux-audit-with-a-senior-designer-prompt)
+- [Old-rules review for Astra, by OpenAI's guide](https://copybook.page/t/have-astra-review-your-old-rules-against-openais-guide)
+- [STATE.md and new-session rules for CLAUDE.md](https://copybook.page/t/keep-a-state-md-and-start-new-sessions-to-cut-usage)
+- [Screenshot-first UI rebuild prompt](https://copybook.page/t/screenshot-every-page-then-rebuild-the-ui)
+- [Clean Code agent rules: unclebob/ub-mode](https://copybook.page/t/install-ub-mode-the-clean-code-authors-rules-for-agents)
+- [huashu-art-motion: animation in 35 art styles](https://copybook.page/t/animate-in-35-art-styles-with-huashu-art-motion)
+
 ## Coordinator
 
 One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.

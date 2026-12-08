@@ -2,6 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
+## Week of 7 Dec 2026 · 1.0.66
+
+**Changed**
+
+- [Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)
+
 ## Week of 30 Nov 2026 · 1.0.38 to 1.0.64
 
 **Added**
