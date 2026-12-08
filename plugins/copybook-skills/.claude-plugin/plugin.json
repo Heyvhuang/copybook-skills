@@ -1,6 +1,6 @@
 {
   "name": "copybook-skills",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
