@@ -13,7 +13,7 @@ The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
 - [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code)
 - [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md)
 - [Setup review by Anthropic's model guide](https://copybook.page/t/review-your-setup-with-anthropics-model-guide)
-- [Pre-launch site check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site)
+- [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site)
 - [Vibe-coding cleanup: 5 Codex /goal prompts](https://copybook.page/t/five-goal-prompts-to-clean-up-after-vibe-coding)
 - [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research)
 - [codebase-memory MCP: an index of your repo](https://copybook.page/t/index-your-repo-with-codebase-memory)
@@ -198,7 +198,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Repeat mistakes as helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>The agent keeps making one mistake: the right way in a helper, the old way banned by lint, an error that names the helper to use. | 184 |
 | **[Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)** `settings-that-block-env-reads`<br>Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. | 139 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
-| **[Claude Code attribution off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to its commits and a Generated line to its PRs: one setting hides both, in one repo or all. |  |
+| **[Claude Code Co-Authored-By off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to commits and a Generated line to PRs: one setting hides both, tested on Claude Code 2.1.333. |  |
 | **[IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Failed agent tasks vanish with the session: an IMPOSSIBLE.md entry each, with prompt and failed check, to rerun on new models. |  |
 
 </details>
@@ -337,7 +337,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Pre-launch site check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)** `pre-launch-site-check-20-items`<br>A vibe-coded site about to go live: design, mobile, every state, real-user flows and launch details, fixed in one pass. | 6.9K |
+| **[Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)** `pre-launch-site-check-20-items`<br>A vibe-coded site about to go live: design, mobile, states and launch details fixed in one pass, followed in 10 of 10 test runs. | 6.9K |
 | **[Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)** `pre-launch-check-site-speed`<br>A vibe-coded site that loads slowly: images, fonts, frontend, database, APIs and servers, fixed in one pass and re-measured. | 3.2K |
 | **[Pre-launch check: 4 test subagents](./plugins/copybook/skills/launch-tips/references/pre-launch-4-test-subagents.md)** `pre-launch-4-test-subagents`<br>Try to break it yourself first: 16 questions on security, data, flows and environment, issues ranked by severity, then fixed. | 2.1K |
 | **[A free tool page for users from Google search](./plugins/copybook/skills/launch-tips/references/free-tool-page-for-google-search.md)** `free-tool-page-for-google-search`<br>Users from Google search: 3 free tools people already search for, your pick built as an SEO page with one button to your app. | 1.5K |
@@ -515,7 +515,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[clean-mac-disk](./standalone/tips/clean-mac-disk/SKILL.md)** | Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | [Disk map of dev leftovers](https://copybook.page/t/map-your-disk-before-cleaning-up-dev-leftovers) |
 | **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
 | **[add-writing-rules](./standalone/tips/add-writing-rules/SKILL.md)** | Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md) |
-| **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | A vibe-coded site about to go live: design, mobile, every state, real-user flows and launch details, fixed in one pass. | [Pre-launch site check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
+| **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | A vibe-coded site about to go live: design, mobile, states and launch details fixed in one pass, followed in 10 of 10 test runs. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
 | **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | Looking for a startup idea people would pay for: a night of quoted, linked complaints, then 3 scored ideas with a 14-day MVP plan. | [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |
 
 ## When something goes wrong

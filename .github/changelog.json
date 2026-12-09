@@ -932,7 +932,7 @@
     "check-20-things-before-shipping-a-vibe-coded-site": {
       "en": "ff6b9e3fd9d055cf",
       "title": {
-        "en": "Pre-launch site check: 20 page items"
+        "en": "Vibe-coded site pre-launch check: 20 page items"
       }
     },
     "check-20-things-that-slow-a-vibe-coded-site-down": {
@@ -1550,7 +1550,7 @@
     "turn-off-claude-code-commit-and-pr-attribution": {
       "en": "31a1691e37e6c8f4",
       "title": {
-        "en": "Claude Code attribution off: commits and PRs"
+        "en": "Claude Code Co-Authored-By off: commits and PRs"
       }
     },
     "turn-repeat-agent-mistakes-into-lint-rules": {
