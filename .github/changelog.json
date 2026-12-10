@@ -1016,7 +1016,7 @@
     "end-bug-fix-loops-with-4-rules": {
       "en": "e594774391313f26",
       "title": {
-        "en": "Bug-fix loop rules for CLAUDE.md or AGENTS.md"
+        "en": "Claude Code stuck in a bug-fix loop: 4 rules"
       }
     },
     "fake-busy-check-from-todays-git-history": {
@@ -1352,7 +1352,7 @@
     "review-an-ai-written-diff-with-five-checks": {
       "en": "272fdc7f979b0d86",
       "title": {
-        "en": "AI-written code review: 5 checks"
+        "en": "AI code review checklist: 5 checks"
       }
     },
     "review-old-rules-with-anthropics-fable-5-2-guide": {
