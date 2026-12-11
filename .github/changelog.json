@@ -794,6 +794,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.72",
+      "date": "2026-12-11",
+      "added": [
+        {
+          "slug": "redesign-a-page-with-nano-banana-3-in-claude-code",
+          "title": {
+            "en": "Nano Banana 3 page redesign in Claude Code"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -896,7 +910,7 @@
     "before-implementing-prompt-for-codex": {
       "en": "ac7243678eaaf237",
       "title": {
-        "en": "Investigate-and-plan prompt for Codex"
+        "en": "Codex plan prompt: stop before implementing"
       }
     },
     "bug-score-rule-for-astras-code-reviews": {
@@ -1325,6 +1339,12 @@
         "en": "Code and direction review prompts"
       }
     },
+    "redesign-a-page-with-nano-banana-3-in-claude-code": {
+      "en": "d004f3ad66e7e925",
+      "title": {
+        "en": "Nano Banana 3 page redesign in Claude Code"
+      }
+    },
     "refero-style-prompt-with-a-design-plan-first": {
       "en": "f5378c4f3fa90651",
       "title": {
@@ -1508,7 +1528,7 @@
     "stop-codex-astra-spawning-subagents-by-default": {
       "en": "502347ba87f9aa60",
       "title": {
-        "en": "Codex: Astra without default subagents"
+        "en": "Codex subagents burning quota: Astra rule"
       }
     },
     "stop-codex-writing-code-too-defensively": {

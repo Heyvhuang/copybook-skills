@@ -2,7 +2,11 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 7 Dec 2026 · 1.0.66
+## Week of 7 Dec 2026 · 1.0.66 to 1.0.72
+
+**Added**
+
+- [Nano Banana 3 page redesign in Claude Code](./plugins/copybook/skills/design-tips/references/nano-banana-3-page-redesign.md)
 
 **Changed**
 

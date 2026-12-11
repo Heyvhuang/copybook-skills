@@ -52,11 +52,11 @@ It is a plugin of its own, with scripts, and its workers run with full access: r
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 135 tips (of the 140 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 136 tips (of the 141 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 180K+ saves, as of 6 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 183K+ saves, as of 9 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -116,9 +116,9 @@ copybook ───────────────────
   ······•·····
 
 › This page looks AI-made
-  Design · 1 of 31
+  Design · 1 of 32
   ···············•
-  ···············
+  ················
 
 › Trim our AGENTS.md
   Codebase · 1 of 32
@@ -149,7 +149,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 - **[Codebase](#codebase)** · 32 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 22 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 31 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 32 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
@@ -157,7 +157,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 To open Copybook yourself, type `/copybook` (in full, `/copybook:copybook`). In Codex, type `$copybook`. Add the tip's name to use it.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 6 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 9 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -175,7 +175,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Disk map of dev leftovers](./plugins/copybook/skills/codebase-tips/references/disk-map-of-dev-leftovers.md)** `disk-map-of-dev-leftovers`<br>Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | 2K |
 | **[One AGENTS.md for Claude Code and Codex](./plugins/copybook/skills/codebase-tips/references/one-agents-md-for-both-agents.md)** `one-agents-md-for-both-agents`<br>Two agents, one rules file: plan first, smallest change, subagent roles, own the bug, verify before done, Lessons per correction. | 1.9K |
 | **[Untangle /goal for spaghetti code](./plugins/copybook/skills/codebase-tips/references/untangle-goal.md)** `untangle-goal`<br>Months of vibe coding left the code in knots: an HTML wiring diagram, the worst numbered in red, then fixes tested one by one. | 1.7K |
-| **[Investigate-and-plan prompt for Codex](./plugins/copybook/skills/codebase-tips/references/investigate-and-plan-prompt.md)** `investigate-and-plan-prompt`<br>Before it implements on a guess: repo read, goal restated, assumptions and plan listed, then a stop for your approval. | 1.7K |
+| **[Codex plan prompt: stop before implementing](./plugins/copybook/skills/codebase-tips/references/investigate-and-plan-prompt.md)** `investigate-and-plan-prompt`<br>Codex implements on a guess: repo read, goal restated, assumptions and plan listed, stop for approval; 3 of 3 runs vs 0. | 1.7K |
 | **[Repeated PR comments as AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/pr-comments-as-agents-md-rules.md)** `pr-comments-as-agents-md-rules`<br>A reviewer keeps flagging the same things: 50 recent PRs scanned, issues ranked by count, your picks written into AGENTS.md. | 1.6K |
 | **[Archify: system diagrams from code](./plugins/copybook/skills/codebase-tips/references/archify-system-diagrams.md)** `archify-system-diagrams`<br>A system you have to explain: an HTML diagram you can search, trace up and downstream, compare across versions, export as PNG. | 1.6K |
 | **[REA: take apart another app's feature](./plugins/copybook/skills/codebase-tips/references/rea-take-apart-a-feature.md)** `rea-take-apart-a-feature`<br>A feature you like and can't see how it's built: taken down layer by layer, each finding with evidence, then a plan for your own. | 1.5K |
@@ -244,6 +244,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | :-- | :-: |
 | **[Two AGENTS.md lines: less text, UX/DX/AX](./plugins/copybook/skills/design-tips/references/two-agents-md-lines.md)** `two-agents-md-lines`<br>Clean up decorative page copy such as a redundant tagline or eyebrow. Keep functional labels and instructions. | 15K |
 | **[huashu-art-motion: animation in 35 art styles](./plugins/copybook/skills/design-tips/references/huashu-art-motion-35-art-styles.md)** `huashu-art-motion-35-art-styles`<br>You want Van Gogh, Monet or Bauhaus moving: drawn in code, and a delivery check rejects any film where almost nothing moves. | 3.8K |
+| **[Nano Banana 3 page redesign in Claude Code](./plugins/copybook/skills/design-tips/references/nano-banana-3-page-redesign.md)** `nano-banana-3-page-redesign`<br>Opus 5.5 hand-draws ugly SVGs: your page reimagined by Nano Banana 3, then built from real icons, logos and layered SVGs. | 2.6K |
 | **[8 frontend reference sites for CLAUDE.md](./plugins/copybook/skills/design-tips/references/8-frontend-reference-sites.md)** `8-frontend-reference-sites`<br>Stuck on style, components, motion, a demo video or polish: 8 sites sorted by that, saved so Claude Code knows which to use. | 1.7K |
 | **[Clickable library of 120 motion samples](./plugins/copybook/skills/design-tips/references/120-sample-motion-library.md)** `120-sample-motion-library`<br>Motion effects you pick by clicking: 120 labelled samples in 5 packs; tick the ones you like and Claude Code builds them in. | 1.7K |
 | **[good-css: CSS check for a vibe-coded site](./plugins/copybook/skills/design-tips/references/good-css-css-check.md)** `good-css-css-check`<br>Hover stuck on phones, forms red before anyone types: 47 modern CSS techniques and a list of what your styles get wrong. | 1.5K |
@@ -325,7 +326,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Fable main, Opus subagents: 3 settings](./plugins/copybook/skills/model-tips/references/fable-main-opus-subagents.md)** `fable-main-opus-subagents`<br>Fable quota going fast: 3 settings send reading and lookups to half-price Opus subagents; Fable keeps the judgment. | 715 |
 | **[Setup check: OpenAI's 5 cheap-harness rules](./plugins/copybook/skills/model-tips/references/openais-5-cheap-harness-rules.md)** `openais-5-cheap-harness-rules`<br>Is your setup as cheap as OpenAI's harness: pass or fail on each of its 5 rules, with the file and the one thing to change. | 715 |
 | **[STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)** `state-md-and-new-session-rules`<br>Using up your Claude Code limit: a STATE.md per task, a summary to switch chats at each approved milestone or 200 thousand tokens. | 703 |
-| **[Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)** `astra-without-default-subagents`<br>Astra burns quota faster than Sol: default-subagent rules gone, one line so it does the task and the checks itself. | 686 |
+| **[Codex subagents burning quota: Astra rule](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)** `astra-without-default-subagents`<br>Astra burns Codex quota on subagents: rules that spawn them gone, solo by default; 3 of 3 runs vs 0 on one bug fix. | 686 |
 | **[Token waste audit for Claude Code on Opus 5.5](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Where your setup wastes tokens each turn: measured, each instruction line marked Keep, Move or Cut, applied on your OK. | 348 |
 
 </details>
