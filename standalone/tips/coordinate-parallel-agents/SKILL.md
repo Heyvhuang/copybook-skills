@@ -48,7 +48,7 @@ Use the coordinator skill for this run. Goal: <your goal>.
 For work across features, pick one example before assigning work.
 Test it from start to finish on the combined version.
 Report the first missing step and who will check it.
-Only merge, deploy, migrate, pay or delete within my explicit approval. Ask once about any missing permission.
+Only merge, deploy, migrate, make payments or delete within my explicit approval. Ask once about any missing permission.
 ```
 
 ## Prompt
