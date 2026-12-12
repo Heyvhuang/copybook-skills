@@ -868,7 +868,7 @@
     "audit-claude-code-skills-cut-to-bare-names": {
       "en": "d0f2e6de6558c317",
       "title": {
-        "en": "Skill audit: name-only and unused skills"
+        "en": "Claude Code skills not triggering: audit"
       }
     },
     "audit-claude-code-token-waste-on-opus-5-5": {
@@ -1378,7 +1378,7 @@
     "review-old-rules-with-anthropics-fable-5-2-guide": {
       "en": "04a01648a125be0d",
       "title": {
-        "en": "Old-rules review for Fable 5.2"
+        "en": "CLAUDE.md old-rules review for Fable 5.2"
       }
     },
     "review-outdated-claude-md-rules-against-your-code": {
