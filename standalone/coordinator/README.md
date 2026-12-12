@@ -10,18 +10,18 @@ Copybook ships with this coordinator. Its run of 25 to 26 Nov 2026 merged 10 cha
 - Install: `npx skills@latest add Heyvhuang/copybook-skills --skill coordinator --skill parallel-goal-fleet`, both skills.
 - Say: "You are the coordinator for this run. Goal: close issues #12 to #18, one PR each, CI green. Run directory: ../myapp-fleet" The coordinator picks the lane runtime from where it runs; name one ("Use Herdr for the lanes") only to override it.
 
-Workers run with full access. Read the next section before the first run.
+Check worker permissions before starting. The Herdr writer examples request full access by default. Reviews use restricted permissions.
 
 | Skill | What it does |
 | --- | --- |
 | `skills/coordinator/` | The coordinator role: runtime, model table, lane briefs, READY lines, project gates, shipping, permissions, overnight runs, release packets |
-| `skills/parallel-goal-fleet/` | The Herdr mechanics underneath: sessions, starting and resuming workers, dispatch, quick second opinions, remote machines, cleanup |
+| `skills/parallel-goal-fleet/` | Runs workers on the selected host and checks their combined result |
 
 ## Read this first: workers run with full access
 
-Workers start without permission prompts, so a run can go on overnight. Herdr workers get it from launch flags: Claude with `--permission-mode bypassPermissions`, Codex with `-s danger-full-access -a never`. The flags are on each worker's launch command; nothing changes your global Claude Code or Codex settings, and your other sessions keep their own permissions. A worker can edit any file and run any command your user account can.
+The full-access writer commands can edit any file and run any command your account can. Use them only where you explicitly accept that risk. Your host may also set permissions through a saved profile.
 
-Use it only on a machine and repositories where you accept that. To keep permission prompts, delete those flags from `skills/coordinator/SKILL.md` and both `references/herdr.md` files; the coordinator then answers each prompt in the lane's pane. Orca lanes ignore these flags: Orca sets each worker's mode from its own settings, so keeping prompts there is a change in Orca; T3 child tasks run with the access T3 Code gives them. Paseo lanes take the mode saved in the profile the coordinator picks for them (with no profile: Claude `bypassPermissions`, Codex `full-access`); to keep prompts there, save the profile with a prompting mode or ask the coordinator for one.
+Keep permission prompts when needed. Verify actual permissions before dispatch. For Codex reviews, verify a read-only sandbox or equivalent enforced restriction. Treat a plan label as insufficient and have the coordinator save the reply.
 
 The skill still asks you before production-branch pushes without a covering grant, production database changes, migrations, money, privacy and deletion releases, spending, production settings, anything published to other people, and deleting remote data. A passing gate is evidence, not permission.
 
@@ -32,7 +32,7 @@ What the bundled scripts do: `heavy.sh` queues heavy checks in shared slots with
 - Herdr 0.9.5 or later, unless the coordinator runs inside Orca, T3 Code or Paseo and no lane needs Herdr (SKILL.md, Runtime)
 - Claude Code CLI and Codex CLI, both signed in; git and the GitHub CLI (`gh`)
 - Workers run on your own Claude and Codex accounts and count against your plans' limits. Check your plan's terms before long unattended runs, and don't run it on a shared login. If your plan keeps going on paid credits after its quota, tell the coordinator before an unattended run whether it may use them and where to stop.
-- Models: the example run used Claude Opus 5.5 and Sonnet 5.5 and Codex gpt-6.1-sol and gpt-6-astra (16 Nov 2026). Any models your account offers work. The coordinator takes its IDs and efforts from `skills/coordinator/references/models.md`; `parallel-goal-fleet` on its own starts from the two in its `SKILL.md`. Or name a model in your prompt: your choice wins, and the run record shows what each lane ran on.
+- Models: choose from your available accounts. The examples in [Models and effort](skills/coordinator/references/models.md) cover implementation, test execution and independent review. Check the actual worker settings.
 - Optional: [T3 Code](https://github.com/pingdotgg/t3code), an open-source desktop app for Claude Code and Codex, the recommended runtime when the coordinator runs inside it (`skills/coordinator/references/t3.md`); [Orca](https://github.com/stablyai/orca) 1.4.273 or later, likewise (`skills/coordinator/references/orca.md`); [Paseo](https://paseo.sh) 0.17.4 or later with Paseo tools turned on, likewise (`skills/coordinator/references/paseo.md`); a Vercel AI Gateway key and Node 18+ for the Gemini reader helper
 
 ## Install
@@ -45,15 +45,15 @@ Pick both skills when it asks: `coordinator` needs `parallel-goal-fleet`. Or cop
 
 Then check the workers once:
 
-1. If you use Codex hooks, open Codex once in your project and trust them if it asks. Do it again whenever `~/.codex/hooks.json` changes, or every new pane loses its first task to the hook-review dialog.
-2. Start one Claude worker and one Codex worker in Herdr with a one-line task each (inside Orca, T3 Code or Paseo, the coordinator runs the first-run checks in `references/orca.md`, `references/t3.md` or `references/paseo.md` instead). The first bypass launch of Claude Code asks you to confirm once; after that neither should stop on a dialog.
+1. Inspect any project hooks before use. Never trust an unknown hook or change permissions to get past a prompt.
+2. Confirm the selected runtime can start the workers you need with the intended access. A reader must be able to report without writing to your project.
 
 ## Use
 
 In your project, tell a Claude Code or Codex session:
 
 ```text
-You are the coordinator for this run. Goal: <what done means, and the check that proves it>. Run directory: ../<project>-fleet
+You are the coordinator. Goal: <the result a user should reach>. For a change across features, follow the same example from start to finish on the combined version. Tell me where it works, where it stops and who acts next. Run directory: ../<project>-fleet
 ```
 
 Keep the run directory outside the repo: the run record holds your words and approvals, which shouldn't end up in a commit. The coordinator writes the run record there, starts only the lanes the work needs, and wakes up when a lane writes its `<LANE>-READY <PR> <head>` line (in Paseo the lane's finish report wakes it, and the READY line is for acceptance). Watch Herdr workers in a Herdr tab or with `herdr --session <name>`; Orca workers appear as workspaces in Orca's sidebar, Paseo agents in the Subagents panel beside the coordinator's chat, T3 child tasks as links in the thread.
@@ -62,10 +62,14 @@ If the coordinator restarts or a wake-up is missed, it compares the results in t
 
 For a single task that only needs a few workers and no gates, `parallel-goal-fleet` alone is enough.
 
+## How to judge a complete result
+
+If users crop a photo, save it, reopen it and export it, test those steps with the same photo on the same build. Separate crop and export tests can miss a lost edit on reopen. Record the first missing step and its owner. Reuse evidence that still applies.
+
 ## Defaults you will probably change
 
-- Model table (`skills/coordinator/references/models.md`): Opus for front end, Codex Sol for back end, gates and shipping, Codex Astra for risky reviews, Sonnet for lists. Codex reviews front-end files but never edits them. Fable is not in the table; `max` effort only when you ask.
-- Review rules (`skills/coordinator/references/models.md`, Review): a routine review lane, a higher-effort lane for risky changes and a second reviewer on another model when the change calls for one; a subagent's read never counts as a review. Reviewers score each finding for how often and how bad, and findings under the project's threshold (15 to start with) wait for later, except money, privacy and sign-in findings of severity 8 or more. The score only ranks extra findings: a failed required check, a broken stated requirement or a crossed release boundary blocks whatever its score.
+- Use [Models and effort](skills/coordinator/references/models.md) as a starting point. Keep a connected feature with one author. Compare completed work, corrections and time before using capacity as a tie-breaker.
+- A separate reviewer checks each candidate. For money, credits, tax and sign-in use two independent code reviewers on different models. The author cannot approve the work.
 - A change users see or read also gets a report-only reader from another vendor beside code review, when you have approved a provider for it. `gemini.mjs` (above) is one route and stays off until you turn it on.
 - Heavy checks share 2 machine-wide slots (`HEAVY_SLOTS`).
 - Overnight runs stop new work at a quota threshold you give (for example, 40% left).

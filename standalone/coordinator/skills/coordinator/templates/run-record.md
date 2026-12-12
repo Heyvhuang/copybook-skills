@@ -4,10 +4,13 @@ Append-only below the header, one line per event with a real time. On resume, re
 
 ## Header (keep current)
 
-- Goal and finish line: <what done means> — proved by <check>.
+- Goal and finish line: <what a user can finish> proved by <check>.
+- For linked features, before dispatch: <one starting item> → <actions across features> → <expected final state>. Name the integration owner, candidate, environment and exclusions.
+- On collection and resume: <last verified step and evidence> → <first gap or verified end> → <next action and owner, or reason to hold>.
 - Host: <T3 Code (thread id) | Claude desktop | Claude CLI | Codex | Orca (bot or workspace) | Paseo (agent id, workspace id)> · lane runtime: <Orca Run id | T3 thread | Paseo agents (profiles read) | Herdr session name, owned by this run>, and why (SKILL.md, Runtime) · lanes on another runtime: <which, and why, or none> · run dir: <path> · tools root: <skill>/scripts
 - Base: <branch> @ <sha> (fetched <time>, or "freshness unverified").
 - Rule sources in force: <global rules>, <project CLAUDE.md/AGENTS.md>, <design rule file>, <run briefs>.
+- Record the requested and actual model, effort and permission mode for each lane. Compare missed steps, repeated work, reminders to recover approved tasks and time to acceptance separately from new requests.
 
 ## Approvals (what each yes covers, in the user's words)
 

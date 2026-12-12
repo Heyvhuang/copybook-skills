@@ -39,7 +39,7 @@ For simultaneous Git writers, create each workspace through a worktree:
   --branch <unique_branch> --path <absolute_path> --label <worker> --no-focus
 ```
 
-These examples run workers with full access, matching T3 Code's full-access child tasks: Claude `--permission-mode bypassPermissions`; Codex `-s danger-full-access -a never` on the launch, so the user's other Codex sessions keep their own sandbox. A worker can then edit any file and run any command the user account can; use it only where you accept that. Drop those flags to keep permission prompts, and answer the prompts within the task scope. Hooks still run. If the coordinating session's own permission classifier refuses to launch a full-access worker, report it instead of working around it.
+Full-access examples apply only to authorized writers. Use `-s read-only -a never` instead for a Codex reviewer. Collect its final text with the READY line. Check the mode after restart. Never bypass a refusal.
 
 ## Dispatch and follow-up
 

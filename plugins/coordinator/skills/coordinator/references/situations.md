@@ -2,15 +2,15 @@
 
 First moves, from the example run.
 
-**Screenshot or design feedback** ("this looks cheap"). Send the user's words verbatim and the image to the lane that owns the surface; don't fix it yourself and don't give front-end edits to Codex. For a new or disliked surface the lane makes a benchmark board first and follows the best competitor closely in structure and interaction, never their assets. Every reference the user gave goes into the brief; they notice when references are ignored.
+**Screenshot or design feedback.** Give the surface owner the user's words, reference and expected behavior. Use models.md to separate design judgment, implementation and independent review. Verify the actual result against the reference.
 
-**A bug reported twice.** Stop guessing. Get evidence (logs, events, a reproduction) before a third fix, and reply with what was tried and what the evidence says.
+**Two failed fixes of the same behavior.** Stop editing that part. Get a fresh read-only diagnosis before another change. See pipeline.md.
 
 **Review fails twice.** Use the focused recheck in `references/pipeline.md` under Gate. Keep the affected work held and move ready work along.
 
-**Error-tracker issue.** One issue, one small PR: front end to Opus, back end to Codex. Noise gets a reporting fix, not an app fix. Resolve it when the fix ships.
+**Error-tracker issue.** Verify whether the issue is in the product or its reporting. Select the smallest applicable role from models.md, checking risk first.
 
-**High-risk release** (money, privacy, migrations, deletion). Plan and runbook reviewed by Astra before building; build in test mode; gate; Astra again on the exact heads; packet; the user's yes; ship alone. Pricing, subscriptions, refunds and tax are the user's calls; bring them with a recommendation.
+**High-risk release.** Independently review the runbook, verify the exact candidate in test mode, apply the model table's independent checks and confirm the release grant before shipping separately.
 
 **A decision that is hard to undo.** For an open choice about a new paid offer, a storage or privacy boundary, or an interface several lanes share, give a fresh planner the user's words, verified facts and fixed constraints. Ask for a short read-only proposal and keep your draft and preference out of the brief. Compare both proposals against code or data. Record what you agreed on, what you adopted, what you rejected and why, and what remains open.
 

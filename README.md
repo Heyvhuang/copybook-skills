@@ -41,7 +41,7 @@ In Claude Code:
 /plugin install coordinator@copybook
 ```
 
-It is a plugin of its own, with scripts, and its workers run with full access: read [its README](plugins/coordinator/README.md) before the first run; it also covers Codex and other agents.
+It is a plugin of its own, with scripts and full-access writer examples. Read [its README](plugins/coordinator/README.md) before the first run. It also covers Codex and other agents.
 
 ## The Copybook plugin
 

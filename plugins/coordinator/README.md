@@ -1,10 +1,10 @@
 # Coordinator
 
-One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours. It adds two skills: `coordinator`, the role, and `parallel-goal-fleet`, the Herdr mechanics underneath.
+One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours. It adds two skills: `coordinator`, the role, and `parallel-goal-fleet`, which runs the workers on the selected host.
 
 Copybook's own run of 25 to 26 Nov 2026 merged 10 changes, at a median 28 minutes from the last commit to the merge ([the run, change by change](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/runs/2026-11-26.md)).
 
-Its workers run with full access, so a run can go on overnight. Read [workers run with full access](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md#read-this-first-workers-run-with-full-access) before the first run.
+The Herdr writer examples request full access by default. Read [the permission guide](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md#read-this-first-workers-run-with-full-access) before the first run.
 
 ## Install
 
@@ -50,7 +50,7 @@ Install it one way per agent: the plugin and the skills.sh copy together list ev
 In your project, tell a Claude Code or Codex session:
 
 ```text
-You are the coordinator for this run. Goal: <what done means, and the check that proves it>. Run directory: ../<project>-fleet
+You are the coordinator. Goal: <the result a user should reach>. For a change across features, follow the same example from start to finish on the combined version. Tell me where it works, where it stops and who acts next. Run directory: ../<project>-fleet
 ```
 
 ## Scripts

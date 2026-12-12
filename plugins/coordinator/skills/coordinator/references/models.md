@@ -1,6 +1,6 @@
 # Models and effort
 
-The one place for exact model IDs and effort in a coordinator run; in that run it replaces parallel-goal-fleet's model and effort defaults. The table holds the defaults the example run used, as written on 16 Nov 2026, with that run's reasons. They are an example, not a ranking: put in the models your account offers, and change a row when a run has shown how a model does, never just because a newer one came out. Herdr launch flags: SKILL.md (Runtime) and `references/herdr.md` §0; T3 option ids: `references/t3.md`; Orca flags: `references/orca.md`; Paseo fields and the user's profiles: `references/paseo.md`.
+Use this table for a coordinator run. Model names are examples to check against the current host. The dated example run records what was available then. It grants no permissions.
 
 ## Overrides
 
@@ -8,23 +8,27 @@ The one place for exact model IDs and effort in a coordinator run; in that run i
 - Write the model and effort each lane actually starts on in the Lanes table (`Kind / model / effort`), and update the cell if the lane restarts on another.
 - A fallback (end of "Reaching each model") goes in the record with its reason; never swap models silently.
 
-## Defaults (example run, 16 Nov 2026)
+## Choosing a model when several are available
+
+Start with the user's choice, the current owner and required controls. Check risk, access, privacy, budget and reviewer independence before effort. Keep one author through focused verification when practical. For interchangeable roles, compare outcomes on similar tasks under the same constraints. Prefer successful acceptance with fewer corrections, then shorter time to acceptance. Use spare capacity to break a tie. Never split a job just to fill a quota.
+
+These are starting points when the host offers the named models. Use a permitted equivalent when necessary, preserve the checks and record the reason.
 
 | Work | Model / effort | Why |
 | --- | --- | --- |
-| Front end, design drafts, UI polish, logo, motion | Claude Opus 5.5 (`claude-opus-5-5`), high; xhigh for design drafts or the judging lane | Opus writes the design directly from the first step; Codex never edits front-end files. |
-| Back end, SQL, migrations, payments, MCP | Codex `gpt-6.1-sol`; xhigh when hard or risky, else high | Strong at back-end work. |
-| Review of risky changes or difficult cross-module diagnosis | Codex `gpt-6-astra`, xhigh when warranted | Raise effort for money, sign-in or permissions, outbound messages, durable writes to external systems or production, privacy, or costly cross-module failures. Name the exact head, affected paths and shared callers, and why they need deeper review. |
-| Routine review, test-only follow-ups, scans, audits | Codex `gpt-6.1-sol`, high | Start here. Apply the risk row if a test change alters the evidence for a required check on a sensitive path. Codex may review front-end lanes; it never edits them. |
-| Gates, ship lane, mechanical follow-ups | Codex `gpt-6.1-sol`, medium (Opus 5.5 medium for front-end files) | Long, mechanical work. |
-| Lists, extraction, formatting | Claude Sonnet 5.5 (`claude-sonnet-5-5`), medium | Cheap volume. |
-| Reader for what users see and read (Review, below) | Gemini through an approved [pay-per-use API](#gemini-routes) | Report only. Another vendor's read of the screenshots and words, beside code review. |
+| Complete feature or interface from an approved design | GPT-6.3 Astra (`gpt-6.3-astra`), high | Keep the author responsible for the whole feature and focused tests. Risk takes precedence. |
+| Architecture, hard diagnosis, interacting flags and release impact | Astra, xhigh, read-only | Trace the actual caller, affected users, environment and recovery. Use an independent reader for material decisions. |
+| Small fix, script or test execution | GPT-6.2 Sol (`gpt-6.2-sol`), medium | Run the specified checks and verify they exercised the intended behavior. |
+| Routine code review | Sol, xhigh, read-only | Review the exact candidate independently. Reuse the reviewer for a focused recheck. |
+| Sensitive implementation and review | Sol xhigh author, separate Astra xhigh reviewer | Treat payments, credits, tax, sign-in, permissions, privacy, migrations and deletion as sensitive in any layer. Use the additional review below. |
+| Original design, editorial judgment or a consequential recommendation | Claude Opus (`claude-opus-5-5`), high or xhigh | For a blind check, obtain a fresh judgment from source material before sharing the draft with that reader. |
+| Visual or copy feedback, extraction | Approved Gemini reader for feedback, Sonnet medium for extraction | Keep the reader separate from the author and from code review. The Gemini reader only reports findings. |
 
-Fable is not in the table. `max` only when the user asks; an Opus max round took over an hour on a loaded machine.
+Set effort explicitly. Keep routine work bounded. Raise effort for a specific unresolved dependency or conflicting evidence. Do not enable maximum effort, persistent sessions or extra billing automatically.
 
-For money and auth, the example run used two reviewers on different models because each caught a serious defect the other missed. Adopt that per run when the stakes justify it.
+For money, credits, tax and authentication, use two independent code reviewers on different models, for example Astra xhigh and Opus high. Keep both separate from the author. A passing test, a visual opinion and a release decision each answer different questions.
 
-Codex flags inherit the host's sandbox and network settings; `--add-dir` adds a writable directory, it does not make a reviewer read-only. With full access, "read-only" (reviewers, the reader in Review) is something the brief asks for and the coordinator checks in the diff.
+For Codex readers enforce `-s read-only` or the host's verified read-only mode. Check effective settings. A prompt alone cannot prevent writes. If isolation is unavailable, hold the review until an eligible reader is available. The coordinator saves the returned report with its completion line.
 
 ## Review
 
@@ -47,15 +51,15 @@ Some plans keep running on paid credits once the quota is used up. Before an una
 | Claude | `--kind claude`, `--model <id>` | `claudeAgent` child task, option `effort` | `--agent claude --model <id> --effort <e>` | `create_agent` `provider: "claude/<id>"` (or a custom Claude provider for another account), `settings.thinkingOptionId` |
 | Codex | `--kind codex`, `-m <id>` | `codex` child task, option `reasoningEffort` | `--agent codex --model <id> --effort <e>` (no speed-tier flag: `references/orca.md`) | `create_agent` `provider: "codex/<id>"`, `settings.thinkingOptionId`, speed tier in `settings.features.service_tier` |
 
-When a model is out of reach (quota, outage, provider disabled): Codex Astra review → Codex Sol xhigh plus a second Claude reviewer, flagged in the record; reader for what users see and read → another approved pay-per-use Gemini route if available, else a second Claude reviewer, flagged in the record as the same vendor, else decide alone and mark the decision for the user's confirmation; front-end work never falls back to Codex.
+If the assigned model is unavailable, check whether the cause is the account, quota or model. Keep a compatible owner for follow-ups. Use only an eligible fallback that retains permissions, independent review and the required evidence. Record the substitution. If a mandatory reviewer is unavailable, keep that decision open and continue unrelated work.
 
 ## Gemini routes
 
-Use a pay-per-use API for every Gemini read. Do not run Antigravity (`agy`) as a worker lane or any other lane. [Google's FAQ](https://antigravity.google/docs/faq) explains the risk of suspension when third-party agents use an Antigravity login.
+Use an approved provider and a route allowed by the user's plan. The paid API options below are optional and require explicit approval for cost and data sharing. This public setup does not use `agy` for any lane, including readers. Check your provider's [current terms](https://antigravity.google/terms) before choosing a route. Never reuse a personal sign-in as an API credential.
 
-Ask the Gemini reader to check wording and tone in the languages used for a copy review. For a visual review, give the reader the screenshots and the brief, and use a model that accepts images. Give the reader the applicable rules and the run's taste notes (`<run-dir>/taste.md`).
+For copy, supply the exact text and languages. For visuals, send the screenshots, user goal and applicable criteria. Ask for visible evidence only. Allow a clean result and avoid giving the reader the author's preferred conclusion.
 
-- **Vercel AI Gateway.** The default route uses the bundled `scripts/gemini.mjs` with `AI_GATEWAY_API_KEY`. Set `GEMINI_MODEL` to [`google/gemini-4-argon`](https://vercel.com/ai-gateway/models/google/gemini-4-argon) for images or [`google/gemini-4-neon`](https://vercel.com/ai-gateway/models/google/gemini-4-neon) for words alone. Run `GEMINI_ROOT=<run-dir> node <skill>/scripts/gemini.mjs <prompt.md> <run-dir>/review-<lane>-reader.md [images…]` with the prompt, images and output inside the run directory. If you omit `GEMINI_ROOT`, the current directory is the root.
+- **Vercel AI Gateway.** The optional `scripts/gemini.mjs` uses `AI_GATEWAY_API_KEY`. Verify an available model and the approved spending limit before running it. Set `GEMINI_MODEL` explicitly to the approved model. Run `GEMINI_ROOT=<run-dir> node <skill>/scripts/gemini.mjs <prompt.md> <run-dir>/review-<lane>-reader.md [images…]` with all inputs and output inside the run directory.
   Use a trusted run directory for `GEMINI_ROOT`. Keep the root and its input and output paths stable until the call exits.
 - **Gemini API key.** If you already have a paid Gemini API key, send the prompt and any images directly using the [Gemini API quickstart](https://aistudio.google.com/docs/get-started). Read the key from the environment. Never print it, log it, write it to a file or put it in a command line.
 - **Google Cloud pay-as-you-go.** If you already have a billed Google Cloud project, send the prompt and any images directly using Application Default Credentials and the [Google Cloud quickstart](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start). Let the client library find credentials. Keep credential material out of output, logs, files and command lines.

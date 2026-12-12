@@ -10,18 +10,22 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 
 ## Boundaries
 - May edit: <paths>. Must not touch: <other lanes' paths>, production settings, migrations on any hosted database, paid generation, account settings.
-- Base: <sha> (do not rebase onto anything newer unless told). T3, Orca and Paseo writer lanes only: in a fresh T3, Orca or Paseo worktree, first let any running setup hook finish (Orca), then `git fetch origin`; if `<branch>` already exists at `<sha>`, switch to it, if it is absent, `git switch -c <branch> <sha>`, and if it exists at another commit, stop and say so. Then make sure dependencies are installed at that head, through `heavy.sh` if anything is still missing.
+- Role, risk, model, effort and actual permission mode: <details>. Reviewers do not edit the candidate.
+- Pin <sha>, <branch> and <worktree>.
+- For a fresh T3 or Orca writer, obtain the generated path and branch from the host and report them first. Verify the Git root matches that host assignment and is distinct from the shared checkout. Require a clean tree and wait for any approved setup. In that verified worktree only, fetch the pinned base if needed. If the target branch is absent, use `git -C <worktree> switch -c <branch> <sha>`. If it already exists, use it only at the pinned revision and only if assigned to this writer. Never reset a branch. Confirm path, branch and HEAD again before editing. On resume preserve existing work and reconcile its recorded revision instead of repeating setup.
+- For a prepared writer worktree, use the assigned absolute path. Compare `git -C <worktree> rev-parse --show-toplevel` with its canonical path and check branch, base and local state before any setup or edit. A matching commit alone is insufficient. Stop on a mismatch. Run commands from that verified directory or use `git -C <worktree>` and resolve file edits under it. Reviewers only inspect the pinned candidate. Do not switch branches, install or edit for a review.
 
 ## Waiting for a local job
 - Save the PID when you start your job (`cmd & pid=$!`). Wait only for that PID, using `wait "$pid"` or `kill -0 "$pid"`. Give every wait a deadline, including any command the wait calls. Never select the job by matching a command in `ps` or `pgrep` output. A pattern can match another lane or the wait itself.
 
 ## Done means
+- For linked features, identify your step, the item you receive and what the next step needs. The integration owner follows that item through the combined version. Return evidence or the first unverified step.
 - <exact checks, scoped>; evidence paths for each; for UI: shots at <widths> in every theme from the PR preview or a local dev server.
 
 ## Delivery
-- Branch <branch>, draft PR, never merge.
+- Deliver locally unless this branch and its remote effects are authorized. For a PR run use <branch> and a draft PR. Never merge.
 - Hand-over <run-dir>/handover-<name>.md: what changed, checks with commands and real results, evidence paths, open questions. For each missing input, unavailable tool or skipped check, say what remains unverified.
-- Its last line, at the start of a line: `<NAME>-READY <PR> <head>` (add URGENT only if the run has an urgent-release grant and users are hit now).
+- Its last line, at the start of a line: `<NAME>-READY <PR> <head>` (use LOCAL for a local result, add URGENT only if the run has an urgent-release grant and users are hit now).
 - Orca lanes: then send `worker_done` with the command Orca injected, `--outcome succeeded` if the brief's work is done or `failed` if not, and `--report-path <run-dir>/handover-<name>.md`.
 - Paseo lanes: then repeat the READY line and the hand-over path as your final message; Paseo hands that message to the coordinator. If a deadline expires, report what is still running with its saved PID and what to do next.
 
@@ -30,4 +34,4 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 - No branch or PR. Review file <run-dir>/review-<name>.md, in this order: can merge or cannot merge, with every blocking finding (or "no blocking finding"); the scope actually reviewed (heads, paths, checks run); what was left unchecked; other findings under Later, most serious first.
 - Its last line, at the start of a line: `REVIEW-READY <name> <verdict>`.
 - Orca lanes: then send `worker_done` with the command Orca injected, `--outcome succeeded` once the review is written (whatever its verdict), and `--report-path <run-dir>/review-<name>.md`.
-- Paseo lanes: then repeat the READY line and the review path as your final message. A reviewer in plan mode cannot write files: put the whole review, ending in the READY line, in the final message instead, and the coordinator saves it. Read the pinned head with `git show <sha>:<path>` and `git diff <base>..<sha>`; no checkout, branch, commit or install.
+- On any host where a reviewer cannot write files, return the complete report in chat ending with the READY line. The coordinator saves it at the expected path and verifies the revision before marking it collected. On Paseo repeat the marker and path in the final reply when a file was written.

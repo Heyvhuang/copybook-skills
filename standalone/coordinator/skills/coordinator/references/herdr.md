@@ -4,7 +4,7 @@ Herdr lanes: recommended when the coordinator runs in a terminal, Codex or the C
 
 ## 0. Full access and providers
 
-Workers start without permission prompts (read the warning in SKILL.md, Runtime). Verified in Herdr 0.9.5, still the latest release on 25 Nov 2026:
+These full-access commands apply only to authorized writers. For Codex readers use `-s read-only -a never` instead. Verify the mode and capture the complete reply, including the READY line, in the run directory.
 
 | Provider | Start | Checked |
 | --- | --- | --- |
