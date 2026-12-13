@@ -1220,7 +1220,7 @@
     "list-every-decision-made-without-asking": {
       "en": "6114bb60d16e8000",
       "title": {
-        "en": "Decision page rule for long tasks"
+        "en": "AGENTS.md rule: decisions made without asking"
       }
     },
     "lock-down-a-vps-behind-cloudflare-and-tailscale": {
@@ -1604,7 +1604,7 @@
     "turn-repeat-agent-mistakes-into-lint-rules": {
       "en": "5799c0756f2e24bb",
       "title": {
-        "en": "Repeat mistakes as helpers and lint rules"
+        "en": "Claude Code repeat mistakes: helpers and lint rules"
       }
     },
     "turn-repeated-pr-review-comments-into-agents-md-rules": {
