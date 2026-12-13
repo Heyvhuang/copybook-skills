@@ -56,7 +56,7 @@ Prompts, rules and skills for coding agents, ready to copy. This repository is t
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 183K+ saves, as of 10 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 183K+ saves, as of 12 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -157,7 +157,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 To open Copybook yourself, type `/copybook` (in full, `/copybook:copybook`). In Codex, type `$copybook`. Add the tip's name to use it.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 10 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 12 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -210,7 +210,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Tailscale preview links on your phone: a rule](./plugins/copybook/skills/review-tips/references/tailscale-preview-links.md)** `tailscale-preview-links`<br>Agent links that say localhost: Tailscale links to previews, review pages and dashboards that open right on your phone. | 4.2K |
+| **[Tailscale preview links on your phone: a rule](./plugins/copybook/skills/review-tips/references/tailscale-preview-links.md)** `tailscale-preview-links`<br>Agent links that say localhost: Tailscale links to previews, review pages and dashboards that open right on your phone. | 4.1K |
 | **[Post-quantum encryption map for your codebase](./plugins/copybook/skills/review-tips/references/post-quantum-encryption-map.md)** `post-quantum-encryption-map`<br>Code that still relies on RSA, ECC or Diffie-Hellman: one row per use with its post-quantum replacement, long-lived secrets first. | 4K |
 | **[Bug-score rule for Astra's code reviews](./plugins/copybook/skills/review-tips/references/bug-score-rule-for-astra.md)** `bug-score-rule-for-astra`<br>Astra flags bugs that almost never happen and Opus fixes each one: bugs scored, low scores filed as issues, code left alone. | 3.2K |
 | **[Blast radius, red team and 3 more prompts](./plugins/copybook/skills/review-tips/references/blast-radius-and-4-more-prompts.md)** `blast-radius-and-4-more-prompts`<br>'Fix this bug' hands you defaults: what your diff touches, an end-to-end goal, a red-teamed plan, a user walk, a thinking budget. | 1.4K |
@@ -265,7 +265,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[6 ChatGPT photo prompts](./plugins/copybook/skills/design-tips/references/6-chatgpt-photo-prompts.md)** `6-chatgpt-photo-prompts`<br>A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. | 412 |
 | **[Every UI state mocked up with Claude Design](./plugins/copybook/skills/design-tips/references/every-ui-state-with-design.md)** `every-ui-state-with-design`<br>Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. | 386 |
 | **[Image options in one grid: an AGENTS.md rule](./plugins/copybook/skills/design-tips/references/image-options-in-one-grid.md)** `image-options-in-one-grid`<br>Image options drawn one at a time burn your limits: a global rule puts them all in one numbered grid, then builds your pick. | 379 |
-| **[/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)** `learn-taste-design-corrections`<br>You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. | 340 |
+| **[/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)** `learn-taste-design-corrections`<br>You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. | 342 |
 | **[5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)** `5-design-prompts`<br>A site that looks like every other AI site: a DESIGN.md from 10 real sites, 3 mockups to choose from and a harsh 1 to 10 score. | 332 |
 | **[Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)** `pixel-art-rendering-rules`<br>Pixels crisp in your sprites but blurry on screen: textures on Nearest, whole-number scaling, camera and sprites rounded alike. | 310 |
 | **[Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)** `unslop-prompt`<br>Pages that scream AI at first glance: every slop sign listed, a five-line direction for your OK, then fixes pass by pass. | 238 |
@@ -300,7 +300,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Decision page rule for long tasks](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)** `decision-page-for-long-tasks`<br>A summary saying all went well hides the agent's choices: one screen of the ones that change the result, those to confirm in red. | 377 |
 | **[Overnight /goal for open issues and TODOs](./plugins/copybook/skills/long-run-tips/references/overnight-goal-for-open-issues.md)** `overnight-goal-for-open-issues`<br>Before bed: each issue and TODO taken as far as it can go without you, then one HTML board of what's done, stuck or your call. | 314 |
 | **[Goal wrapper and 5 prompts built on it](./plugins/copybook/skills/long-run-tips/references/goal-wrapper-and-5-prompts.md)** `goal-wrapper-and-5-prompts`<br>One preference typed in three places: a goal wrapper, plus prompts for components, parallel runs, review, states and corrections. | 309 |
-| **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 257 |
+| **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 253 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one session, or several parallel agents overwriting each other on one repo: a brief with boundaries per lane. |  |
 
 </details>
