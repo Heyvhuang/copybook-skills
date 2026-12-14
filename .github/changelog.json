@@ -1064,7 +1064,7 @@
     "fake-busy-check-from-todays-git-history": {
       "en": "75ae544e5fb3a1ca",
       "title": {
-        "en": "Fake busy check from today's git history"
+        "en": "Check today's Git commit history for busywork"
       }
     },
     "find-ios-app-bugs-in-the-claude-code-simulator": {
@@ -1310,7 +1310,7 @@
     "overnight-goal-for-open-issues-and-todos": {
       "en": "b1b40edf083ebfeb",
       "title": {
-        "en": "Overnight /goal for open issues and TODOs"
+        "en": "Claude Code or Codex /goal for open issues and TODOs overnight"
       }
     },
     "parallel-pr-checks-with-claude-cloud-sessions": {
