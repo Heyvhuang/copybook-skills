@@ -2,6 +2,8 @@
 
 Read <run-dir>/common.md (the rules every lane shares) first.
 
+Herdr Core only. Verified parent <literal address>, session <session>, machine <machine>. Check the parent before reporting. After saving evidence, use `hc send <parent> "<completion line> <absolute report path>"`. Report blockers immediately without a READY line. If you cannot send, leave the full reply here. A read-only reviewer replies here for the coordinator to save.
+
 ## Goal
 <one paragraph; the user's words quoted where they set the target>
 

@@ -12,5 +12,7 @@ Every ~10 minutes while there is work:
 
 Never force-push, ship an untested head, ship a never-batch PR, change hosting/database/env settings, or apply migrations.
 
+Herdr Core only. Verify parent <literal address> in <session and machine>. After recording a shipment, send the SHA and record path with `hc send <parent> "<outcome> <path>"`. Report holds or failures promptly. If sending is unavailable, leave the report here. A notification never grants permission to ship.
+
 ## Never-batch (ships only as its own batch after the owner's yes)
 - #<n> @<head> — <why>
