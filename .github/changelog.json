@@ -884,7 +884,7 @@
     "ask-what-a-passing-check-would-miss": {
       "en": "eca8fb51dffb96e2",
       "title": {
-        "en": "Passing-check rule: what each check misses"
+        "en": "Passing-check rule for bugs that AI tests miss"
       }
     },
     "audit-and-redesign-ai-looking-pages-with-hallmark": {
@@ -1196,7 +1196,7 @@
     "keep-an-impossible-md-of-failed-agent-tasks": {
       "en": "678fbf5ab7fb0ae1",
       "title": {
-        "en": "IMPOSSIBLE.md rules for failed agent tasks"
+        "en": "IMPOSSIBLE.md: log failed agent tasks to rerun on new models"
       }
     },
     "keep-fable-as-main-and-delegate-to-opus-subagents": {

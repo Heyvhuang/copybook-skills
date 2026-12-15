@@ -199,7 +199,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)** `settings-that-block-env-reads`<br>Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. | 139 |
 | **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
 | **[Claude Code Co-Authored-By off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to commits and a Generated line to PRs: one setting hides both, tested on Claude Code 2.1.333. |  |
-| **[IMPOSSIBLE.md rules for failed agent tasks](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Failed agent tasks vanish with the session: an IMPOSSIBLE.md entry each, with prompt and failed check, to rerun on new models. |  |
+| **[IMPOSSIBLE.md: log failed agent tasks to rerun on new models](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Our Codex task failed 6/6 runs, then passed 6/6 after one skill edit. Log the starting revision, prompt and failed check. |  |
 
 </details>
 
@@ -231,7 +231,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[AI code review checklist: 5 checks](./plugins/copybook/skills/review-tips/references/ai-written-code-review-5-checks.md)** `ai-written-code-review-5-checks`<br>An agent's diff can pass its tests and still break things: 5 fresh-session checks, APPROVE or CHANGES; tested on a planted diff. |  |
 | **[Divide-by-30 roadmap rewrite](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>Agents build faster but the plan runs at human pace: estimates cut to a thirtieth, blockers sorted, tests with kill dates. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
-| **[Passing-check rule: what each check misses](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>All checks pass and a bug still ships: each check's command, output and coverage, and for each pass one bug it would let through. |  |
+| **[Passing-check rule for bugs that AI tests miss](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>3/3 runs passed with the rule, 0/3 without. Your AI reports each check's command, output and one bug that could still ship. |  |
 
 </details>
 
