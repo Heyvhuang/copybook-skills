@@ -1252,7 +1252,7 @@
     "make-html-pages-you-get-at-a-glance": {
       "en": "5e45008fc15f7543",
       "title": {
-        "en": "HTML page prompt: less text, more diagrams"
+        "en": "Claude Code prompt for HTML diagrams"
       }
     },
     "make-motion-videos-with-a-4-subagent-team": {
@@ -1462,7 +1462,7 @@
     "rewrite-the-roadmap-with-estimates-divided-by-30": {
       "en": "1d133bf9a3cf6db7",
       "title": {
-        "en": "Divide-by-30 roadmap rewrite"
+        "en": "Software estimation prompt for roadmaps"
       }
     },
     "route-every-skill-by-situation": {
