@@ -52,11 +52,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 136 tips (of the 141 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 137 tips (of the 142 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 183K+ saves, as of 12 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 184K+ saves, as of 12 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -151,7 +151,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 - **[Review](#review)** · 22 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 32 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
-- **[Models and cost](#models-and-cost)** · 16 tips: model pairings, effort, cache timing, leftover quota.
+- **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
@@ -318,6 +318,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Cache countdown in the status line](./plugins/copybook/skills/model-tips/references/status-line-cache-countdown.md)** `status-line-cache-countdown`<br>The cache expires without warning: the status line shows minutes left, then what the next message re-caches. | 2.5K |
 | **[Think-carefully cleanup for Opus 5.5](./plugins/copybook/skills/model-tips/references/think-carefully-cleanup.md)** `think-carefully-cleanup`<br>Opus 5.5 already thinks before it answers: rules that push extra thinking, dole out steps or stop to confirm, quoted with a fix. | 2.1K |
 | **[Codex setup review by OpenAI's GPT-6.2 guide](./plugins/copybook/skills/model-tips/references/codex-setup-vs-the-gpt-6-2-guide.md)** `codex-setup-vs-the-gpt-6-2-guide`<br>Maxing out Astra when Sol would do: model, effort, subagent and AGENTS.md problems found, each with a config fix to paste. | 1.9K |
+| **[Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)** `gpt-6-3-astra-setup-review`<br>Prompts, rules and API calls not updated for GPT-6.3 Astra: broad style rules and Pro or Ultrafast configs flagged, a diff each. | 1.8K |
 | **[hillclimb: a cheaper Claude API feature](./plugins/copybook/skills/model-tips/references/hillclimb-a-cheaper-feature.md)** `hillclimb-a-cheaper-feature`<br>Your costliest Claude API feature: a test set first, then cheaper models and lower effort step by step while accuracy holds. | 1.7K |
 | **[Fable 5.2 agent tree with Opus 5.5 and Haiku](./plugins/copybook/skills/model-tips/references/fable-5-2-agent-tree.md)** `fable-5-2-agent-tree`<br>Picking a model and effort per role: Haiku 5.5 finds files and runs tests, Opus 5.5 edits code, Fable on high only if stuck. | 1.3K |
 | **[/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)** `advisor-opus-on-call`<br>$20 plan on Opus 5.5 by default: Haiku reads code, looks up docs; Opus advises before plans, on repeat errors, before 'done'. | 959 |

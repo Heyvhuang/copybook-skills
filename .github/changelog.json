@@ -836,6 +836,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.82",
+      "date": "2026-12-16",
+      "added": [
+        {
+          "slug": "review-your-setup-with-openais-gpt-6-3-astra-guide",
+          "title": {
+            "en": "Setup review by OpenAI's GPT-6.3 Astra guide"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1437,6 +1451,12 @@
       "en": "60e08eff4ec04efb",
       "title": {
         "en": "Setup review by Anthropic's model guide"
+      }
+    },
+    "review-your-setup-with-openais-gpt-6-3-astra-guide": {
+      "en": "7ea2874758b2c9a5",
+      "title": {
+        "en": "Setup review by OpenAI's GPT-6.3 Astra guide"
       }
     },
     "rewrite-the-roadmap-with-estimates-divided-by-30": {

@@ -2,6 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
+## Week of 14 Dec 2026 · 1.0.82
+
+**Added**
+
+- [Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)
+
 ## Week of 7 Dec 2026 · 1.0.66 to 1.0.76
 
 **Added**
