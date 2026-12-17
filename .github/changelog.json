@@ -1090,7 +1090,7 @@
     "find-startup-ideas-with-overnight-market-research": {
       "en": "421f14c204c20bee",
       "title": {
-        "en": "Overnight market research for startup ideas"
+        "en": "Market research prompt for startup ideas"
       }
     },
     "find-the-3-habits-burning-your-claude-code-usage": {
@@ -1510,7 +1510,7 @@
     "screenshot-every-page-then-rebuild-the-ui": {
       "en": "c2c6f505af2a2153",
       "title": {
-        "en": "Screenshot-first UI rebuild prompt"
+        "en": "Claude Code UI redesign from screenshots"
       }
     },
     "send-4-subagents-to-break-your-app-before-shipping": {

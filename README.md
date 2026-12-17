@@ -15,7 +15,7 @@ The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
 - [Setup review by Anthropic's model guide](https://copybook.page/t/review-your-setup-with-anthropics-model-guide)
 - [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site)
 - [Vibe-coding cleanup: 5 Codex /goal prompts](https://copybook.page/t/five-goal-prompts-to-clean-up-after-vibe-coding)
-- [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research)
+- [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research)
 - [codebase-memory MCP: an index of your repo](https://copybook.page/t/index-your-repo-with-codebase-memory)
 - [Parallel PR checks with claude --cloud](https://copybook.page/t/parallel-pr-checks-with-claude-cloud-sessions)
 - [Codex setup review by OpenAI's GPT-6.2 guide](https://copybook.page/t/review-your-codex-setup-with-openais-gpt-6-2-guide)
@@ -23,7 +23,7 @@ The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
 - [UI/UX audit as a senior designer](https://copybook.page/t/ui-ux-audit-with-a-senior-designer-prompt)
 - [Old-rules review for Astra, by OpenAI's guide](https://copybook.page/t/have-astra-review-your-old-rules-against-openais-guide)
 - [STATE.md and new-session rules for CLAUDE.md](https://copybook.page/t/keep-a-state-md-and-start-new-sessions-to-cut-usage)
-- [Screenshot-first UI rebuild prompt](https://copybook.page/t/screenshot-every-page-then-rebuild-the-ui)
+- [Claude Code UI redesign from screenshots](https://copybook.page/t/screenshot-every-page-then-rebuild-the-ui)
 - [Clean Code agent rules: unclebob/ub-mode](https://copybook.page/t/install-ub-mode-the-clean-code-authors-rules-for-agents)
 - [huashu-art-motion: animation in 35 art styles](https://copybook.page/t/animate-in-35-art-styles-with-huashu-art-motion)
 
@@ -254,7 +254,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[DESIGN.md from sites you like](./plugins/copybook/skills/design-tips/references/design-md-from-sites-you-like.md)** `design-md-from-sites-you-like`<br>Pages look AI-made since Opus hasn't seen what you like: 3-5 screenshots become a DESIGN.md; add taste-skill and Impeccable. | 1.4K |
 | **[TasteSkill v2 AI-look check](./plugins/copybook/skills/design-tips/references/tasteskill-v2-ai-look-check.md)** `tasteskill-v2-ai-look-check`<br>Pages that look AI-made at a glance: every tell at desktop, tablet and phone widths, FAIL before WARN, code untouched. | 1.3K |
 | **[Dashboard redesign: 2 skills, 2 prompts](./plugins/copybook/skills/design-tips/references/dashboard-redesign-2-skills.md)** `dashboard-redesign-2-skills`<br>Dashboards that look AI-made on sight: ui-ux-pro-max and frontend-design in one redesign prompt, then a four-angle review. | 1.3K |
-| **[Screenshot-first UI rebuild prompt](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)** `screenshot-first-ui-rebuild`<br>UI hierarchy and density problems: every page screenshotted, then rebuilt on only a spacing scale, type scale and up to 5 colors. | 1.1K |
+| **[Claude Code UI redesign from screenshots](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)** `screenshot-first-ui-rebuild`<br>For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. | 1.1K |
 | **[Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)** `codex-computer-use-as-mcp-server`<br>A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. | 1.1K |
 | **[Claude Code prompt for HTML diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)** `html-page-prompt-more-diagrams`<br>When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | 750 |
 | **[UI/UX audit as a senior designer](./plugins/copybook/skills/design-tips/references/ui-ux-audit-as-a-senior-designer.md)** `ui-ux-audit-as-a-senior-designer`<br>A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. | 645 |
@@ -348,7 +348,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Pre-launch check: 6 legal traps](./plugins/copybook/skills/launch-tips/references/pre-launch-check-6-legal-traps.md)** `pre-launch-check-6-legal-traps`<br>Review the product’s data collection, fonts, session replay, marketing email, renewals and user uploads against the rules that apply to it. | 1.2K |
 | **[Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)** `google-search-check-12-items`<br>You can't find your AI-built site by Googling its name: crawling, every page and the whole site, fixed in one pass. | 822 |
 | **[Builder on low effort, verifier on high](./plugins/copybook/skills/launch-tips/references/builder-and-verifier-subagents.md)** `builder-and-verifier-subagents`<br>High effort mostly buys verification: a builder on low, a verifier on high, one CLAUDE.md rule runs each feature through both. | 740 |
-| **[Overnight market research for startup ideas](./plugins/copybook/skills/launch-tips/references/overnight-startup-idea-research.md)** `overnight-startup-idea-research`<br>Looking for a startup idea people would pay for: a night of quoted, linked complaints, then 3 scored ideas with a 14-day MVP plan. | 209 |
+| **[Market research prompt for startup ideas](./plugins/copybook/skills/launch-tips/references/overnight-startup-idea-research.md)** `overnight-startup-idea-research`<br>To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | 209 |
 | **[Market read before you build](./plugins/copybook/skills/launch-tips/references/market-read-before-you-build.md)** `market-read-before-you-build`<br>Advice with no research behind it: 25-40 competitors indexed, recurring complaints ranked, then where your direction will die. | 173 |
 | **[Scaling check: cache, queue, load balancer](./plugins/copybook/skills/launch-tips/references/scaling-check.md)** `scaling-check`<br>Whether your app needs them yet: six scaling fixes judged from your code, the file behind each answer, the monthly cost of each. | 79 |
 
@@ -518,7 +518,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
 | **[add-writing-rules](./standalone/tips/add-writing-rules/SKILL.md)** | Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md) |
 | **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | A vibe-coded site about to go live: design, mobile, states and launch details fixed in one pass, followed in 10 of 10 test runs. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
-| **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | Looking for a startup idea people would pay for: a night of quoted, linked complaints, then 3 scored ideas with a 14-day MVP plan. | [Overnight market research for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |
+| **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |
 
 ## When something goes wrong
 
