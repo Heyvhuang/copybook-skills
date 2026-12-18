@@ -81,7 +81,7 @@ A lane tried gating its docs PR with a cloud session (Sonnet, bypass) started fr
 
 1. **Reports with no watcher** [trial]: finish reports wake an idle coordinator, with no watcher to re-arm (`references/lessons.md`: "The watcher lapsed after a long review and lines piled up").
 2. **A per-lane account and Codex speed tier** through a custom provider and `settings.features` (Claude account measured; tier from the schema).
-3. **Follow-ups that queue, steer or interrupt** [MCP; steer on a working lane untested]. Orca has no mid-turn steer.
+3. **Follow-ups that queue, steer or interrupt** [MCP; steer on a working lane untested]. On Orca 1.4.314, `agent send --now` steered a Claude chat agent mid-turn, but steering workers is untested (`references/orca.md`).
 4. **Visible agents** share a project workspace with separate working paths.
 
 Use Runtime in SKILL.md for exceptions. Check the capabilities you need.
