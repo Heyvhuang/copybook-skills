@@ -1,16 +1,18 @@
 # Coordinator skill for Claude Code and Codex
 
-Two skills that turn one agent session into a coordinator for a fleet of Claude Code and Codex workers running in [Herdr](https://herdr.dev), T3 Code, Orca or Paseo. The coordinator never writes code itself. It splits the work into lanes (one brief per worker and a separate branch per writer), picks a model and effort for each, checks what comes back, follows the project's gate and release process, and brings you only the decisions that are yours. For batch releases it tests the ready PRs together and pushes each batch once. It picks the lane runtime by where it runs: Orca workers inside Orca, T3 Code child tasks inside T3 Code, Paseo agents inside Paseo, Herdr workers everywhere else (`skills/coordinator/SKILL.md`, Runtime).
+One session divides a job among Claude Code and Codex workers. Each writer gets a brief and a separate branch. The coordinator checks each result, tests the changes together and follows your project's release rules.
+
+Choose from six runners. [Raycast Agents](skills/coordinator/references/raycast.md) on Mac and [Amp](skills/coordinator/references/amp.md) use threads. Orca, T3 Code and Paseo use their own workers. In a plain shell, use [Herdr](https://herdr.dev). The coordinator checks which tools are available when you start or resume a run.
 
 Copybook ships with this coordinator. Its run of 25 to 26 Nov 2026 merged 10 changes after 16 review rounds, 3 of which sent the change back, at a median 28 minutes from the last commit to the merge. [`runs/`](runs/) holds that run's record, change by change. The skill was distilled from an earlier production run, and every rule in `skills/coordinator/references/lessons.md` comes from something that went wrong on that run. Made by [@Voxyz_ai](https://x.com/Voxyz_ai); the sanitized run is in `skills/coordinator/references/example-run.md`. Not affiliated with Anthropic, OpenAI or Herdr.
 
 **Quick start**
 
-- Needs: a Git repo, the GitHub CLI and signed-in worker CLIs. In Herdr, use a coordinator in a Core terminal or a named Herdr TUI session. Orca, T3 Code and Paseo can run their own workers.
+- Needs: a Git repo, the GitHub CLI and signed-in worker CLIs. In Herdr, use a coordinator in a Core terminal or a named Herdr TUI session. For other runners, check that the current session can start and contact workers.
 - Install: `npx skills@latest add Heyvhuang/copybook-skills --skill coordinator --skill parallel-goal-fleet`, both skills.
 - Say: "You are the coordinator for this run. Goal: close issues #12 to #18, one PR each, CI green. Run directory: ../myapp-fleet" The coordinator picks the lane runtime from where it runs; name one ("Use Herdr for the lanes") only to override it.
 
-Check worker permissions before starting. The Herdr writer examples request full access by default. Reviews use restricted permissions.
+Check worker permissions before starting. The Herdr writer examples request full access by default. Verify that review restrictions are actually enforced.
 
 | Skill | What it does |
 | --- | --- |
@@ -29,7 +31,7 @@ What the bundled scripts do: `heavy.sh` queues heavy checks in shared slots with
 
 ## Requirements
 
-- For Herdr, either [Core](https://herdr.dev/core/) (`hc`, tested on 0.1.23) with an interactive coordinator inside it, or Herdr TUI (`herdr`, 0.9.5 or later) for a separate desktop chat or plain shell. Skip both if all lanes use Orca, T3 Code or Paseo.
+- For Herdr, either [Core](https://herdr.dev/core/) (`hc`, tested on 0.1.23) with an interactive coordinator inside it, or Herdr TUI (`herdr`, 0.9.5 or later) for a separate desktop chat or plain shell. Skip both if all lanes use other runners.
 - Claude Code CLI and Codex CLI, both signed in; git and the GitHub CLI (`gh`)
 - Workers run on your own Claude and Codex accounts and count against your plans' limits. Check your plan's terms before long unattended runs, and don't run it on a shared login. If your plan keeps going on paid credits after its quota, tell the coordinator before an unattended run whether it may use them and where to stop.
 - Models: choose from your available accounts. The examples in [Models and effort](skills/coordinator/references/models.md) cover implementation, test execution and independent review. Check the actual worker settings.
@@ -56,7 +58,9 @@ In your project, tell a Claude Code or Codex session:
 You are the coordinator. Goal: <the result a user should reach>. For a change across features, follow the same example from start to finish on the combined version. Tell me where it works, where it stops and who acts next. Run directory: ../<project>-fleet
 ```
 
-Keep the run directory outside the repo because it holds your words and approvals. The coordinator records each assignment there and checks the result against the requested revision. Follow workers in Orca's sidebar, Paseo's Subagents panel, T3's thread or a named Herdr TUI session (`herdr --session <name>`).
+Keep the run directory outside the repo because it holds your words and approvals. The coordinator records each assignment there and checks the result against the requested revision. Follow workers in the Raycast sidebar, an Amp thread, Orca's sidebar, Paseo's Subagents panel, T3's thread or a named Herdr TUI session (`herdr --session <name>`).
+
+**Using Raycast Agents**. Start with a small local task such as fixing a failing test on a separate branch. Ask the worker to save the result and message the starter with the file path. Check the file even if the sidebar stays quiet. The [Raycast guide](skills/coordinator/references/raycast.md) explains how to catch a missed notification.
 
 **Using the Herdr App**. Start your coordinator in a terminal in a space and tab. For Codex use `codex --no-daemon` in Core, including for its Codex workers. Expand the worker under it to see what it is doing. You can send a correction while it works. The coordinator asks workers to report back to its terminal and checks the saved handover as well. A worker can finish a turn without sending its answer. If you close the App while Core keeps running, check for the existing workers before starting replacements. See [Core and the App](skills/coordinator/references/herdr.md#herdr-core-and-the-app).
 

@@ -46,6 +46,8 @@ Some plans keep running on paid credits once the quota is used up. Before an una
 
 ## Reaching each model
 
+For Raycast Agents, check available models with `agents__list-models` and pass `model` and `effort` to `threads__start`. For Amp, use the runner's supported values in `create_thread`. Record requested settings separately from verified ones. If a required restriction or model cannot be confirmed, hold that assignment.
+
 | Model | Herdr | T3 Code | Orca | Paseo |
 | --- | --- | --- | --- | --- |
 | Claude | `--kind claude`, `--model <id>` | `claudeAgent` child task, option `effort` | `--agent claude --model <id> --effort <e>` | `create_agent` `provider: "claude/<id>"` (or a custom Claude provider for another account), `settings.thinkingOptionId` |

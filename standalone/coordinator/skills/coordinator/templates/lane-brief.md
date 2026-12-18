@@ -4,6 +4,10 @@ Read <run-dir>/common.md (the rules every lane shares) first.
 
 Herdr Core only. Verified parent <literal address>, session <session>, machine <machine>. Check the parent before reporting. After saving evidence, use `hc send <parent> "<completion line> <absolute report path>"`. Report blockers immediately without a READY line. If you cannot send, leave the full reply here. A read-only reviewer replies here for the coordinator to save.
 
+Raycast or Amp only. Verify the assigned worktree and branch against the pinned revision before editing. Report any mismatch or blocker directly to the coordinator. Never send READY for unfinished work.
+
+If allowed to write the report, save it and verify the final line. On Raycast, send `threads__send(thread:"starter", message:"<exact completion line> <absolute report path>")` as the final tool call. On Amp, report the same line and path in the thread. If sending fails, preserve the file and say so in your reply. A restricted reader returns the full report for the coordinator to save.
+
 ## Goal
 <one paragraph; the user's words quoted where they set the target>
 

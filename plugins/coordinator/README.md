@@ -2,6 +2,8 @@
 
 One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours. It adds two skills: `coordinator`, the role, and `parallel-goal-fleet`, which runs the workers on the selected host.
 
+Choose a runner for your project. [Raycast Agents](skills/coordinator/references/raycast.md) and [Amp](skills/coordinator/references/amp.md) use threads. You can also use Orca, T3 Code, Paseo or Herdr. In Raycast, check saved results even if no finish notice arrives.
+
 Copybook's own run of 25 to 26 Nov 2026 merged 10 changes, at a median 28 minutes from the last commit to the merge ([the run, change by change](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/runs/2026-11-26.md)).
 
 The Herdr writer examples request full access by default. Read [the permission guide](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md#read-this-first-workers-run-with-full-access) before the first run.
