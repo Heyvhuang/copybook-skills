@@ -850,6 +850,26 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.91",
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "research-ui-patterns-with-the-ui-research-skill",
+          "title": {
+            "en": "/ui-research skill for UI references"
+          }
+        },
+        {
+          "slug": "review-claude-code-auto-memory-against-your-code",
+          "title": {
+            "en": "Claude Code auto memory review against code"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1399,6 +1419,12 @@
         "en": "703 Opus 5.5 video prompts, one remade for you"
       }
     },
+    "research-ui-patterns-with-the-ui-research-skill": {
+      "en": "1b549afc36fa05d6",
+      "title": {
+        "en": "/ui-research skill for UI references"
+      }
+    },
     "restyle-shadcn-from-a-design-md": {
       "en": "e4b8f7a8023592d6",
       "title": {
@@ -1415,6 +1441,12 @@
       "en": "272fdc7f979b0d86",
       "title": {
         "en": "AI code review checklist: 5 checks"
+      }
+    },
+    "review-claude-code-auto-memory-against-your-code": {
+      "en": "fb70fad473cb2dd5",
+      "title": {
+        "en": "Claude Code auto memory review against code"
       }
     },
     "review-old-rules-with-anthropics-fable-5-2-guide": {
