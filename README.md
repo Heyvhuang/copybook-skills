@@ -52,7 +52,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 139 tips (of the 144 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 140 tips (of the 145 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -116,9 +116,9 @@ copybook ───────────────────
   ······•·····
 
 › This page looks AI-made
-  Design · 1 of 33
+  Design · 1 of 34
   ················•
-  ················
+  ·················
 
 › Trim our AGENTS.md
   Codebase · 1 of 33
@@ -149,7 +149,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 - **[Codebase](#codebase)** · 33 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 22 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 33 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 34 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
@@ -264,6 +264,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[awesome-design-md and the shadcn skill](./plugins/copybook/skills/design-tips/references/awesome-design-md-shadcn-skill.md)** `awesome-design-md-shadcn-skill`<br>Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. | 538 |
 | **[Component stress test in every state](./plugins/copybook/skills/design-tips/references/component-stress-test.md)** `component-stress-test`<br>Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. | 487 |
 | **[6 ChatGPT photo prompts](./plugins/copybook/skills/design-tips/references/6-chatgpt-photo-prompts.md)** `6-chatgpt-photo-prompts`<br>A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. | 412 |
+| **[cinetic-studio motion film skill](./plugins/copybook/skills/design-tips/references/cinetic-studio-motion-film-skill.md)** `cinetic-studio-motion-film-skill`<br>No motion studio for a product film: one skill installed, then a brief asking for music, sound effects and editable source. | 408 |
 | **[Every UI state mocked up with Claude Design](./plugins/copybook/skills/design-tips/references/every-ui-state-with-design.md)** `every-ui-state-with-design`<br>Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. | 386 |
 | **[Image options in one grid: an AGENTS.md rule](./plugins/copybook/skills/design-tips/references/image-options-in-one-grid.md)** `image-options-in-one-grid`<br>Image options drawn one at a time burn your limits: a global rule puts them all in one numbered grid, then builds your pick. | 379 |
 | **[/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)** `learn-taste-design-corrections`<br>You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. | 342 |

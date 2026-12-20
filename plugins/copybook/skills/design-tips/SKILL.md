@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 33 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 34 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 33 tips
+# Design · 34 tips
 
-Copybook's 33 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 34 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 139 tips.
+- If none fits, say so and suggest copybook, which looks through all 140 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -36,6 +36,7 @@ Copybook's 33 tips on design, most saved first. Each tip's text, where it goes a
 | [awesome-design-md and the shadcn skill](references/awesome-design-md-shadcn-skill.md) `awesome-design-md-shadcn-skill` | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
 | [Component stress test in every state](references/component-stress-test.md) `component-stress-test` | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
 | [6 ChatGPT photo prompts](references/6-chatgpt-photo-prompts.md) `6-chatgpt-photo-prompts` | A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. |
+| [cinetic-studio motion film skill](references/cinetic-studio-motion-film-skill.md) `cinetic-studio-motion-film-skill` | No motion studio for a product film: one skill installed, then a brief asking for music, sound effects and editable source. |
 | [Every UI state mocked up with Claude Design](references/every-ui-state-with-design.md) `every-ui-state-with-design` | Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. |
 | [Image options in one grid: an AGENTS.md rule](references/image-options-in-one-grid.md) `image-options-in-one-grid` | Image options drawn one at a time burn your limits: a global rule puts them all in one numbered grid, then builds your pick. |
 | [/learn-taste: design corrections as rules](references/learn-taste-design-corrections.md) `learn-taste-design-corrections` | You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. |

@@ -870,6 +870,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.92",
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "cinetic-studio-motion-film-skill",
+          "title": {
+            "en": "cinetic-studio motion film skill"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1057,6 +1071,12 @@
       "en": "745beb89bbb889a3",
       "title": {
         "en": "TasteSkill v2 AI-look check"
+      }
+    },
+    "cinetic-studio-motion-film-skill": {
+      "en": "57de45a719ab56ab",
+      "title": {
+        "en": "cinetic-studio motion film skill"
       }
     },
     "claude-code-settings-that-block-env-and-key-reads": {

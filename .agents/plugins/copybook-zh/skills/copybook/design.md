@@ -1,6 +1,6 @@
-# Design · 33 tips
+# Design · 34 tips
 
-Copybook's 33 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 34 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -25,6 +25,7 @@ Copybook's 33 tips on design. The order is by saves, not by fit: read the whole 
 | awesome-design-md-shadcn-skill | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
 | component-stress-test | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
 | 6-chatgpt-photo-prompts | A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. |
+| cinetic-studio-motion-film-skill | No motion studio for a product film: one skill installed, then a brief asking for music, sound effects and editable source. |
 | every-ui-state-with-design | Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. |
 | image-options-in-one-grid | Image options drawn one at a time burn your limits: a global rule puts them all in one numbered grid, then builds your pick. |
 | learn-taste-design-corrections | You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. |

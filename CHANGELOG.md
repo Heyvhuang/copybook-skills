@@ -2,11 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 14 Dec 2026 · 1.0.82 to 1.0.91
+## Week of 14 Dec 2026 · 1.0.82 to 1.0.92
 
 **Added**
 
 - [/ui-research skill for UI references](./plugins/copybook/skills/design-tips/references/ui-research-skill.md)
+- [cinetic-studio motion film skill](./plugins/copybook/skills/design-tips/references/cinetic-studio-motion-film-skill.md)
 - [Claude Code auto memory review against code](./plugins/copybook/skills/codebase-tips/references/claude-code-memory-review.md)
 - [Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)
 
