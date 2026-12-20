@@ -62,7 +62,7 @@ The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_a
 
 ## Install
 
-The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. It adds 8 skills: `copybook`, which loads by itself, and the 7 topic lists it reads. In Claude Code's / menu only `/copybook` shows.
+The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. `copybook` loads by itself and reads 7 topic lists beside it. Claude Code's / menu and Codex's $ picker show only Copybook.
 
 ### Claude Code
 
@@ -147,6 +147,8 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 ## What's inside
 
+Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
+
 - **[Codebase](#codebase)** · 33 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 22 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 34 tips: image-first pages, motion libraries, reference sites, design skills.
@@ -154,8 +156,6 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
-
-To open Copybook yourself, type `/copybook` (in full, `/copybook:copybook`). In Codex, type `$copybook`. Add the tip's name to use it.
 
 Grouped by topic, most saved first; saves counted between 22 Jul and 19 Dec 2026, each tip's date in its file.
 
@@ -375,7 +375,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `copybook-skills`.
 
-A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either; its / menu holds only the Pro skills.
+A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either. The skills stay out of Claude Code's / menu: each loads when your task fits, or when you ask for it by name.
 
 <details>
 <summary><strong>Claude Code</strong></summary>
@@ -385,7 +385,7 @@ claude plugin marketplace add Heyvhuang/copybook-skills
 claude plugin install copybook-skills@copybook
 ```
 
-Then type `/find-root-cause` (in full, `/copybook-skills:find-root-cause`). To update, run `claude plugin marketplace update copybook`, then `claude plugin update copybook-skills@copybook`.
+Then, in a new session, describe the failure or ask to use `find-root-cause`. To update, run `claude plugin marketplace update copybook`, then `claude plugin update copybook-skills@copybook`.
 
 </details>
 
@@ -397,7 +397,7 @@ codex plugin marketplace add Heyvhuang/copybook-skills
 codex plugin add copybook-skills@copybook
 ```
 
-Then type `$find-root-cause`. To update, run `codex plugin marketplace upgrade copybook`, then `codex plugin add copybook-skills@copybook`.
+Then describe the failure, or select `find-root-cause` with `$`. To update, run `codex plugin marketplace upgrade copybook`, then `codex plugin add copybook-skills@copybook`.
 
 </details>
 
@@ -408,7 +408,7 @@ Then type `$find-root-cause`. To update, run `codex plugin marketplace upgrade c
 npx skills@latest add Heyvhuang/copybook-skills -a cursor
 ```
 
-When the installer asks which skills to take, pick them from the table below. Then type `/find-root-cause` in Agent chat. To update, run `npx skills@latest update`.
+When the installer asks which skills to take, pick them from the table below. Then describe the failure in Agent chat, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
 
 </details>
 
@@ -430,7 +430,7 @@ Then ask for the job and name the skill, as in `use find-root-cause on this fail
 npx skills@latest add Heyvhuang/copybook-skills -a github-copilot
 ```
 
-When the installer asks which skills to take, pick them from the table below. Then name the skill in your prompt, as in `Use the /find-root-cause skill on this failing test`. To update, run `npx skills@latest update`.
+When the installer asks which skills to take, pick them from the table below. Then name the skill in your prompt, as in `Use the find-root-cause skill on this failing test`. To update, run `npx skills@latest update`.
 
 </details>
 
@@ -441,7 +441,7 @@ When the installer asks which skills to take, pick them from the table below. Th
 npx skills@latest add Heyvhuang/copybook-skills -a <agent>  # opencode, windsurf, amp, pi; omit -a to choose
 ```
 
-When the installer asks which skills to take, pick them from the table below. Then call `find-root-cause` the way your agent calls a skill, `/find-root-cause` in most. To update, run `npx skills@latest update`.
+When the installer asks which skills to take, pick them from the table below. Then describe the failure, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
 
 </details>
 
@@ -449,7 +449,7 @@ If you added the copybook marketplace before copybook-skills was in it, refresh 
 
 ### Moving from `skills`
 
-This plugin was called `skills`. Your existing skills keep their names. The full command changes from `/skills:find-root-cause` to `/copybook-skills:find-root-cause`. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
+This plugin was called `skills`. Your existing skills keep their names. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
 
 ```bash
 claude plugin marketplace update copybook
