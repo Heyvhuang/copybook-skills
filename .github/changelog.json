@@ -884,17 +884,157 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.94",
+      "date": "2026-12-22",
+      "added": [],
+      "changed": [
+        {
+          "slug": "add-a-cache-countdown-to-the-status-line",
+          "title": {
+            "en": "Cache countdown in the status line"
+          }
+        },
+        {
+          "slug": "add-sound-to-a-video-by-measuring-not-guessing",
+          "title": {
+            "en": "Video sound by measurement: beats and loudness"
+          }
+        },
+        {
+          "slug": "animate-in-35-art-styles-with-huashu-art-motion",
+          "title": {
+            "en": "huashu-art-motion: animation in 35 art styles"
+          }
+        },
+        {
+          "slug": "animate-your-project-the-claude-motion-way",
+          "title": {
+            "en": "Project animation by the Claude Motion guide"
+          }
+        },
+        {
+          "slug": "build-a-free-tool-that-brings-users-from-google",
+          "title": {
+            "en": "A free tool page for users from Google search"
+          }
+        },
+        {
+          "slug": "check-20-things-before-shipping-a-vibe-coded-site",
+          "title": {
+            "en": "Vibe-coded site pre-launch check: 20 page items"
+          }
+        },
+        {
+          "slug": "check-20-things-that-slow-a-vibe-coded-site-down",
+          "title": {
+            "en": "Pre-launch check: 20 things that slow a site"
+          }
+        },
+        {
+          "slug": "check-your-vibe-coded-site-with-good-css",
+          "title": {
+            "en": "good-css: CSS check for a vibe-coded site"
+          }
+        },
+        {
+          "slug": "check-your-vibe-coded-site-with-tasteskill-v2",
+          "title": {
+            "en": "TasteSkill v2 AI-look check"
+          }
+        },
+        {
+          "slug": "content-team-of-9-skill-sets-in-claude-code",
+          "title": {
+            "en": "Content team of 9 skill sets in Claude Code"
+          }
+        },
+        {
+          "slug": "find-the-later-items-in-your-last-20-sessions",
+          "title": {
+            "en": "Later items from your last 20 Claude Code sessions"
+          }
+        },
+        {
+          "slug": "google-search-check-for-a-live-site",
+          "title": {
+            "en": "Google search check: 12 items for a live site"
+          }
+        },
+        {
+          "slug": "market-read-before-you-build",
+          "title": {
+            "en": "Market read before you build"
+          }
+        },
+        {
+          "slug": "mod-ideas-from-your-last-20-sessions",
+          "title": {
+            "en": "Mod ideas from your last 20 sessions"
+          }
+        },
+        {
+          "slug": "pick-a-job-for-a-dynamic-workflow-in-claude-code",
+          "title": {
+            "en": "The job worth a dynamic workflow in Claude Code"
+          }
+        },
+        {
+          "slug": "reverse-engineer-a-feature-with-rea",
+          "title": {
+            "en": "REA: take apart another app's feature"
+          }
+        },
+        {
+          "slug": "review-your-scheduled-agents-against-anthropics-guide",
+          "title": {
+            "en": "Scheduled-agents review by Anthropic's guide"
+          }
+        },
+        {
+          "slug": "score-a-skill-with-yes-no-questions-and-improve-it",
+          "title": {
+            "en": "Skill score with yes/no questions"
+          }
+        },
+        {
+          "slug": "slim-your-agents-md-with-three-restructure-plans",
+          "title": {
+            "en": "3 slimmer AGENTS.md plans side by side"
+          }
+        },
+        {
+          "slug": "switch-to-sonnet-5-5-with-opus-on-call",
+          "title": {
+            "en": "/advisor: Sonnet 5.5 works, Opus on call"
+          }
+        },
+        {
+          "slug": "use-codex-computer-use-in-claude-code",
+          "title": {
+            "en": "Codex computer use as a local MCP server"
+          }
+        },
+        {
+          "slug": "write-claude-code-project-instructions-from-your-sessions",
+          "title": {
+            "en": "Claude Code project instructions from your sessions"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
     "add-a-cache-countdown-to-the-status-line": {
-      "en": "315126c5dd22c066",
+      "en": "77fc699487546fb8",
       "title": {
         "en": "Cache countdown in the status line"
       }
     },
     "add-sound-to-a-video-by-measuring-not-guessing": {
-      "en": "1cbe9f50178ec5a4",
+      "en": "f85c51ef560f7bc3",
       "title": {
         "en": "Video sound by measurement: beats and loudness"
       }
@@ -906,13 +1046,13 @@
       }
     },
     "animate-in-35-art-styles-with-huashu-art-motion": {
-      "en": "580fa7cf1f5674fb",
+      "en": "5a19a420abb6ba60",
       "title": {
         "en": "huashu-art-motion: animation in 35 art styles"
       }
     },
     "animate-your-project-the-claude-motion-way": {
-      "en": "20bd682a31715c7e",
+      "en": "82999ebeaaff4200",
       "title": {
         "en": "Project animation by the Claude Motion guide"
       }
@@ -996,7 +1136,7 @@
       }
     },
     "build-a-free-tool-that-brings-users-from-google": {
-      "en": "399fc51c6060fe45",
+      "en": "3e5b83a72758d1ce",
       "title": {
         "en": "A free tool page for users from Google search"
       }
@@ -1020,13 +1160,13 @@
       }
     },
     "check-20-things-before-shipping-a-vibe-coded-site": {
-      "en": "ff6b9e3fd9d055cf",
+      "en": "30d4d911075b95c7",
       "title": {
         "en": "Vibe-coded site pre-launch check: 20 page items"
       }
     },
     "check-20-things-that-slow-a-vibe-coded-site-down": {
-      "en": "3420681b5c30e967",
+      "en": "3ac30cfebba86451",
       "title": {
         "en": "Pre-launch check: 20 things that slow a site"
       }
@@ -1062,13 +1202,13 @@
       }
     },
     "check-your-vibe-coded-site-with-good-css": {
-      "en": "d39d4f7e2bf9ce6b",
+      "en": "32202b3de302289b",
       "title": {
         "en": "good-css: CSS check for a vibe-coded site"
       }
     },
     "check-your-vibe-coded-site-with-tasteskill-v2": {
-      "en": "745beb89bbb889a3",
+      "en": "ff9bebb9bfd711f5",
       "title": {
         "en": "TasteSkill v2 AI-look check"
       }
@@ -1086,7 +1226,7 @@
       }
     },
     "content-team-of-9-skill-sets-in-claude-code": {
-      "en": "d380f7b3f492bb90",
+      "en": "f4160633a784e6f9",
       "title": {
         "en": "Content team of 9 skill sets in Claude Code"
       }
@@ -1140,7 +1280,7 @@
       }
     },
     "find-the-later-items-in-your-last-20-sessions": {
-      "en": "bb946067d07f4a18",
+      "en": "c53cd155ee6a04a3",
       "title": {
         "en": "Later items from your last 20 Claude Code sessions"
       }
@@ -1182,7 +1322,7 @@
       }
     },
     "google-search-check-for-a-live-site": {
-      "en": "35e6df5632f5e897",
+      "en": "79a19447a211ecd4",
       "title": {
         "en": "Google search check: 12 items for a live site"
       }
@@ -1314,7 +1454,7 @@
       }
     },
     "market-read-before-you-build": {
-      "en": "264d47b639d43c53",
+      "en": "ee6ae0a49975b25e",
       "title": {
         "en": "Market read before you build"
       }
@@ -1326,7 +1466,7 @@
       }
     },
     "mod-ideas-from-your-last-20-sessions": {
-      "en": "e62f61b402af623c",
+      "en": "e7cae0ccf1542f7d",
       "title": {
         "en": "Mod ideas from your last 20 sessions"
       }
@@ -1374,7 +1514,7 @@
       }
     },
     "pick-a-job-for-a-dynamic-workflow-in-claude-code": {
-      "en": "e7bc27cdbe467906",
+      "en": "0fdf2704c84639ce",
       "title": {
         "en": "The job worth a dynamic workflow in Claude Code"
       }
@@ -1452,7 +1592,7 @@
       }
     },
     "reverse-engineer-a-feature-with-rea": {
-      "en": "e4a60b0a6cd9486d",
+      "en": "15f2407d4fe8bc9a",
       "title": {
         "en": "REA: take apart another app's feature"
       }
@@ -1494,7 +1634,7 @@
       }
     },
     "review-your-scheduled-agents-against-anthropics-guide": {
-      "en": "f7dd17b8b9527ebf",
+      "en": "baf9ff975df6623a",
       "title": {
         "en": "Scheduled-agents review by Anthropic's guide"
       }
@@ -1554,7 +1694,7 @@
       }
     },
     "score-a-skill-with-yes-no-questions-and-improve-it": {
-      "en": "bcd09f7f58c53083",
+      "en": "5b5902b092765b6d",
       "title": {
         "en": "Skill score with yes/no questions"
       }
@@ -1596,7 +1736,7 @@
       }
     },
     "slim-your-agents-md-with-three-restructure-plans": {
-      "en": "ab75bbfc3d0c5937",
+      "en": "77c3373f7f30534e",
       "title": {
         "en": "3 slimmer AGENTS.md plans side by side"
       }
@@ -1644,7 +1784,7 @@
       }
     },
     "switch-to-sonnet-5-5-with-opus-on-call": {
-      "en": "7f2dc93a9f41ef31",
+      "en": "5b5705bc2fdebf0b",
       "title": {
         "en": "/advisor: Sonnet 5.5 works, Opus on call"
       }
@@ -1710,7 +1850,7 @@
       }
     },
     "use-codex-computer-use-in-claude-code": {
-      "en": "7768bd87a08572eb",
+      "en": "8308c7a004619a78",
       "title": {
         "en": "Codex computer use as a local MCP server"
       }
@@ -1722,7 +1862,7 @@
       }
     },
     "write-claude-code-project-instructions-from-your-sessions": {
-      "en": "b568d1c59bf61ccd",
+      "en": "8fe6cebdf9fd555c",
       "title": {
         "en": "Claude Code project instructions from your sessions"
       }

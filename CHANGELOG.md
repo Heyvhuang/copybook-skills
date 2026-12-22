@@ -2,6 +2,33 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
+## Week of 21 Dec 2026 · 1.0.94
+
+**Changed**
+
+- [/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)
+- [3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)
+- [A free tool page for users from Google search](./plugins/copybook/skills/launch-tips/references/free-tool-page-for-google-search.md)
+- [Cache countdown in the status line](./plugins/copybook/skills/model-tips/references/status-line-cache-countdown.md)
+- [Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)
+- [Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)
+- [Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)
+- [good-css: CSS check for a vibe-coded site](./plugins/copybook/skills/design-tips/references/good-css-css-check.md)
+- [Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)
+- [huashu-art-motion: animation in 35 art styles](./plugins/copybook/skills/design-tips/references/huashu-art-motion-35-art-styles.md)
+- [Later items from your last 20 Claude Code sessions](./plugins/copybook/skills/long-run-tips/references/later-items-from-20-sessions.md)
+- [Market read before you build](./plugins/copybook/skills/launch-tips/references/market-read-before-you-build.md)
+- [Mod ideas from your last 20 sessions](./plugins/copybook/skills/codebase-tips/references/mod-ideas-from-20-sessions.md)
+- [Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)
+- [Project animation by the Claude Motion guide](./plugins/copybook/skills/design-tips/references/claude-motion-project-animation.md)
+- [REA: take apart another app's feature](./plugins/copybook/skills/codebase-tips/references/rea-take-apart-a-feature.md)
+- [Scheduled-agents review by Anthropic's guide](./plugins/copybook/skills/long-run-tips/references/scheduled-agents-review.md)
+- [Skill score with yes/no questions](./plugins/copybook/skills/review-tips/references/skill-score-by-yes-no-questions.md)
+- [TasteSkill v2 AI-look check](./plugins/copybook/skills/design-tips/references/tasteskill-v2-ai-look-check.md)
+- [The job worth a dynamic workflow in Claude Code](./plugins/copybook/skills/long-run-tips/references/job-worth-a-dynamic-workflow.md)
+- [Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)
+- [Video sound by measurement: beats and loudness](./plugins/copybook/skills/design-tips/references/video-sound-by-measurement.md)
+
 ## Week of 14 Dec 2026 · 1.0.82 to 1.0.92
 
 **Added**
