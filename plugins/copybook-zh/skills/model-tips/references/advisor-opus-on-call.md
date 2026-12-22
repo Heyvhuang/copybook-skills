@@ -1,6 +1,6 @@
 # /advisor: Sonnet 5.5 works, Opus on call
 
-$20 plan on Opus by default: Haiku reads code, looks up docs; Opus advises before plans, on repeat errors, before 'done'.
+$20 plan on Opus by default: Haiku reads, Sonnet works, Opus advises, until Claude Code turns /advisor off on 5 January 2027.
 
 ## Steps
 
@@ -64,7 +64,7 @@ Launch with `claude --model sonnet --advisor opus` to make Opus an advisor on th
 
 Opus reads the whole session and gives advice. Sonnet still writes the code.
 
-The advisor docs: https://code.claude.com/docs/en/advisor
+The advisor docs, with the setting that keeps `/advisor` on after Claude Code turns it off for Claude subscriptions: https://code.claude.com/docs/en/advisor
 
 The original text is in an image.
 

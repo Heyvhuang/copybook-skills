@@ -10,6 +10,10 @@ The draft is written from Copybook's own tips, under CC BY 4.0 (LICENSE):
 
 Facts checked on 4 Dec 2026 against Anthropic's model and advisor pages (https://code.claude.com/docs/en/model-config, https://code.claude.com/docs/en/advisor), Claude Code 2.1.335 (`advisorModel`, `CLAUDE_CODE_SUBAGENT_MODEL`, `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` in the binary; the advisor read from a project's settings in a `claude -p` run) and Codex CLI 0.172.0 (`codex debug models`; `codex exec --strict-config` rejecting an unknown key in `config.toml`, and printing `Ignoring malformed agent role definition` for an unknown key in an agent file).
 
+## 1.0.1, 22 December 2026
+
+The skill no longer offers the advisor as a quality option. Claude Code's advisor page (https://code.claude.com/docs/en/advisor, read 22 Dec 2026) calls it deprecated and turns it off on 5 January 2027 for Claude subscriptions and Anthropic Console accounts, and on 20 January 2027 for Enterprise organizations billed through AWS Marketplace, Claude Platform on AWS and Claude Models on Google Cloud. It recommends one strong model with `/model` instead. `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1` keeps the advisor on, from Claude Code 2.1.353. For someone who already has `advisorModel` set, the skill now gives the date and that variable. The effect test below was not run again: only the advisor lines changed.
+
 ## 1.0.0, 4 December 2026
 
 First version.
