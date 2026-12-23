@@ -1044,6 +1044,26 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.97",
+      "date": "2026-12-23",
+      "added": [
+        {
+          "slug": "check-14-security-holes-before-shipping",
+          "title": {
+            "en": "Pre-launch check: 14 security holes"
+          }
+        },
+        {
+          "slug": "make-visuals-look-better-on-opus-5-6",
+          "title": {
+            "en": "One-line prompt for better Opus 5.6 visuals"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1177,6 +1197,12 @@
       "en": "e796a6ecef4acaf9",
       "title": {
         "en": "Builder on low effort, verifier on high"
+      }
+    },
+    "check-14-security-holes-before-shipping": {
+      "en": "bb0800f5acce6c6b",
+      "title": {
+        "en": "Pre-launch check: 14 security holes"
       }
     },
     "check-20-things-before-shipping-a-vibe-coded-site": {
@@ -1477,6 +1503,12 @@
       "en": "807fdb15fd3e0658",
       "title": {
         "en": "One question before it answers"
+      }
+    },
+    "make-visuals-look-better-on-opus-5-6": {
+      "en": "39e86ed156094ef6",
+      "title": {
+        "en": "One-line prompt for better Opus 5.6 visuals"
       }
     },
     "map-your-disk-before-cleaning-up-dev-leftovers": {

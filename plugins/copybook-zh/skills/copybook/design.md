@@ -1,6 +1,6 @@
-# Design · 35 tips
+# Design · 36 tips
 
-Copybook's 35 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 36 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -16,6 +16,7 @@ Copybook's 35 tips on design. The order is by saves, not by fit: read the whole 
 | design-md-from-sites-you-like | Pages look AI-made since Opus hasn't seen what you like: 3-5 screenshots become a DESIGN.md; add taste-skill and Impeccable. |
 | tasteskill-v2-ai-look-check | Pages that look AI-made at a glance: every tell at desktop, tablet and phone widths, FAIL before WARN, code untouched. |
 | dashboard-redesign-2-skills | Dashboards that look AI-made on sight: ui-ux-pro-max and frontend-design in one redesign prompt, then a four-angle review. |
+| better-visuals-on-opus-5-6 | Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. |
 | screenshot-first-ui-rebuild | For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. |
 | codex-computer-use-as-mcp-server | A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. |
 | html-page-prompt-more-diagrams | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |

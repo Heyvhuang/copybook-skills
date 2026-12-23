@@ -52,11 +52,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 142 tips (of the 147 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 144 tips (of the 149 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 187K+ saves, as of 21 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 188K+ saves, as of 22 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -112,13 +112,13 @@ Members install `copybook` once. ChatGPT syncs the marketplace daily. A ZIP uplo
 copybook ───────────────────
 
 › Ready to launch this site?
-  Launch · 1 of 12
-  ······•·····
+  Launch · 1 of 13
+  ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 35
+  Design · 1 of 36
   ·················•
-  ·················
+  ··················
 
 › Trim our AGENTS.md
   Codebase · 1 of 33
@@ -151,13 +151,13 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 33 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 23 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 35 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 36 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
-- **[Launch](#launch)** · 12 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
+- **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 21 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 22 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -256,6 +256,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[DESIGN.md from sites you like](./plugins/copybook/skills/design-tips/references/design-md-from-sites-you-like.md)** `design-md-from-sites-you-like`<br>Pages look AI-made since Opus hasn't seen what you like: 3-5 screenshots become a DESIGN.md; add taste-skill and Impeccable. | 1.4K |
 | **[TasteSkill v2 AI-look check](./plugins/copybook/skills/design-tips/references/tasteskill-v2-ai-look-check.md)** `tasteskill-v2-ai-look-check`<br>Pages that look AI-made at a glance: every tell at desktop, tablet and phone widths, FAIL before WARN, code untouched. | 1.3K |
 | **[Dashboard redesign: 2 skills, 2 prompts](./plugins/copybook/skills/design-tips/references/dashboard-redesign-2-skills.md)** `dashboard-redesign-2-skills`<br>Dashboards that look AI-made on sight: ui-ux-pro-max and frontend-design in one redesign prompt, then a four-angle review. | 1.3K |
+| **[One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)** `better-visuals-on-opus-5-6`<br>Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. | 1.1K |
 | **[Claude Code UI redesign from screenshots](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)** `screenshot-first-ui-rebuild`<br>For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. | 1.1K |
 | **[Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)** `codex-computer-use-as-mcp-server`<br>A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. | 1.1K |
 | **[Claude Code prompt for HTML diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)** `html-page-prompt-more-diagrams`<br>When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | 750 |
@@ -355,6 +356,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Builder on low effort, verifier on high](./plugins/copybook/skills/launch-tips/references/builder-and-verifier-subagents.md)** `builder-and-verifier-subagents`<br>High effort mostly buys verification: a builder on low, a verifier on high, one CLAUDE.md rule runs each feature through both. | 740 |
 | **[Market research prompt for startup ideas](./plugins/copybook/skills/launch-tips/references/overnight-startup-idea-research.md)** `overnight-startup-idea-research`<br>To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | 208 |
 | **[Market read before you build](./plugins/copybook/skills/launch-tips/references/market-read-before-you-build.md)** `market-read-before-you-build`<br>Advice with no research behind it: 25-40 competitors indexed, recurring complaints ranked, then where your direction will die. | 173 |
+| **[Pre-launch check: 14 security holes](./plugins/copybook/skills/launch-tips/references/pre-launch-14-security-holes.md)** `pre-launch-14-security-holes`<br>You won't try to hack your own app, someone will: 14 holes, from -1 orders to SQL injection, checked in your code with fixes. | 103 |
 | **[Scaling check: cache, queue, load balancer](./plugins/copybook/skills/launch-tips/references/scaling-check.md)** `scaling-check`<br>Whether your app needs them yet: six scaling fixes judged from your code, the file behind each answer, the monthly cost of each. | 79 |
 
 </details>

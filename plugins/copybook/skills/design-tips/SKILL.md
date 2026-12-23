@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 35 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 36 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 35 tips
+# Design · 36 tips
 
-Copybook's 35 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 36 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 142 tips.
+- If none fits, say so and suggest copybook, which looks through all 144 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -27,6 +27,7 @@ Copybook's 35 tips on design, most saved first. Each tip's text, where it goes a
 | [DESIGN.md from sites you like](references/design-md-from-sites-you-like.md) `design-md-from-sites-you-like` | Pages look AI-made since Opus hasn't seen what you like: 3-5 screenshots become a DESIGN.md; add taste-skill and Impeccable. |
 | [TasteSkill v2 AI-look check](references/tasteskill-v2-ai-look-check.md) `tasteskill-v2-ai-look-check` | Pages that look AI-made at a glance: every tell at desktop, tablet and phone widths, FAIL before WARN, code untouched. |
 | [Dashboard redesign: 2 skills, 2 prompts](references/dashboard-redesign-2-skills.md) `dashboard-redesign-2-skills` | Dashboards that look AI-made on sight: ui-ux-pro-max and frontend-design in one redesign prompt, then a four-angle review. |
+| [One-line prompt for better Opus 5.6 visuals](references/better-visuals-on-opus-5-6.md) `better-visuals-on-opus-5-6` | Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. |
 | [Claude Code UI redesign from screenshots](references/screenshot-first-ui-rebuild.md) `screenshot-first-ui-rebuild` | For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. |
 | [Codex computer use as a local MCP server](references/codex-computer-use-as-mcp-server.md) `codex-computer-use-as-mcp-server` | A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. |
 | [Claude Code prompt for HTML diagrams](references/html-page-prompt-more-diagrams.md) `html-page-prompt-more-diagrams` | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |
