@@ -1024,6 +1024,26 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.96",
+      "date": "2026-12-23",
+      "added": [
+        {
+          "slug": "clean-up-agent-rules-with-anthropics-claude-code-guide",
+          "title": {
+            "en": "Agent rules cleanup by Anthropic's guide"
+          }
+        },
+        {
+          "slug": "feed-your-agent-11-google-design-resources",
+          "title": {
+            "en": "11 Google design resources in one prompt"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1225,6 +1245,12 @@
         "en": "Claude Code settings that block .env and key reads"
       }
     },
+    "clean-up-agent-rules-with-anthropics-claude-code-guide": {
+      "en": "51c183b20de85c80",
+      "title": {
+        "en": "Agent rules cleanup by Anthropic's guide"
+      }
+    },
     "content-team-of-9-skill-sets-in-claude-code": {
       "en": "f4160633a784e6f9",
       "title": {
@@ -1259,6 +1285,12 @@
       "en": "75ae544e5fb3a1ca",
       "title": {
         "en": "Check today's Git commit history for busywork"
+      }
+    },
+    "feed-your-agent-11-google-design-resources": {
+      "en": "1950aa03ba64c805",
+      "title": {
+        "en": "11 Google design resources in one prompt"
       }
     },
     "find-ios-app-bugs-in-the-claude-code-simulator": {

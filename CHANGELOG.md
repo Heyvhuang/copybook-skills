@@ -2,7 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.96
+
+**Added**
+
+- [11 Google design resources in one prompt](./plugins/copybook/skills/design-tips/references/11-google-design-resources.md)
+- [Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)
 
 **Changed**
 
