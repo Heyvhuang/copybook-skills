@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.102
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.104
 
 **Added**
 
@@ -22,6 +22,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)
 - [Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)
 - [Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)
+- [Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)
 - [good-css: CSS check for a vibe-coded site](./plugins/copybook/skills/design-tips/references/good-css-css-check.md)
 - [Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)
 - [huashu-art-motion: animation in 35 art styles](./plugins/copybook/skills/design-tips/references/huashu-art-motion-35-art-styles.md)
