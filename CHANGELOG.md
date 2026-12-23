@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.97
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.100
 
 **Added**
 
@@ -33,6 +33,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Skill score with yes/no questions](./plugins/copybook/skills/review-tips/references/skill-score-by-yes-no-questions.md)
 - [TasteSkill v2 AI-look check](./plugins/copybook/skills/design-tips/references/tasteskill-v2-ai-look-check.md)
 - [The job worth a dynamic workflow in Claude Code](./plugins/copybook/skills/long-run-tips/references/job-worth-a-dynamic-workflow.md)
+- [Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)
 - [Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)
 - [Video sound by measurement: beats and loudness](./plugins/copybook/skills/design-tips/references/video-sound-by-measurement.md)
 

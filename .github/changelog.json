@@ -1064,6 +1064,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.100",
+      "date": "2026-12-23",
+      "added": [],
+      "changed": [
+        {
+          "slug": "unslop-prompt-for-pages-that-look-ai-made",
+          "title": {
+            "en": "Unslop prompt for pages that look AI-made"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1902,7 +1916,7 @@
       }
     },
     "unslop-prompt-for-pages-that-look-ai-made": {
-      "en": "285d3a1eda86039a",
+      "en": "785baf828bd85fb2",
       "title": {
         "en": "Unslop prompt for pages that look AI-made"
       }
