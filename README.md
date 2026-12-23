@@ -52,11 +52,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 145 tips (of the 150 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 146 tips (of the 151 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 188K+ saves, as of 22 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 189K+ saves, as of 23 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -116,8 +116,8 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 36
-  ·················•
+  Design · 1 of 37
+  ··················•
   ··················
 
 › Trim our AGENTS.md
@@ -151,13 +151,13 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 34 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 23 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 36 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 37 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 22 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 23 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -260,6 +260,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)** `better-visuals-on-opus-5-6`<br>Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. | 1.1K |
 | **[Claude Code UI redesign from screenshots](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)** `screenshot-first-ui-rebuild`<br>For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. | 1.1K |
 | **[Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)** `codex-computer-use-as-mcp-server`<br>A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. | 1.1K |
+| **[Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)** `design-prompt-up-to-100-rounds`<br>Opus calls a design done after one pass: a commit per round, the best version kept, even if that's your original. | 765 |
 | **[Claude Code prompt for HTML diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)** `html-page-prompt-more-diagrams`<br>When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | 750 |
 | **[UI/UX audit as a senior designer](./plugins/copybook/skills/design-tips/references/ui-ux-audit-as-a-senior-designer.md)** `ui-ux-audit-as-a-senior-designer`<br>A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. | 645 |
 | **[lemo-opuscar: narrated launch films in code](./plugins/copybook/skills/design-tips/references/lemo-opuscar-launch-films.md)** `lemo-opuscar-launch-films`<br>No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. | 634 |

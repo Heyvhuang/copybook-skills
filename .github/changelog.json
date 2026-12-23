@@ -1092,6 +1092,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.102",
+      "date": "2026-12-23",
+      "added": [
+        {
+          "slug": "run-up-to-100-design-rounds-on-opus-5-6",
+          "title": {
+            "en": "Design prompt for Opus 5.6: up to 100 rounds"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1777,6 +1791,12 @@
       "en": "07bc11d4af9bd978",
       "title": {
         "en": "Herdr: one task across Claude and Codex panes"
+      }
+    },
+    "run-up-to-100-design-rounds-on-opus-5-6": {
+      "en": "c967d1e92cb77773",
+      "title": {
+        "en": "Design prompt for Opus 5.6: up to 100 rounds"
       }
     },
     "schedule-a-bedtime-report-of-overnight-tasks": {

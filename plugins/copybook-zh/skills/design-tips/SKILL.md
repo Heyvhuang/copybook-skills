@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 36 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 37 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 36 tips
+# Design · 37 tips
 
-Copybook's 36 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 37 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 145 tips.
+- If none fits, say so and suggest copybook, which looks through all 146 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -30,6 +30,7 @@ Copybook's 36 tips on design, most saved first. Each tip's text, where it goes a
 | [One-line prompt for better Opus 5.6 visuals](references/better-visuals-on-opus-5-6.md) `better-visuals-on-opus-5-6` | Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. |
 | [Claude Code UI redesign from screenshots](references/screenshot-first-ui-rebuild.md) `screenshot-first-ui-rebuild` | For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. |
 | [Codex computer use as a local MCP server](references/codex-computer-use-as-mcp-server.md) `codex-computer-use-as-mcp-server` | A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. |
+| [Design prompt for Opus 5.6: up to 100 rounds](references/design-prompt-up-to-100-rounds.md) `design-prompt-up-to-100-rounds` | Opus calls a design done after one pass: a commit per round, the best version kept, even if that's your original. |
 | [Claude Code prompt for HTML diagrams](references/html-page-prompt-more-diagrams.md) `html-page-prompt-more-diagrams` | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |
 | [UI/UX audit as a senior designer](references/ui-ux-audit-as-a-senior-designer.md) `ui-ux-audit-as-a-senior-designer` | A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. |
 | [lemo-opuscar: narrated launch films in code](references/lemo-opuscar-launch-films.md) `lemo-opuscar-launch-films` | No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. |

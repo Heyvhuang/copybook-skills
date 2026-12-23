@@ -1,6 +1,6 @@
-# Design · 36 tips
+# Design · 37 tips
 
-Copybook's 36 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 37 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -19,6 +19,7 @@ Copybook's 36 tips on design. The order is by saves, not by fit: read the whole 
 | better-visuals-on-opus-5-6 | Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. |
 | screenshot-first-ui-rebuild | For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. |
 | codex-computer-use-as-mcp-server | A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. |
+| design-prompt-up-to-100-rounds | Opus calls a design done after one pass: a commit per round, the best version kept, even if that's your original. |
 | html-page-prompt-more-diagrams | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |
 | ui-ux-audit-as-a-senior-designer | A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. |
 | lemo-opuscar-launch-films | No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. |
