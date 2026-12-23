@@ -1,6 +1,6 @@
 # Pre-launch check: 14 security holes
 
-You won't try to hack your own app, someone will: 14 holes, from -1 orders to SQL injection, checked in your code with fixes.
+You won't attack your own app, someone will: 14 holes, from -1 orders to SQL injection, checked in your code with fixes.
 
 ## Steps
 
