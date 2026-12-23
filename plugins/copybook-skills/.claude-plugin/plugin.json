@@ -1,6 +1,6 @@
 {
   "name": "copybook-skills",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -49,6 +49,8 @@
     "./skills/debug-flaky-tests",
     "./skills/fix-failing-pr-checks",
     "./skills/design-cli-for-agents",
-    "./skills/write-codex-goal"
+    "./skills/write-codex-goal",
+    "./skills/what-i-mean",
+    "./skills/say-tasks-clearly"
   ]
 }
