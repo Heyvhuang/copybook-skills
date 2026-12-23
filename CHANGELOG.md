@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.100
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.101
 
 **Added**
 
@@ -10,6 +10,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)
 - [One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)
 - [Pre-launch check: 14 security holes](./plugins/copybook/skills/launch-tips/references/pre-launch-14-security-holes.md)
+- [Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)
 
 **Changed**
 

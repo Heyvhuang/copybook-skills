@@ -52,7 +52,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 144 tips (of the 149 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 145 tips (of the 150 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -121,9 +121,9 @@ copybook ───────────────────
   ··················
 
 › Trim our AGENTS.md
-  Codebase · 1 of 33
+  Codebase · 1 of 34
   ·················
-  ······•·········
+  ·······•·········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -149,7 +149,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
-- **[Codebase](#codebase)** · 33 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 34 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 23 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 36 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
@@ -188,6 +188,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[No compatibility code yet: AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/no-compatibility-code-yet.md)** `no-compatibility-code-yet`<br>No users yet, but the agent adds compatibility code and migrations: skip both, then docs, tests, smallest change and cleanup. | 756 |
 | **[Claude Code permissions: deny, ask and allow commands](./plugins/copybook/skills/codebase-tips/references/deny-ask-and-allow-permissions.md)** `deny-ask-and-allow-permissions`<br>Claude deleted a config that 'looked unused': risky commands blocked, pushes ask first, routine ones run, deny always wins. | 662 |
 | **[Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)** `ask-before-edge-case-code`<br>The agent codes for races that never happen: one line makes it state the risk and the odds, then wait for your OK. | 598 |
+| **[Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)** `repo-bloat-audit-and-cut-plan`<br>A vibe-coded repo where every fix breaks two things: 5 bloat sources found, stale configs flagged, a cut plan for your OK. | 511 |
 | **[Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)** `instructions-from-your-sessions`<br>Background you re-explain every new session: pulled from your last 20 sessions and written up as project instructions. | 490 |
 | **[Claude Code auto memory review against code](./plugins/copybook/skills/codebase-tips/references/claude-code-memory-review.md)** `claude-code-memory-review`<br>Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. | 473 |
 | **[\~/.codex and \~/.claude sorted before cleanup](./plugins/copybook/skills/codebase-tips/references/codex-and-claude-sorted.md)** `codex-and-claude-sorted`<br>A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. | 367 |

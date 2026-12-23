@@ -1078,6 +1078,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.101",
+      "date": "2026-12-23",
+      "added": [
+        {
+          "slug": "repo-bloat-audit-and-cut-plan",
+          "title": {
+            "en": "Repo bloat audit and cut plan"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1655,6 +1669,12 @@
       "en": "d58922b766120882",
       "title": {
         "en": "703 Opus 5.5 video prompts, one remade for you"
+      }
+    },
+    "repo-bloat-audit-and-cut-plan": {
+      "en": "ed86d37b73ecc3a6",
+      "title": {
+        "en": "Repo bloat audit and cut plan"
       }
     },
     "research-ui-patterns-with-the-ui-research-skill": {
