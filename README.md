@@ -52,11 +52,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 146 tips (of the 151 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 147 tips (of the 152 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 189K+ saves, as of 23 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 190K+ saves, as of 23 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -152,7 +152,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 - **[Codebase](#codebase)** · 34 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 23 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 37 tips: image-first pages, motion libraries, reference sites, design skills.
-- **[Long runs](#long-runs)** · 18 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
+- **[Long runs](#long-runs)** · 19 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
@@ -303,6 +303,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Slow-computer audit when agents run](./plugins/copybook/skills/long-run-tips/references/slow-computer-audit-for-agents.md)** `slow-computer-audit-for-agents`<br>Many agents open and the Mac bogs down: a dry-run map of processes and startup items, cleaned only where you approve. | 673 |
 | **[The job worth a dynamic workflow in Claude Code](./plugins/copybook/skills/long-run-tips/references/job-worth-a-dynamic-workflow.md)** `job-worth-a-dynamic-workflow`<br>Which job is worth many agents: repo-wide checks, migrations or fix loops, planned on one directory with at most 10 agents. | 670 |
 | **[Bedtime report of tasks safe to run overnight](./plugins/copybook/skills/long-run-tips/references/bedtime-report-of-safe-tasks.md)** `bedtime-report-of-safe-tasks`<br>Unused quota overnight: an hour before bed, 3-5 reversible, verifiable tasks from today, prompts ready, nothing changed. | 570 |
+| **[4-role AI development team for Claude Code](./plugins/copybook/skills/long-run-tips/references/4-role-ai-development-team.md)** `4-role-ai-development-team`<br>One session doing every job slows down: a board and a file per role; nothing merges until the tester and reviewer both pass it. | 536 |
 | **[HANDOFF.md for the next agent](./plugins/copybook/skills/long-run-tips/references/handoff-md-for-the-next-agent.md)** `handoff-md-for-the-next-agent`<br>A task longer than one session: progress, decisions, files, checks and next steps kept current for the next agent. | 429 |
 | **[Scheduled-agents review by Anthropic's guide](./plugins/copybook/skills/long-run-tips/references/scheduled-agents-review.md)** `scheduled-agents-review`<br>'The last 24 hours' in a scheduled task skips or repeats work: fixed windows, silent read failures and risky posting flagged. | 380 |
 | **[AGENTS.md rule: decisions made without asking](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)** `decision-page-for-long-tasks`<br>A summary hides choices: missed work fixed, result-changing ones put on one page, those to confirm in red; 3 of 3 runs vs 0. | 377 |

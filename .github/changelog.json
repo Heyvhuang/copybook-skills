@@ -1120,6 +1120,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.107",
+      "date": "2026-12-24",
+      "added": [
+        {
+          "slug": "four-role-dev-team-in-claude-code",
+          "title": {
+            "en": "4-role AI development team for Claude Code"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1421,6 +1435,12 @@
       "en": "a1ada30440263bf0",
       "title": {
         "en": "Blast radius, red team and 3 more prompts"
+      }
+    },
+    "four-role-dev-team-in-claude-code": {
+      "en": "df1e47e8600ab4b1",
+      "title": {
+        "en": "4-role AI development team for Claude Code"
       }
     },
     "four-ways-to-make-a-code-only-animation": {
