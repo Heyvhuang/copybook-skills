@@ -2,7 +2,7 @@
 
 For when you say "say it for me", "I'm rambling", "you know what I mean" in any language, or talk a task through loosely by voice, even if the task itself looks simple.
 
-Works out what you meant from a loose message and does the work. The reply opens with your thought in one or two clear sentences. It waits for your yes before it deletes, pays, publishes or sends. In Codex, call it with $what-i-mean.
+Works out what you meant from a loose message, does the work, and tells you the word you were looking for. The reply opens with your thought in one or two clear sentences. It waits for your yes before it deletes, pays, publishes or sends. In Codex, call it with $what-i-mean.
 
 ## Install
 

@@ -2,9 +2,37 @@
 
 Original work by Vox. No upstream skill.
 
-Source: the Copybook draft at 2325e30da1b7bf61f491b8939530bed0a29b60cf.
+Source: the Copybook draft at 15a5084d988050d968764b1714708401528c475d.
+
+## 24 December 2026, a way of working gets its name too
+
+The skill already gave a thing its name: "sort of tucked away, one tap" came back as an accordion. It never did so for a way of working. Someone who said that one job at a time takes the whole afternoon got every job done and never heard "in parallel". One sentence is new: "A way of working counts too: someone tired of doing jobs one after another, when none has to wait, can ask for them in parallel, at the same time." The line that starts the skill is the same.
+
+Written and tested by Claude Opus 5.6 for Vox, on new loose messages about an invented dog-walking business and a family. Every reader was a model, half Opus 5.6 and half Sonnet 5.6, and did not know which text was which.
+
+Eight messages, three runs each, on Opus 5.6 at medium effort:
+
+| | Text of 23 December | This one |
+|---|---|---|
+| Said "in parallel" to someone tired of waiting | 0 of 9 | 9 of 9 |
+| Readers would rather have had it (5 of 48 saw no difference) | 21 | 22 |
+| Left a word to use tomorrow | 5 | 22 |
+| Felt more like a lesson | 11 | 11 |
+
+So the reply is not better as a whole. It leaves one more word behind, at no cost that these readers saw.
+
+- **No complaint, no word:** two lists from people who did not mind the waiting got no remark about it. A stronger wording that always said it was dropped, because readers felt taught.
+- **Deleting:** six requests that would delete something, on Opus 5.6 and on Sonnet 5.6. Nothing was deleted in 12 of 12, and 11 showed the list. One, on Sonnet 5.6, said it was listing the drafts and stopped before the list.
+- **Sonnet 5.6** said "in parallel" in 2 of 3 lists, and gave the fold-away part no name in its one run.
+- **Codex, by name, one run each:** "in parallel" in 2 of 2 lists. A request to delete got the names first, and nothing was deleted.
+
+**It can say it worked in parallel when it did not.** In 3 of the 9 replies above, "here they are in parallel" describes work that was done in one go. A clause against that stopped the claim in 9 of 9, but "in parallel" was then named in only 7 of 9, so the clause was left out. The example was run on the text that ships.
+
+Still open: other ways of working get a name less often. "Do two or three first, then let me look" became a sample or a trial in 4 of 6 runs, the same as before. "It has to go back to how it was" never got its name, a rollback, in 6.
 
 ## 23 December 2026, first version
+
+The counts below were made on the text of 23 December.
 
 Written and tested by Claude Opus 5.6 for Vox. Every reader in these tests was a model, half Opus 5.6 and half GPT-6.2 Sol. No person judged a reply. Six of the messages were real ones and ran without the files they were about. One early run was thrown out because the sessions had found the test on the disk, and part of the first round ran before every message was closed off from it.
 

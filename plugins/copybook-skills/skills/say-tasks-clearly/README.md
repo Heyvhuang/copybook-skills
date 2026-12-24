@@ -2,7 +2,7 @@
 
 For when you want to practise saying tasks to an agent, or ask how you should have said a task or what you left out when you said it.
 
-Tells you what it would build from the task as you said it, asks about the one decision you left out, then has you say the whole task again. For practice only: it changes no files. In Codex, call it with $say-tasks-clearly.
+Tells you what it would build from your words, asks about the one thing you left out, says what that is called, then has you say the whole task again. While you practise, it changes no files. In Codex, call it with $say-tasks-clearly.
 
 ## Install
 

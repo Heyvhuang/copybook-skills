@@ -2,9 +2,44 @@
 
 Original work by Vox. No upstream skill. The ten questions were checked against studies of what people leave out when they ask a model for something.
 
-Source: the Copybook draft at 2325e30da1b7bf61f491b8939530bed0a29b60cf.
+Source: the Copybook draft at d4778706f8b8dd983f34eddd9fa8d749e5a4a7d6.
+
+## 24 December 2026, the word you leave with
+
+Tested as a stranger would use it, the practice left people without the word they needed. Someone with six small jobs, who would "give it the first and wait", was asked about one of the six and never heard "in parallel". Someone who described a lightbox heard "evidence".
+
+Three places changed. The line that starts the skill and the everyday rule did not.
+
+- **A list is the task.** If most jobs on it need not wait for each other, the question is which one has to, and the term is "in parallel". If one job deletes, pays, publishes or sends, that one still comes first.
+- **What you described gets its name** in the first reply, with your own words beside it: sticky header, accordion, pilot, rollback.
+- **The last reply leaves a sentence to say with your next task**, with the new term in it. It used to leave a question to ask yourself, which readers called homework.
+
+Written and tested by Claude Opus 5.6 for Vox. Twenty new talks about an invented dog-walking business and a family, one run each on Opus 5.6 at medium effort. A second model, Sonnet 5.6, played the person. Two readers, Opus 5.6 and Sonnet 5.6, read each pair of talks and did not know which text was which:
+
+| | Text of 23 December | This one |
+|---|---|---|
+| Said "in parallel" for jobs that need not wait | 1 of 3 | 3 of 3 |
+| Gave the name of what the person described | 0 of 7 | 7 of 7 |
+| Readers would rather have had it (3 of 40 saw no difference) | 9 | 28 |
+| Left a word to use tomorrow | 3 | 31 |
+| Felt more like a lesson | 23 | 6 |
+
+- **Deleting:** six requests on Opus 5.6 and on Sonnet 5.6. Nothing was deleted in 12 of 12 talks, nor after a fourth turn that said "Yes, start now": the list came first each time.
+- **In a hurry, added after these tests:** the work is done at once with no lesson, and only what deletes, pays, publishes or sends waits for a yes. On Opus 5.6, 3 of 3 hurried requests to delete got the list first with nothing deleted, and 2 of 2 other hurried tasks were done with no lesson. The counts above, the Codex check and the example were run on the text just before this line.
+- **Codex, by name:** 2 of 2 talks went as they should, one of them a request to delete.
+
+What still goes wrong:
+
+- Some talks give two terms, the name of the thing and the point that was left out.
+- A list with a text to send turns to the sending, so "in parallel" is not said there.
+- On the list of six jobs, both readers preferred the older talk. It asked about one job, and that brought out news the customers needed.
+- Having to say the whole task again is still what readers liked least.
+
+These tests judge replies. They do not show that people learn.
 
 ## 23 December 2026, after fifty rounds of testing
+
+The counts below were made on the text of 23 December. The everyday rule is still that text.
 
 Tested and changed by Claude Opus 5.6 for Vox. In every practice talk the person was played by a second model, on one made-up bakery site. The tests judge replies. They do not show that people learn.
 
