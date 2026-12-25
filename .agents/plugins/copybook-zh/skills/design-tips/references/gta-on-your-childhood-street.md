@@ -28,8 +28,10 @@ Take screenshots while riding, put them next to real photos of the street, and k
 
 ## Background
 
-Both pictures are Steiner Street in San Francisco. The top one came from a one-sentence prompt. The bottom one came from a longer brief that asked for the same things as this prompt, then several rounds of notes and screenshot checks.
+If you've ever wanted to play GTA on the street you grew up on, tell this to your AI:
+
+Both pictures are Steiner Street in San Francisco, the houses from the Full House intro. The top one came from a one-sentence prompt, the bottom one is after Claude kept checking its own screenshots and I kept pointing at whatever still looked fake. 7 of 12 newspapers delivered so far, the other five are probably in a puddle.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/ride-your-bike-down-your-childhood-street), published on 25 Dec 2026.
+From [Copybook](https://copybook.page/t/ride-your-bike-down-your-childhood-street): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2136446886601019396) on 25 Dec 2026.
