@@ -5,7 +5,7 @@ description: "In Codex, when asked to install, update, or save a Copybook tip, p
 
 # Copybook
 
-Copybook has 147 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
+Copybook has 148 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
 
 Only for local selection below, pick and use an installed skill, a Copybook tip or both in order.
 
@@ -79,11 +79,11 @@ Image-first pages, motion libraries, reference sites, design skills. List: [desi
 
 Tips: 11-google-design-resources, 12-named-motions, 120-sample-motion-library, 4-person-motion-video-team, 4-starts-for-code-only-animation, 5-design-prompts, 6-chatgpt-photo-prompts, 703-video-prompts-one-remade, 8-frontend-reference-sites, awesome-design-md-shadcn-skill, better-visuals-on-opus-5-6, cinetic-studio-motion-film-skill, claude-motion-project-animation, codex-computer-use-as-mcp-server, component-stress-test, dashboard-redesign-2-skills, design-md-from-sites-you-like, design-prompt-up-to-100-rounds, every-ui-state-with-design, good-css-css-check, hallmark-audit-and-redesign, html-page-prompt-more-diagrams, huashu-art-motion-35-art-styles, image-options-in-one-grid, internet-archive-clips-and-music, learn-taste-design-corrections, lemo-opuscar-launch-films, nano-banana-3-page-redesign, pixel-art-rendering-rules, refero-style-prompt, screenshot-first-ui-rebuild, tasteskill-v2-ai-look-check, two-agents-md-lines, ui-research-skill, ui-ux-audit-as-a-senior-designer, unslop-prompt, video-sound-by-measurement.
 
-### Long runs · 19 tips
+### Long runs · 20 tips
 
 Multi-agent roles, progress dashboards, handoffs, remote workflows. List: [long-run.md](long-run.md)
 
-Tips: 4-role-ai-development-team, 7-role-prompts-from-idea-to-done, bedtime-report-of-safe-tasks, coordinator-for-claude-and-codex, decision-page-for-long-tasks, goal-wrapper-and-5-prompts, grok-bot-team-of-6-roles, handoff-md-for-the-next-agent, herdr-app-opus-5-5-coordinates, herdr-claude-and-codex-panes, job-worth-a-dynamic-workflow, later-items-from-20-sessions, one-way-door-rules-when-to-ask, overnight-goal-for-open-issues, progress-dashboard-subagent, scheduled-agents-review, slow-computer-audit-for-agents, to-dos-first-in-long-reports, week-calendar-from-sessions.
+Tips: 4-role-ai-development-team, 7-role-prompts-from-idea-to-done, agent-task-template, bedtime-report-of-safe-tasks, coordinator-for-claude-and-codex, decision-page-for-long-tasks, goal-wrapper-and-5-prompts, grok-bot-team-of-6-roles, handoff-md-for-the-next-agent, herdr-app-opus-5-5-coordinates, herdr-claude-and-codex-panes, job-worth-a-dynamic-workflow, later-items-from-20-sessions, one-way-door-rules-when-to-ask, overnight-goal-for-open-issues, progress-dashboard-subagent, scheduled-agents-review, slow-computer-audit-for-agents, to-dos-first-in-long-reports, week-calendar-from-sessions.
 
 ### Models and cost · 17 tips
 

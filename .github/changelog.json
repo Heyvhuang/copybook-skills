@@ -1134,6 +1134,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.110",
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "agent-task-template-goal-done-limits",
+          "title": {
+            "en": "Agent task template: goal, done, limits"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1147,6 +1161,12 @@
       "en": "f85c51ef560f7bc3",
       "title": {
         "en": "Video sound by measurement: beats and loudness"
+      }
+    },
+    "agent-task-template-goal-done-limits": {
+      "en": "364f194854d4b412",
+      "title": {
+        "en": "Agent task template: goal, done, limits"
       }
     },
     "agents-md-for-projects-with-no-users-yet": {
