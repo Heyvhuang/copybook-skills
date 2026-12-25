@@ -1,6 +1,6 @@
-# Design · 38 tips
+# Design · 39 tips
 
-Copybook's 38 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 39 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -42,3 +42,4 @@ Copybook's 38 tips on design. The order is by saves, not by fit: read the whole 
 | internet-archive-clips-and-music | A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. |
 | refero-style-prompt | Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. |
 | aaa-graphics-for-your-ai-game | An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |
+| gta-on-your-childhood-street | A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |

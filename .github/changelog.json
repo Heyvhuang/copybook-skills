@@ -1162,6 +1162,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.112",
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "ride-your-bike-down-your-childhood-street",
+          "title": {
+            "en": "Play GTA on the street you grew up on"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1841,6 +1855,12 @@
       "en": "1d133bf9a3cf6db7",
       "title": {
         "en": "Software estimation prompt for roadmaps"
+      }
+    },
+    "ride-your-bike-down-your-childhood-street": {
+      "en": "6a17c610155b28ac",
+      "title": {
+        "en": "Play GTA on the street you grew up on"
       }
     },
     "route-every-skill-by-situation": {
