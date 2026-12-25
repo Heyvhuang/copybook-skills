@@ -1148,6 +1148,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.111",
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "make-your-ai-built-game-look-aaa",
+          "title": {
+            "en": "AAA graphics upgrade for an AI-made game"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1605,6 +1619,12 @@
       "en": "39e86ed156094ef6",
       "title": {
         "en": "One-line prompt for better Opus 5.6 visuals"
+      }
+    },
+    "make-your-ai-built-game-look-aaa": {
+      "en": "282a34a51ea6e9bc",
+      "title": {
+        "en": "AAA graphics upgrade for an AI-made game"
       }
     },
     "map-your-disk-before-cleaning-up-dev-leftovers": {

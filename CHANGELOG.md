@@ -2,12 +2,13 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.110
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.111
 
 **Added**
 
 - [11 Google design resources in one prompt](./plugins/copybook/skills/design-tips/references/11-google-design-resources.md)
 - [4-role AI development team for Claude Code](./plugins/copybook/skills/long-run-tips/references/4-role-ai-development-team.md)
+- [AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)
 - [Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)
 - [Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)
 - [Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)
