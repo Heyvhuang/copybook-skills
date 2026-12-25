@@ -46,7 +46,7 @@ Some plans keep running on paid credits once the quota is used up. Before an una
 
 ## Reaching each model
 
-For Raycast Agents, check available models with `agents__list-models` and pass `model` and `effort` to `threads__start`. For Amp, use the runner's supported values in `create_thread`. Record requested settings separately from verified ones. If a required restriction or model cannot be confirmed, hold that assignment.
+For Raycast Agents, check available models with `agents__list-models` and pass `model` and `effort` to `threads__start`. For Amp, use the runner's supported values in `create_thread`. `get_thread_status` shows the effective model and effort once the lane has run. Record requested settings separately from verified ones. If a required restriction or model cannot be confirmed, hold that assignment.
 
 | Model | Herdr | T3 Code | Orca | Paseo |
 | --- | --- | --- | --- | --- |

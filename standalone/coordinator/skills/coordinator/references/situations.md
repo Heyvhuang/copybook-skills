@@ -18,7 +18,7 @@ First moves, from the example run.
 
 **Merge conflict.** Gates and the ship lane don't resolve conflicts; the owning lane merges main and is re-gated. Lanes sharing a rule file (DESIGN.md, tokens) conflict often: merge one, then have the other merge main.
 
-**Silent thread.** In Raycast, check the report file and inspect the worker with `threads__list` and `threads__read`. In Amp, use `read_thread` after a bounded wait. Check for pending approvals and unfinished commands before resending anything.
+**Silent thread.** In Raycast, check the report file and inspect the worker with `threads__list` and `threads__read`. In Amp, check `get_thread_status`, then read the conversation (`amp threads markdown <thread id>` prints it in full). Leave a lane that the user stopped as it is until they say otherwise. Check for pending approvals and unfinished commands before resending anything.
 
 **Stalled lane.** Read the pane: usually it is text left in the input (send Enter), a dialog (Codex's hook review swallows the first prompt if `~/.codex/hooks.json` changed since it was trusted), or a monitor that stopped on a failure and sat idle. If it is idle with no READY, nudge it with the brief path. An Orca lane: `worker-show` and `worker-read` (`references/orca.md`, Stuck lane). A T3 lane: read its activity (`t3_thread_read`, `view: "activity"`) and steer it with `t3_thread_send`. A Paseo lane: `get_agent_status` (pending permissions, `requiresAttention`) and `get_agent_activity`, then answer a prompt with `respond_to_permission` or steer with `send_agent_prompt` (`references/paseo.md`, Stuck lane).
 

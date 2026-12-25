@@ -6,7 +6,9 @@ Herdr Core only. Verified parent <literal address>, session <session>, machine <
 
 Raycast or Amp only. Verify the assigned worktree and branch against the pinned revision before editing. Report any mismatch or blocker directly to the coordinator. Never send READY for unfinished work.
 
-If allowed to write the report, save it and verify the final line. On Raycast, send `threads__send(thread:"starter", message:"<exact completion line> <absolute report path>")` as the final tool call. On Amp, report the same line and path in the thread. If sending fails, preserve the file and say so in your reply. A restricted reader returns the full report for the coordinator to save.
+If allowed to write the report, save it and verify the final line. On Raycast, send `threads__send(thread:"starter", message:"<exact completion line> <absolute report path>")` as the final tool call. If sending fails, preserve the file and say so in your reply. A restricted reader returns the full report for the coordinator to save.
+
+Amp only. The coordinator's thread is <thread id>. As the final tool call, use `send_thread_message` to send that thread the exact completion line and the absolute report path. A restricted reader sends the full report there. If you are blocked or have a question, send that there without the READY line and end your turn. A reply left only in your own thread wakes nobody.
 
 ## Goal
 <one paragraph; the user's words quoted where they set the target>
@@ -40,4 +42,4 @@ If allowed to write the report, save it and verify the final line. On Raycast, s
 - No branch or PR. Review file <run-dir>/review-<name>.md, in this order: can merge or cannot merge, with every blocking finding (or "no blocking finding"); the scope actually reviewed (heads, paths, checks run); what was left unchecked; other findings under Later, most serious first.
 - Its last line, at the start of a line: `REVIEW-READY <name> <verdict>`.
 - Orca lanes: then send `worker_done` with the command Orca injected, `--outcome succeeded` once the review is written (whatever its verdict), and `--report-path <run-dir>/review-<name>.md`.
-- On any host where a reviewer cannot write files, return the complete report in chat ending with the READY line. The coordinator saves it at the expected path and verifies the revision before marking it collected. On Paseo repeat the marker and path in the final reply when a file was written.
+- On any host where a reviewer cannot write files, return the complete report in chat ending with the READY line. The coordinator saves it at the expected path and verifies the revision before marking it collected. On Paseo repeat the marker and path in the final reply when a file was written. On Amp send the report or the marker and path to the coordinator's thread.

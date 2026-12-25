@@ -1,4 +1,4 @@
-# Lessons from the example run
+# Lessons from the example run and later trials
 
 Each: what happened → the rule. Times are from the run record, gate reports and playbook.
 
@@ -64,3 +64,17 @@ Each: what happened → the rule. Times are from the run record, gate reports an
 - Error-tracker issues stayed open after their fixes shipped. → Resolve on SHIPPED, same turn.
 - A public repo was moved on an answer that ended in a question (move it, or keep it where it is?); a scheduled publish lost its app install, and the repo moved back 24 minutes later. → An answer with a question, condition or other option is not a yes to a one-way step (SKILL.md, Permission).
 - A question card held the coordinator's turn for 10 minutes while gates finished and reports queued. → Card last in the turn (SKILL.md, Reporting).
+
+## From the Amp trials (24 and 25 Dec 2026)
+
+Small throwaway projects with two or three writers and one or two reviewers. The rules hold on any runtime.
+
+- A new coordinator took over while the old one was still awake. The old one changed the shared progress page, which pointed the workers' reports back at itself, and in a later run it wrote two notes into the run record. → Tell the old coordinator to stop, wait for its confirmation, then make the first change. Check afterwards who the workers report to.
+- The coordinator read each lane's model seconds after launch, got "undefined" and called it the wrong model, three times in one run. All three were right. → Missing is not a mismatch. Look again after the lane's first output before you stop it.
+- A scope check compared a lane with the commit it first started from. Once the lane had merged main, the list named files it never touched. → When a merged lane gets more work, pin a new base in its brief and diff only the lane's own commits.
+- Three lanes added functions to the end of the same file, and five runs conflicted at the merge. → Name shared files before dispatch. Have the author of the second lane take in the first one before review, so the reviewer reads the merged version.
+- The coordinator stated a rounding error as a fact in two briefs. Reviewers searched for it and found none. → Mark a guess in a brief as a guess and ask the lane to test it.
+- The coordinator added a limit the user never asked for ("at most 999"). An error message came out wrong because of it, and removing it cost a round. → Your own additions go to the user first or stay out of the brief.
+- "The menu line passed" went into a lane's follow-up notes, and the reviewer read them before judging. → Keep verdicts out of everything a reviewer is given.
+- A coordinator printed a whole folder of tool code before starting and spent much of its context on it. → Read the page for the step you are on. Open a script only when it fails.
+- A test sandbox stopped a command-line agent from reading its own settings and still let it write them. The agent took itself for a new install and saved an empty file over the real settings, twice. Backups restored both. → Test with a throwaway config directory. Block writes wherever you block reads, and compare the real settings before and after.
