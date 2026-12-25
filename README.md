@@ -52,7 +52,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 150 tips (of the 155 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 151 tips (of the 156 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -116,9 +116,9 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 39
+  Design · 1 of 40
   ···················•
-  ···················
+  ····················
 
 › Trim our AGENTS.md
   Codebase · 1 of 34
@@ -151,7 +151,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 34 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 23 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 39 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 40 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 20 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
@@ -283,6 +283,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
 | **[AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)** `aaa-graphics-for-your-ai-game`<br>An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |  |
+| **[Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/add-on-for-a-better-3d-game.md)** `add-on-for-a-better-3d-game`<br>Your AI stops at its first draft of a 3D game: the game played, compared with real references and fixed before you see it. |  |
 | **[Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)** `gta-on-your-childhood-street`<br>A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |  |
 
 </details>

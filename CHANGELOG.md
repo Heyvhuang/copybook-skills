@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.112
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.115
 
 **Added**
 
@@ -15,6 +15,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)
 - [Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)
 - [Pre-launch check: 14 security holes](./plugins/copybook/skills/launch-tips/references/pre-launch-14-security-holes.md)
+- [Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/add-on-for-a-better-3d-game.md)
 - [Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)
 
 **Changed**

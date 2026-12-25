@@ -1176,6 +1176,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.115",
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "prompt-add-on-for-a-better-looking-3d-game",
+          "title": {
+            "en": "Prompt add-on for a better-looking 3D game"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1735,6 +1749,12 @@
       "en": "f2e3c1fe1179f119",
       "title": {
         "en": "Perf review: the 5 slowest spots"
+      }
+    },
+    "prompt-add-on-for-a-better-looking-3d-game": {
+      "en": "d6ebed4714df102b",
+      "title": {
+        "en": "Prompt add-on for a better-looking 3D game"
       }
     },
     "pull-public-domain-footage-and-music-from-the-internet-archive": {
