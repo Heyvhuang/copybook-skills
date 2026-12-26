@@ -2,6 +2,39 @@
 
 <https://copybook.page>
 
+## Unslop prompt: stop your AI-built website from looking AI-generated
+
+Paste this into Claude Code, in your project:
+
+```text
+Take the AI look out of this page. Don't touch features, content or section order. Only change the craft.
+
+1. Audit: list every sign of AI slop and where it is. Start with purple gradients, glows, gradient text, emoji labels, "New ✨" badges, all-caps labels with wide letter spacing, animations that never stop, spacing that's bigger here and smaller there.
+
+2. Direction: before you change anything, write a five-line direction and wait for my OK:
+Product: one sentence on what it does and who it's for
+Character: two or three concrete words, not clean, modern, sleek, minimal or premium
+World: the setting or material this product naturally belongs to
+Focus: only one or two spots get rich color and detail; everything else stays quiet
+Signature: one small detail only this product would have
+
+3. Passes: once I confirm, fix it in this order, one thing per pass, finishing the whole page before starting the next: spacing, color, icons, copy, type, layout, details, visuals, motion.
+- Spacing: everything on a 4px grid, things of the same kind the same size
+- Color: one slightly tinted neutral scale, three text levels, one accent color. No hue gradients, glows or colored shadows
+- Icons: swap emoji for one set of line icons, same size and stroke width
+- Copy: no exclamation marks, no "Welcome back!" headings, no words like seamless or supercharge
+- Type: font weights 400 and 500 only
+- Motion: remove pointless looping animations, transition-all and hover scale-ups
+
+4. Check: swap in another company's product name. If the page still makes sense, it isn't distinctive enough yet. Push World and Signature further.
+```
+
+| Before | After |
+| --- | --- |
+| ![An invoice app’s page in purple, with glows, gradient text and emoji on every label](.github/assets/design-before.webp) | ![The same page on pale paper, with one headline, a paper invoice and the three reminders as a list](.github/assets/design-after.webp) |
+
+We made up this page as a test. One run on Opus 5.6 took it from the left picture to the right one (23 December 2026). [16 more prompts for the same job](https://copybook.page/design), 6 of them with a picture of the result.
+
 ## Most copied
 
 The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
