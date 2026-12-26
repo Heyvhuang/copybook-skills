@@ -1,6 +1,6 @@
-# Design · 40 tips
+# Design · 41 tips
 
-Copybook's 40 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 41 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -43,4 +43,5 @@ Copybook's 40 tips on design. The order is by saves, not by fit: read the whole 
 | refero-style-prompt | Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. |
 | aaa-graphics-for-your-ai-game | An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |
 | add-on-for-a-better-3d-game | Your AI stops at its first draft of a 3D game: the game played, compared with real references and fixed before you see it. |
+| fix-fake-looking-game-fire | Orange cones for a fire: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |
 | gta-on-your-childhood-street | A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |

@@ -1190,6 +1190,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.116",
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "fix-fake-looking-fire-in-your-game",
+          "title": {
+            "en": "Fix fake-looking fire in your game"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1497,6 +1511,12 @@
       "en": "a1ada30440263bf0",
       "title": {
         "en": "Blast radius, red team and 3 more prompts"
+      }
+    },
+    "fix-fake-looking-fire-in-your-game": {
+      "en": "4fb84203ae5157df",
+      "title": {
+        "en": "Fix fake-looking fire in your game"
       }
     },
     "four-role-dev-team-in-claude-code": {
