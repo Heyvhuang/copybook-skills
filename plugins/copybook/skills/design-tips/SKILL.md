@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 41 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 42 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 41 tips
+# Design · 42 tips
 
-Copybook's 41 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 42 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 152 tips.
+- If none fits, say so and suggest copybook, which looks through all 153 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -56,3 +56,4 @@ Copybook's 41 tips on design, most saved first. Each tip's text, where it goes a
 | [Prompt add-on for a better-looking 3D game](references/add-on-for-a-better-3d-game.md) `add-on-for-a-better-3d-game` | Your AI stops at its first draft of a 3D game: the game played, compared with real references and fixed before you see it. |
 | [Fix fake-looking fire in your game](references/fix-fake-looking-game-fire.md) `fix-fake-looking-game-fire` | Orange cones for a fire: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |
 | [Play GTA on the street you grew up on](references/gta-on-your-childhood-street.md) `gta-on-your-childhood-street` | A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |
+| [Shot list prompt to remake a video you like](references/shot-list-from-a-video-you-like.md) `shot-list-from-a-video-you-like` | A video stays in your head and you want your own: every shot, line and sound written down, and what the original gets wrong. |

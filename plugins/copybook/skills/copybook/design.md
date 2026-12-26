@@ -1,6 +1,6 @@
-# Design · 41 tips
+# Design · 42 tips
 
-Copybook's 41 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 42 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -45,3 +45,4 @@ Copybook's 41 tips on design. The order is by saves, not by fit: read the whole 
 | add-on-for-a-better-3d-game | Your AI stops at its first draft of a 3D game: the game played, compared with real references and fixed before you see it. |
 | fix-fake-looking-game-fire | Orange cones for a fire: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |
 | gta-on-your-childhood-street | A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |
+| shot-list-from-a-video-you-like | A video stays in your head and you want your own: every shot, line and sound written down, and what the original gets wrong. |

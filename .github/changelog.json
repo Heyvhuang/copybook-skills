@@ -1204,6 +1204,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.118",
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "turn-a-video-into-a-shot-list-you-can-remake",
+          "title": {
+            "en": "Shot list prompt to remake a video you like"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2045,6 +2059,12 @@
       "en": "3993882b740003a6",
       "title": {
         "en": "Claude Code permissions: deny, ask and allow commands"
+      }
+    },
+    "turn-a-video-into-a-shot-list-you-can-remake": {
+      "en": "a635572bd9ee46e4",
+      "title": {
+        "en": "Shot list prompt to remake a video you like"
       }
     },
     "turn-a-week-of-sessions-into-a-calendar": {
