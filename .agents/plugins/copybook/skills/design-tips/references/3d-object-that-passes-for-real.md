@@ -32,6 +32,8 @@ The trick is the real ones beside it. They sit in the same light, in the same ph
 
 Pick a photo with several of the same thing in it. I've only tried donuts, on two photos.
 
+The fake one is the coconut donut, top left.
+
 ## Source
 
 From [Copybook](https://copybook.page/t/make-a-3d-object-pass-for-the-real-one): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2137171648113442982) on 27 Dec 2026. Last check: works on GPT-6.3 Astra, 26 Dec 2026.
