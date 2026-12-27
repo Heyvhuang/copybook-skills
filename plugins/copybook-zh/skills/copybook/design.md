@@ -1,6 +1,6 @@
-# Design · 45 tips
+# Design · 46 tips
 
-Copybook's 45 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 46 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -23,6 +23,7 @@ Copybook's 45 tips on design. The order is by saves, not by fit: read the whole 
 | html-page-prompt-more-diagrams | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |
 | ui-ux-audit-as-a-senior-designer | A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. |
 | lemo-opuscar-launch-films | No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. |
+| clickable-design-decision-page | You never know what you want until you see it: each choice your prompt left out, shown beside the rejected options to pick from. |
 | 4-starts-for-code-only-animation | An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. |
 | awesome-design-md-shadcn-skill | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
 | component-stress-test | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |

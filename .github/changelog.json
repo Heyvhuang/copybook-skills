@@ -1344,6 +1344,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.127",
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "design-decision-page-with-clickable-picks",
+          "title": {
+            "en": "Design decision page with clickable picks"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1585,6 +1599,12 @@
       "en": "638c91ebe4fd6c62",
       "title": {
         "en": "Codex prompt for a faster app"
+      }
+    },
+    "design-decision-page-with-clickable-picks": {
+      "en": "6039535cf2b89e38",
+      "title": {
+        "en": "Design decision page with clickable picks"
       }
     },
     "draw-system-diagrams-with-the-archify-skill": {

@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 45 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 46 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 45 tips
+# Design · 46 tips
 
-Copybook's 45 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 46 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 158 tips.
+- If none fits, say so and suggest copybook, which looks through all 159 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -34,6 +34,7 @@ Copybook's 45 tips on design, most saved first. Each tip's text, where it goes a
 | [Claude Code prompt for HTML diagrams](references/html-page-prompt-more-diagrams.md) `html-page-prompt-more-diagrams` | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. |
 | [UI/UX audit as a senior designer](references/ui-ux-audit-as-a-senior-designer.md) `ui-ux-audit-as-a-senior-designer` | A review with a designer's authority: taste baseline, correctness fixed, cheap-looking parts found, big changes proposed. |
 | [lemo-opuscar: narrated launch films in code](references/lemo-opuscar-launch-films.md) `lemo-opuscar-launch-films` | No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. |
+| [Design decision page with clickable picks](references/clickable-design-decision-page.md) `clickable-design-decision-page` | You never know what you want until you see it: each choice your prompt left out, shown beside the rejected options to pick from. |
 | [4 starting points for a code-only animation](references/4-starts-for-code-only-animation.md) `4-starts-for-code-only-animation` | An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. |
 | [awesome-design-md and the shadcn skill](references/awesome-design-md-shadcn-skill.md) `awesome-design-md-shadcn-skill` | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
 | [Component stress test in every state](references/component-stress-test.md) `component-stress-test` | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
