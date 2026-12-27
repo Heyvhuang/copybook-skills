@@ -1218,6 +1218,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.119",
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "turn-one-picture-into-a-3d-character",
+          "title": {
+            "en": "Turn one picture into a 3D character"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2083,6 +2097,12 @@
       "en": "31a1691e37e6c8f4",
       "title": {
         "en": "Claude Code Co-Authored-By off: commits and PRs"
+      }
+    },
+    "turn-one-picture-into-a-3d-character": {
+      "en": "d6ad34bfd31f2a40",
+      "title": {
+        "en": "Turn one picture into a 3D character"
       }
     },
     "turn-repeat-agent-mistakes-into-lint-rules": {

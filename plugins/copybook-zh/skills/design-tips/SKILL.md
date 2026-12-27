@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 42 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 43 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 42 tips
+# Design · 43 tips
 
-Copybook's 42 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 43 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 153 tips.
+- If none fits, say so and suggest copybook, which looks through all 154 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -52,6 +52,7 @@ Copybook's 42 tips on design, most saved first. Each tip's text, where it goes a
 | [12 named motions for a landing page](references/12-named-motions.md) `12-named-motions` | Asked to make a page move, Claude Code only fades in, counts up and lifts cards: 12 motions by name to drop into the prompt. |
 | [Internet Archive public-domain clips and music](references/internet-archive-clips-and-music.md) `internet-archive-clips-and-music` | A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. |
 | [Refero style prompt: design plan before code](references/refero-style-prompt.md) `refero-style-prompt` | Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. |
+| [Turn one picture into a 3D character](references/3d-character-from-one-picture.md) `3d-character-from-one-picture` | One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |
 | [AAA graphics upgrade for an AI-made game](references/aaa-graphics-for-your-ai-game.md) `aaa-graphics-for-your-ai-game` | An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |
 | [Prompt add-on for a better-looking 3D game](references/add-on-for-a-better-3d-game.md) `add-on-for-a-better-3d-game` | Your AI stops at its first draft of a 3D game: the game played, compared with real references and fixed before you see it. |
 | [Fix fake-looking fire in your game](references/fix-fake-looking-game-fire.md) `fix-fake-looking-game-fire` | Orange cones for a fire: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |

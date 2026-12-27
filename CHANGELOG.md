@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 21 Dec 2026 · 1.0.94 to 1.0.118
+## Week of 21 Dec 2026 · 1.0.94 to 1.0.119
 
 **Added**
 
@@ -19,6 +19,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/add-on-for-a-better-3d-game.md)
 - [Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)
 - [Shot list prompt to remake a video you like](./plugins/copybook/skills/design-tips/references/shot-list-from-a-video-you-like.md)
+- [Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)
 
 **Changed**
 
