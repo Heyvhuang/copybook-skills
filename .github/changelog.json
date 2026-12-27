@@ -1246,6 +1246,26 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.122",
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "make-a-3d-object-pass-for-the-real-one",
+          "title": {
+            "en": "Make a 3D object pass for the real one"
+          }
+        },
+        {
+          "slug": "run-around-your-own-desk-one-inch-tall",
+          "title": {
+            "en": "Run around your own desk, one inch tall"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1687,6 +1707,12 @@
         "en": "VPS lockdown: Cloudflare only, SSH over Tailscale"
       }
     },
+    "make-a-3d-object-pass-for-the-real-one": {
+      "en": "22107932ff92b794",
+      "title": {
+        "en": "Make a 3D object pass for the real one"
+      }
+    },
     "make-a-launch-film-in-code-with-lemo-opuscar": {
       "en": "cd37a661fe0aa75c",
       "title": {
@@ -1967,6 +1993,12 @@
       "en": "24a396fed771e13c",
       "title": {
         "en": "1:1 on your week from git log and sessions"
+      }
+    },
+    "run-around-your-own-desk-one-inch-tall": {
+      "en": "94b181c2ed1d2bc4",
+      "title": {
+        "en": "Run around your own desk, one inch tall"
       }
     },
     "run-one-task-across-claude-and-codex-with-herdr": {
