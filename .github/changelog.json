@@ -1232,6 +1232,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.120",
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "handover-notes-your-ai-would-write-about-you",
+          "title": {
+            "en": "AI handover notes about you"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1569,6 +1583,12 @@
       "en": "79a19447a211ecd4",
       "title": {
         "en": "Google search check: 12 items for a live site"
+      }
+    },
+    "handover-notes-your-ai-would-write-about-you": {
+      "en": "bb2447662269b9a7",
+      "title": {
+        "en": "AI handover notes about you"
       }
     },
     "have-astra-review-your-old-rules-against-openais-guide": {
