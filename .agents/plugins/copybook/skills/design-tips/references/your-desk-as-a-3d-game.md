@@ -5,7 +5,7 @@ A photo of your desk becomes a 3D game in your browser: you're one inch tall, an
 ## Steps
 
 1. Copy the prompt and take a photo of your desk.
-2. Send it to your coding agent with the photo attached.
+2. On your computer, send the prompt and your desk photo to Claude Code or Codex.
 3. You get: Your desk as a 3D game in your browser, with the camera low behind a tiny you.
 
 The user chose this tip. The steps above are written for a person; do them for the user.

@@ -1286,6 +1286,50 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.124",
+      "date": "2026-12-27",
+      "added": [],
+      "changed": [
+        {
+          "slug": "fix-fake-looking-fire-in-your-game",
+          "title": {
+            "en": "Fix fake-looking fire in your game"
+          }
+        },
+        {
+          "slug": "make-your-ai-built-game-look-aaa",
+          "title": {
+            "en": "AAA graphics upgrade for an AI-made game"
+          }
+        },
+        {
+          "slug": "prompt-add-on-for-a-better-looking-3d-game",
+          "title": {
+            "en": "Prompt add-on for a better-looking 3D game"
+          }
+        },
+        {
+          "slug": "ride-your-bike-down-your-childhood-street",
+          "title": {
+            "en": "Play GTA on the street you grew up on"
+          }
+        },
+        {
+          "slug": "run-around-your-own-desk-one-inch-tall",
+          "title": {
+            "en": "Run around your own desk, one inch tall"
+          }
+        },
+        {
+          "slug": "turn-one-picture-into-a-3d-character",
+          "title": {
+            "en": "Turn one picture into a 3D character"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1596,7 +1640,7 @@
       }
     },
     "fix-fake-looking-fire-in-your-game": {
-      "en": "4fb84203ae5157df",
+      "en": "fb905082a4857a11",
       "title": {
         "en": "Fix fake-looking fire in your game"
       }
@@ -1764,7 +1808,7 @@
       }
     },
     "make-your-ai-built-game-look-aaa": {
-      "en": "282a34a51ea6e9bc",
+      "en": "b0a4625e79ad6443",
       "title": {
         "en": "AAA graphics upgrade for an AI-made game"
       }
@@ -1866,7 +1910,7 @@
       }
     },
     "prompt-add-on-for-a-better-looking-3d-game": {
-      "en": "d6ebed4714df102b",
+      "en": "4efa6ff909353257",
       "title": {
         "en": "Prompt add-on for a better-looking 3D game"
       }
@@ -1992,7 +2036,7 @@
       }
     },
     "ride-your-bike-down-your-childhood-street": {
-      "en": "6a17c610155b28ac",
+      "en": "186eebfd582eef82",
       "title": {
         "en": "Play GTA on the street you grew up on"
       }
@@ -2016,7 +2060,7 @@
       }
     },
     "run-around-your-own-desk-one-inch-tall": {
-      "en": "ef939e86a64fce15",
+      "en": "bc335117640a7170",
       "title": {
         "en": "Run around your own desk, one inch tall"
       }
@@ -2172,7 +2216,7 @@
       }
     },
     "turn-one-picture-into-a-3d-character": {
-      "en": "d6ad34bfd31f2a40",
+      "en": "af6d83543ce4691e",
       "title": {
         "en": "Turn one picture into a 3D character"
       }
