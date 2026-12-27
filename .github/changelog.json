@@ -1330,6 +1330,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.126",
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "dare-codex-to-make-your-app-faster",
+          "title": {
+            "en": "Codex prompt for a faster app"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1565,6 +1579,12 @@
       "en": "92fe78189633517f",
       "title": {
         "en": "Logging plan and daily fix list"
+      }
+    },
+    "dare-codex-to-make-your-app-faster": {
+      "en": "638c91ebe4fd6c62",
+      "title": {
+        "en": "Codex prompt for a faster app"
       }
     },
     "draw-system-diagrams-with-the-archify-skill": {

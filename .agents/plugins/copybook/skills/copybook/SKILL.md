@@ -5,7 +5,7 @@ description: "In Codex, when asked to install, update, or save a Copybook tip, p
 
 # Copybook
 
-Copybook has 157 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
+Copybook has 158 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
 
 Only for local selection below, pick and use an installed skill, a Copybook tip or both in order.
 
@@ -61,11 +61,11 @@ This skill's situations, each with the topic list to read first:
 
 ## Topics
 
-### Codebase · 34 tips
+### Codebase · 35 tips
 
 Repo index and map, coding principles, AGENTS.md, scope rules. List: [codebase.md](codebase.md)
 
-Tips: 3-slimmer-agents-md-plans, agent-memory-tools-8-repos, agent-workspace-audit, archify-system-diagrams, ask-before-edge-case-code, axiomatic-design-coupling-check, bug-fix-loop-rules, ci-time-audit, claude-code-attribution-off, claude-code-memory-review, clickable-repo-map, codebase-memory-repo-index, codex-and-claude-sorted, deny-ask-and-allow-permissions, disk-map-of-dev-leftovers, impossible-md-for-failed-tasks, instructions-from-your-sessions, investigate-and-plan-prompt, less-defensive-code, mod-ideas-from-20-sessions, no-compatibility-code-yet, one-agents-md-for-both-agents, outdated-claude-md-review, pr-comments-as-agents-md-rules, rea-take-apart-a-feature, repeat-mistakes-as-lint-rules, repo-bloat-audit-and-cut-plan, scope-guard-rules, settings-that-block-env-reads, situation-routing-for-skills, teach-strategic-programming, ub-mode-clean-code-agent-rules, untangle-goal, vibe-coding-cleanup-prompts.
+Tips: 3-slimmer-agents-md-plans, agent-memory-tools-8-repos, agent-workspace-audit, archify-system-diagrams, ask-before-edge-case-code, axiomatic-design-coupling-check, bug-fix-loop-rules, ci-time-audit, claude-code-attribution-off, claude-code-memory-review, clickable-repo-map, codebase-memory-repo-index, codex-and-claude-sorted, codex-prompt-for-a-faster-app, deny-ask-and-allow-permissions, disk-map-of-dev-leftovers, impossible-md-for-failed-tasks, instructions-from-your-sessions, investigate-and-plan-prompt, less-defensive-code, mod-ideas-from-20-sessions, no-compatibility-code-yet, one-agents-md-for-both-agents, outdated-claude-md-review, pr-comments-as-agents-md-rules, rea-take-apart-a-feature, repeat-mistakes-as-lint-rules, repo-bloat-audit-and-cut-plan, scope-guard-rules, settings-that-block-env-reads, situation-routing-for-skills, teach-strategic-programming, ub-mode-clean-code-agent-rules, untangle-goal, vibe-coding-cleanup-prompts.
 
 ### Review · 24 tips
 

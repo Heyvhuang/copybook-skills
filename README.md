@@ -85,11 +85,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 157 tips (of the 162 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 158 tips (of the 163 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 191K+ saves, as of 26 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 191K+ saves, as of 27 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -154,8 +154,8 @@ copybook ───────────────────
   ······················
 
 › Trim our AGENTS.md
-  Codebase · 1 of 34
-  ·················
+  Codebase · 1 of 35
+  ··················
   ·······•·········
 ────────────────────────────
   says which one, and why,
@@ -182,7 +182,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
-- **[Codebase](#codebase)** · 34 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 35 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 24 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 45 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 20 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
@@ -190,7 +190,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 26 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 27 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -224,6 +224,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)** `repo-bloat-audit-and-cut-plan`<br>A vibe-coded repo where every fix breaks two things: 5 bloat sources found, stale configs flagged, a cut plan for your OK. | 516 |
 | **[Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)** `instructions-from-your-sessions`<br>Background you re-explain every new session: pulled from your last 20 sessions and written up as project instructions. | 490 |
 | **[Claude Code auto memory review against code](./plugins/copybook/skills/codebase-tips/references/claude-code-memory-review.md)** `claude-code-memory-review`<br>Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. | 475 |
+| **[Codex prompt for a faster app](./plugins/copybook/skills/codebase-tips/references/codex-prompt-for-a-faster-app.md)** `codex-prompt-for-a-faster-app`<br>Your app is slow: Codex is dared to find and fix a 50x speedup Claude won't share; one API endpoint came back 323x faster. | 465 |
 | **[\~/.codex and \~/.claude sorted before cleanup](./plugins/copybook/skills/codebase-tips/references/codex-and-claude-sorted.md)** `codex-and-claude-sorted`<br>A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. | 367 |
 | **[Mod ideas from your last 20 sessions](./plugins/copybook/skills/codebase-tips/references/mod-ideas-from-20-sessions.md)** `mod-ideas-from-20-sessions`<br>Requests you repeat, commands you stop or undo, how you check changes: ranked by how much each would help, your words quoted. | 354 |
 | **[/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)** `teach-strategic-programming`<br>Spend tokens learning what AI can't replace: 3 questions about your codebase, then MISSION.md, a curriculum and lessons on it. | 326 |
