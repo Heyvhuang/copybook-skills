@@ -5,7 +5,7 @@ Your AI's 3D objects look fake: one thing in your photo swapped for a Blender on
 ## Steps
 
 1. Copy the prompt and pick a photo with several of the same thing in it.
-2. Change donuts to what's in your photo, then send it to your coding agent with the photo attached.
+2. In Claude Code or Codex with Blender installed, attach your photo and change donuts to what's in it.
 3. You get: Your photo again, with one thing in it swapped for one made in Blender.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
@@ -30,8 +30,8 @@ I gave Codex a photo of donuts and this prompt, and sent nothing after it. About
 
 The trick is the real ones beside it. They sit in the same light, in the same photo, so your agent always has something real to compare its own donut with.
 
-Pick a photo with several of the same thing in it. I've only tried donuts, on two photos. You need Blender on your computer.
+Pick a photo with several of the same thing in it. I've only tried donuts, on two photos.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/make-a-3d-object-pass-for-the-real-one), published on 27 Dec 2026. Last check: works on GPT-6.3 Astra, 26 Dec 2026.
+From [Copybook](https://copybook.page/t/make-a-3d-object-pass-for-the-real-one): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2137171648113442982) on 27 Dec 2026. Last check: works on GPT-6.3 Astra, 26 Dec 2026.

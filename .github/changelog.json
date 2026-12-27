@@ -1266,6 +1266,26 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.123",
+      "date": "2026-12-27",
+      "added": [],
+      "changed": [
+        {
+          "slug": "make-a-3d-object-pass-for-the-real-one",
+          "title": {
+            "en": "Make a 3D object pass for the real one"
+          }
+        },
+        {
+          "slug": "run-around-your-own-desk-one-inch-tall",
+          "title": {
+            "en": "Run around your own desk, one inch tall"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1708,7 +1728,7 @@
       }
     },
     "make-a-3d-object-pass-for-the-real-one": {
-      "en": "22107932ff92b794",
+      "en": "f578cd5587367fef",
       "title": {
         "en": "Make a 3D object pass for the real one"
       }
@@ -1996,7 +2016,7 @@
       }
     },
     "run-around-your-own-desk-one-inch-tall": {
-      "en": "94b181c2ed1d2bc4",
+      "en": "ef939e86a64fce15",
       "title": {
         "en": "Run around your own desk, one inch tall"
       }
