@@ -85,11 +85,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 160 tips (of the 165 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 161 tips (of the 166 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 192K+ saves, as of 27 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 192K+ saves, as of 28 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -149,8 +149,8 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 46
-  ······················•
+  Design · 1 of 47
+  ·······················•
   ·······················
 
 › Trim our AGENTS.md
@@ -184,13 +184,13 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 35 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 25 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 46 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Design](#design)** · 47 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 20 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 27 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 28 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -305,6 +305,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[awesome-design-md and the shadcn skill](./plugins/copybook/skills/design-tips/references/awesome-design-md-shadcn-skill.md)** `awesome-design-md-shadcn-skill`<br>Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. | 538 |
 | **[Component stress test in every state](./plugins/copybook/skills/design-tips/references/component-stress-test.md)** `component-stress-test`<br>Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. | 487 |
 | **[11 Google design resources in one prompt](./plugins/copybook/skills/design-tips/references/11-google-design-resources.md)** `11-google-design-resources`<br>Your agent lacks a designer's taste: Google's free design guides and skills checked, rules written into DESIGN.md and CLAUDE.md. | 466 |
+| **[Claude 3D Builds prompt for a broken part](./plugins/copybook/skills/design-tips/references/3d-builds-broken-part-prompt.md)** `3d-builds-broken-part-prompt`<br>A part broke and nobody sells it anymore: a 3D model of a new one from a photo, its guessed sizes listed and a small test piece. | 437 |
 | **[cinetic-studio motion film skill](./plugins/copybook/skills/design-tips/references/cinetic-studio-motion-film-skill.md)** `cinetic-studio-motion-film-skill`<br>You want a product film and have no motion studio: one skill, and a brief that asks for music, sound effects and editable source. | 425 |
 | **[6 ChatGPT photo prompts](./plugins/copybook/skills/design-tips/references/6-chatgpt-photo-prompts.md)** `6-chatgpt-photo-prompts`<br>A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. | 412 |
 | **[Every UI state mocked up with Claude Design](./plugins/copybook/skills/design-tips/references/every-ui-state-with-design.md)** `every-ui-state-with-design`<br>Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. | 386 |

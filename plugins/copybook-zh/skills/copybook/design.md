@@ -1,6 +1,6 @@
-# Design · 46 tips
+# Design · 47 tips
 
-Copybook's 46 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 47 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -28,6 +28,7 @@ Copybook's 46 tips on design. The order is by saves, not by fit: read the whole 
 | awesome-design-md-shadcn-skill | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
 | component-stress-test | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
 | 11-google-design-resources | Your agent lacks a designer's taste: Google's free design guides and skills checked, rules written into DESIGN.md and CLAUDE.md. |
+| 3d-builds-broken-part-prompt | A part broke and nobody sells it anymore: a 3D model of a new one from a photo, its guessed sizes listed and a small test piece. |
 | cinetic-studio-motion-film-skill | You want a product film and have no motion studio: one skill, and a brief that asks for music, sound effects and editable source. |
 | 6-chatgpt-photo-prompts | A finish you'd pay a photographer for: headshot, cinematic still, travel, magazine shoot, old-photo repair, golden hour. |
 | every-ui-state-with-design | Before any app code changes: default, loading, empty, error and success on separate artboards, from a design reference repo. |

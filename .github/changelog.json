@@ -1400,6 +1400,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.133",
+      "date": "2026-12-28",
+      "added": [
+        {
+          "slug": "make-a-replacement-part-with-claude-3d-builds",
+          "title": {
+            "en": "Claude 3D Builds prompt for a broken part"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1869,6 +1883,12 @@
       "en": "cd37a661fe0aa75c",
       "title": {
         "en": "lemo-opuscar: narrated launch films in code"
+      }
+    },
+    "make-a-replacement-part-with-claude-3d-builds": {
+      "en": "80aad8a3f5133fef",
+      "title": {
+        "en": "Claude 3D Builds prompt for a broken part"
       }
     },
     "make-html-pages-you-get-at-a-glance": {
