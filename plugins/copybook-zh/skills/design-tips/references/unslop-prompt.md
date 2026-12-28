@@ -2,7 +2,7 @@
 
 [See the same page before and after this prompt](https://copybook.page/design)
 
-Pages that scream AI at first glance: every slop sign listed, then a five-line plan and nine passes, each for your OK.
+Your page looks AI-made at first glance: get every sign of it listed, then a five-line plan and nine passes, each for your OK.
 
 ## Steps
 

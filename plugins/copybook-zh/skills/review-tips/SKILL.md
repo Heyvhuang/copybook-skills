@@ -15,10 +15,10 @@ Copybook's 24 tips on review, most saved first. Each tip's text, where it goes a
 
 | Tip | What it does |
 | --- | --- |
-| [Tailscale preview links on your phone: a rule](references/tailscale-preview-links.md) `tailscale-preview-links` | Agent links that say localhost: Tailscale links to previews, review pages and dashboards that open right on your phone. |
-| [Post-quantum encryption map for your codebase](references/post-quantum-encryption-map.md) `post-quantum-encryption-map` | Code that still relies on RSA, ECC or Diffie-Hellman: one row per use with its post-quantum replacement, long-lived secrets first. |
-| [Bug-score rule for Astra's code reviews](references/bug-score-rule-for-astra.md) `bug-score-rule-for-astra` | Astra flags bugs that almost never happen and Opus fixes each one: bugs scored, low scores filed as issues, code left alone. |
-| [Blast radius, red team and 3 more prompts](references/blast-radius-and-4-more-prompts.md) `blast-radius-and-4-more-prompts` | 'Fix this bug' hands you defaults: what your diff touches, an end-to-end goal, a red-teamed plan, a user walk, a thinking budget. |
+| [Tailscale preview links on your phone: a rule](references/tailscale-preview-links.md) `tailscale-preview-links` | Your agent's links say localhost and won't open on your phone: with this rule it sends Tailscale links that do. |
+| [Post-quantum encryption map for your codebase](references/post-quantum-encryption-map.md) `post-quantum-encryption-map` | Your code still relies on RSA, ECC or Diffie-Hellman: get one row for each use with its replacement, long-lived secrets first. |
+| [Bug-score rule for Astra's code reviews](references/bug-score-rule-for-astra.md) `bug-score-rule-for-astra` | Astra flags bugs that almost never happen and Opus fixes each one: score each bug, file low ones as issues, leave the code alone. |
+| [Blast radius, red team and 3 more prompts](references/blast-radius-and-4-more-prompts.md) `blast-radius-and-4-more-prompts` | 'Fix this bug' gets you default answers: 5 prompts to map what a change touches, attack your plan or do a real user walk. |
 | [iOS simulator UI bug check with iPhone Duo](references/ios-simulator-ui-bug-check.md) `ios-simulator-ui-bug-check` | UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. |
 | [Perf review: the 5 slowest spots](references/perf-review-the-5-slowest-spots.md) `perf-review-the-5-slowest-spots` | Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. |
 | [Agent rules cleanup by Anthropic's guide](references/agent-rules-cleanup.md) `agent-rules-cleanup` | Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. |
