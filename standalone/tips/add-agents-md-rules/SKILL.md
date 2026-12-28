@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # Two AGENTS.md lines: less text, UX/DX/AX
 
-Agents add taglines, helper text and labels to every screen: one line keeps them off new ones; one weighs UX, DX and AX.
+Agents pad screens with taglines and helper text: one line keeps new ones clear, one weighs users, developers and agents.
 
 ## Steps
 
