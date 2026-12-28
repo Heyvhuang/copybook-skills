@@ -85,7 +85,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 159 tips (of the 164 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 160 tips (of the 165 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -183,7 +183,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
 - **[Codebase](#codebase)** · 35 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 24 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 25 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 46 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 20 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
@@ -258,6 +258,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Skill backtest against past Codex sessions](./plugins/copybook/skills/review-tips/references/skill-backtest-on-codex-sessions.md)** `skill-backtest-on-codex-sessions`<br>A skill written from memory drifts from how you work: compared with your past sessions, a dry-run diff, a recurring review. | 554 |
 | **[Code and direction review prompts](./plugins/copybook/skills/review-tips/references/code-and-direction-review.md)** `code-and-direction-review`<br>Code too complicated, or busy a long time with no clear direction: one finds what needn't exist, one rechecks the direction. | 531 |
 | **[/claude-api prompt-audit: skill audit for Fable 5.1](./plugins/copybook/skills/review-tips/references/claude-api-prompt-audit.md)** `claude-api-prompt-audit`<br>Skills for older models misfire on Fable 5.1: duplicate rules, dead commands and old model names listed, with a diff. | 479 |
+| **[MCP tasks and elicitation check](./plugins/copybook/skills/review-tips/references/mcp-tasks-and-elicitation-check.md)** `mcp-tasks-and-elicitation-check`<br>MCP tools that run for minutes or act without asking: each problem named, with what happens now and the smallest change. | 408 |
 | **[Check today's Git commit history for busywork](./plugins/copybook/skills/review-tips/references/fake-busy-check.md)** `fake-busy-check`<br>3/3 runs passed with the prompt, 0/3 without. Asks up to 5 blunt questions on your Git history, then picks tomorrow's first task. | 395 |
 | **[Nightly routine reviewing the day's pushes](./plugins/copybook/skills/review-tips/references/nightly-push-review-routine.md)** `nightly-push-review-routine`<br>Today's pushes to main, reviewed while you sleep: a draft PR per bug with a test that fails first, in the cloud, laptop closed. | 387 |
 | **[Logging plan and daily fix list](./plugins/copybook/skills/review-tips/references/logging-plan-and-daily-fix-list.md)** `logging-plan-and-daily-fix-list`<br>Broken features, stuck users, slow steps: ranked by users affected, with log lines; the worst one already has a test. | 363 |

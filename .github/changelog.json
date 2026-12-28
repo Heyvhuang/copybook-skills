@@ -1386,6 +1386,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.132",
+      "date": "2026-12-28",
+      "added": [
+        {
+          "slug": "check-mcp-tools-for-tasks-and-elicitations",
+          "title": {
+            "en": "MCP tasks and elicitation check"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1561,6 +1575,12 @@
       "en": "031803484df87791",
       "title": {
         "en": "MIT axiomatic design check for coupled code"
+      }
+    },
+    "check-mcp-tools-for-tasks-and-elicitations": {
+      "en": "400399c0dd537a7f",
+      "title": {
+        "en": "MCP tasks and elicitation check"
       }
     },
     "check-whether-your-app-needs-a-cache-queue-or-load-balancer": {
