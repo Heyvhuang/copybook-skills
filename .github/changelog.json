@@ -1372,6 +1372,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.129",
+      "date": "2026-12-28",
+      "added": [],
+      "changed": [
+        {
+          "slug": "two-agents-md-lines-for-vibecoders",
+          "title": {
+            "en": "Two AGENTS.md lines: less text, UX/DX/AX"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -2288,7 +2302,7 @@
       }
     },
     "two-agents-md-lines-for-vibecoders": {
-      "en": "53c5fb15c02a0bf7",
+      "en": "b351e27aa992b3c7",
       "title": {
         "en": "Two AGENTS.md lines: less text, UX/DX/AX"
       }

@@ -81,7 +81,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
 <a href="https://copybook.page/t/two-agents-md-lines-for-vibecoders">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
-    <img alt="Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout." src=".github/assets/header-light.png" width="830">
+    <img alt="Don't add taglines, helper text or secondary labels. If a screen you build needs them to make sense, fix its layout. Leave existing copy alone unless the task is about it." src=".github/assets/header-light.png" width="830">
   </picture>
 </a>
 
@@ -569,7 +569,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[stop-overengineering](./standalone/tips/stop-overengineering/SKILL.md)** | Asked to change a config, it builds a framework: minimum sufficient change, reuse first, ask before widening, test narrowly. | [Scope Guard: AGENTS.md rules for small tasks](https://copybook.page/t/scope-guard-rules-for-agents-md) |
 | **[coordinate-parallel-agents](./standalone/tips/coordinate-parallel-agents/SKILL.md)** | A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result. | [Coordinator skill for Claude Code and Codex](https://copybook.page/t/coordinator-skill-for-claude-code-and-codex) |
 | **[use-design-prompts](./standalone/tips/use-design-prompts/SKILL.md)** | A site that looks like every other AI site: a DESIGN.md from 10 real sites, 3 mockups to choose from and a harsh 1 to 10 score. | [5 design prompts, from references to polish](https://copybook.page/t/five-design-prompts-from-references-to-polish) |
-| **[add-agents-md-rules](./standalone/tips/add-agents-md-rules/SKILL.md)** | Taglines, helper text and labels on every screen: one line cuts them so the layout speaks for itself; one weighs UX, DX and AX. | [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders) |
+| **[add-agents-md-rules](./standalone/tips/add-agents-md-rules/SKILL.md)** | Agents add taglines, helper text and labels to every screen: one line keeps them off new ones; one weighs UX, DX and AX. | [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders) |
 | **[design-html-pages](./standalone/tips/design-html-pages/SKILL.md)** | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | [Claude Code prompt for HTML diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance) |
 | **[clean-mac-disk](./standalone/tips/clean-mac-disk/SKILL.md)** | Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | [Disk map of dev leftovers](https://copybook.page/t/map-your-disk-before-cleaning-up-dev-leftovers) |
 | **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
