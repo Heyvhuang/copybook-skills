@@ -2,6 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
+## Week of 28 Dec 2026 · 1.0.128
+
+**Changed**
+
+- [Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)
+
 ## Week of 21 Dec 2026 · 1.0.94 to 1.0.127
 
 **Added**
