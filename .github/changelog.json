@@ -1440,6 +1440,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.135",
+      "date": "2026-12-29",
+      "added": [
+        {
+          "slug": "turn-30-days-of-chats-into-a-skill",
+          "title": {
+            "en": "Skill for repeat work, from 30 days of chats"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2341,6 +2355,12 @@
       "en": "3993882b740003a6",
       "title": {
         "en": "Claude Code permissions: deny, ask and allow commands"
+      }
+    },
+    "turn-30-days-of-chats-into-a-skill": {
+      "en": "265882d1368ad040",
+      "title": {
+        "en": "Skill for repeat work, from 30 days of chats"
       }
     },
     "turn-a-video-into-a-shot-list-you-can-remake": {
