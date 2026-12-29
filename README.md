@@ -85,11 +85,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 161 tips (of the 166 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 164 tips (of the 169 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 192K+ saves, as of 28 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 194K+ saves, as of 29 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -149,9 +149,9 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 47
+  Design · 1 of 48
   ·······················•
-  ·······················
+  ························
 
 › Trim our AGENTS.md
   Codebase · 1 of 35
@@ -184,13 +184,13 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 35 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 25 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 47 tips: image-first pages, motion libraries, reference sites, design skills.
-- **[Long runs](#long-runs)** · 20 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
+- **[Design](#design)** · 48 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 28 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 29 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -327,6 +327,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Fix fake-looking fire in your game](./plugins/copybook/skills/design-tips/references/fix-fake-looking-game-fire.md)** `fix-fake-looking-game-fire`<br>Your fire is a few orange cones: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |  |
 | **[Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)** `gta-on-your-childhood-street`<br>A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |  |
 | **[Shot list prompt to remake a video you like](./plugins/copybook/skills/design-tips/references/shot-list-from-a-video-you-like.md)** `shot-list-from-a-video-you-like`<br>A video stays in your head and you want your own: every shot, line and sound written down, and what the original gets wrong. |  |
+| **[Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)** `words-for-what-you-explain`<br>You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |  |
 | **[Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)** `your-desk-as-a-3d-game`<br>A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |  |
 
 </details>
@@ -339,6 +340,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | Tip | Saves |
 | :-- | :-: |
 | **[Week calendar from Claude Code sessions](./plugins/copybook/skills/long-run-tips/references/week-calendar-from-sessions.md)** `week-calendar-from-sessions`<br>A week of sessions you can't recall: local logs as an HTML calendar, no-commit sessions flagged, and a 3-line weekly report. | 2K |
+| **[Mac automations: stop, clean, queue, back up](./plugins/copybook/skills/long-run-tips/references/six-mac-automations.md)** `six-mac-automations`<br>Dev servers pile up and your disk fills: six prompts, including one to stop what agents left running and one to clean up at night. | 1.7K |
 | **[Grok Bot team of 6 roles](./plugins/copybook/skills/long-run-tips/references/grok-bot-team-of-6-roles.md)** `grok-bot-team-of-6-roles`<br>Which work deserves its own Bot: six roles with ownership, handoffs and limits, and what stays a Skill or a routine. | 1.5K |
 | **[Later items from your last 20 Claude Code sessions](./plugins/copybook/skills/long-run-tips/references/later-items-from-20-sessions.md)** `later-items-from-20-sessions`<br>What you said you'd do later and forgot: past sessions searched, items ranked, each one a card that opens its own session. | 1.4K |
 | **[Herdr app: Opus 5.5 coordinating workers](./plugins/copybook/skills/long-run-tips/references/herdr-app-opus-5-5-coordinates.md)** `herdr-app-opus-5-5-coordinates`<br>Running more agents without leaving Claude Code: Opus 5.5 coordinates up to 10 workers through Herdr, and a Codex worker reviews. | 1.2K |
@@ -358,6 +360,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 253 |
 | **[Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)** `agent-task-template`<br>An agent that guesses what done means: four lines to fill in, small steps run and logged, a stop when the same fix fails twice. | 197 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result. |  |
+| **[Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)** `mac-checkup-prompt`<br>It feels slow and you wonder if you need a new one: your AI checks it, asks what you use it for and gives a straight answer. |  |
 
 </details>
 

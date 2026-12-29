@@ -1,11 +1,11 @@
 ---
 name: copybook
-description: "Load unasked: plan, multi-file PR review (no tiny edits); repeat mistakes; 2 failed fixes; handoffs; ready-made prompts, rules; usage or models; site launch prep. A one- or two-line edit, one small new file or a single question, such as explaining one error: just do it, unless the user is correcting the same mistake a second time. When the user names Copybook or one of its tips, always load. Also: stopping for the day (notes for next time); long-run reports; multi-session or multi-agent work; which model for main session or subagents; page or dashboard design, redesign or de-AI look; a new or trimmed AGENTS.md or CLAUDE.md, or agent permissions; installing a skill or plugin; rewriting a whole README for new readers, or a task brief. Load even if a built-in skill (init, claude-api, dataviz) fits too. Handle one README section or a small wording fix directly. Also when the user asks for a checklist or a setup, or what Copybook has, or whether finished work is really done. 161 tips, picked by situation."
+description: "Load unasked: plan, multi-file PR review (no tiny edits); repeat mistakes; 2 failed fixes; handoffs; ready-made prompts, rules; usage or models; site launch prep. A one- or two-line edit, one small new file or a single question, such as explaining one error: just do it, unless the user is correcting the same mistake a second time. When the user names Copybook or one of its tips, always load. Also: stopping for the day (notes for next time); long-run reports; multi-session or multi-agent work; which model for main session or subagents; page or dashboard design, redesign or de-AI look; a new or trimmed AGENTS.md or CLAUDE.md, or agent permissions; installing a skill or plugin; rewriting a whole README for new readers, or a task brief. Load even if a built-in skill (init, claude-api, dataviz) fits too. Handle one README section or a small wording fix directly. Also when the user asks for a checklist or a setup, or what Copybook has, or whether finished work is really done. 164 tips, picked by situation."
 ---
 
 # Copybook
 
-Copybook has 161 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
+Copybook has 164 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
 
 Only for local selection below, pick and use an installed skill, a Copybook tip or both in order.
 
@@ -47,7 +47,7 @@ When the user ran this skill themselves and the project's AGENTS.md or CLAUDE.md
 
 ## Situations
 
-This skill's situations, each with the topic list to read first:
+The topic list to read first:
 
 - Installing an agent skill or plugin: Review.
 - Getting a site ready to launch: Launch.
@@ -61,43 +61,43 @@ This skill's situations, each with the topic list to read first:
 
 ## Topics
 
-### Codebase · 35 tips
+### Codebase
 
 Repo index and map, coding principles, AGENTS.md, scope rules. List: [codebase.md](codebase.md)
 
 Tips: 3-slimmer-agents-md-plans, agent-memory-tools-8-repos, agent-workspace-audit, archify-system-diagrams, ask-before-edge-case-code, axiomatic-design-coupling-check, bug-fix-loop-rules, ci-time-audit, claude-code-attribution-off, claude-code-memory-review, clickable-repo-map, codebase-memory-repo-index, codex-and-claude-sorted, codex-prompt-for-a-faster-app, deny-ask-and-allow-permissions, disk-map-of-dev-leftovers, impossible-md-for-failed-tasks, instructions-from-your-sessions, investigate-and-plan-prompt, less-defensive-code, mod-ideas-from-20-sessions, no-compatibility-code-yet, one-agents-md-for-both-agents, outdated-claude-md-review, pr-comments-as-agents-md-rules, rea-take-apart-a-feature, repeat-mistakes-as-lint-rules, repo-bloat-audit-and-cut-plan, scope-guard-rules, settings-that-block-env-reads, situation-routing-for-skills, teach-strategic-programming, ub-mode-clean-code-agent-rules, untangle-goal, vibe-coding-cleanup-prompts.
 
-### Review · 25 tips
+### Review
 
 PR, code, and plan reviews, bug scoring, skill audits and backtests. List: [review.md](review.md)
 
 Tips: 1-1-on-your-week-from-git-log, 3-checks-before-a-skill-install, agent-rules-cleanup, ai-handover-notes-about-you, ai-written-code-review-5-checks, blast-radius-and-4-more-prompts, bug-score-rule-for-astra, claude-api-prompt-audit, code-and-direction-review, divide-by-30-roadmap-rewrite, fake-busy-check, ios-simulator-ui-bug-check, logging-plan-and-daily-fix-list, mcp-tasks-and-elicitation-check, nightly-push-review-routine, one-question-before-it-answers, parallel-cloud-pr-checks, passing-check-rule, perf-review-the-5-slowest-spots, post-quantum-encryption-map, skill-audit-name-only-unused, skill-backtest-on-codex-sessions, skill-score-by-yes-no-questions, state-machine-check, tailscale-preview-links.
 
-### Design · 47 tips
+### Design
 
 Image-first pages, motion libraries, reference sites, design skills. List: [design.md](design.md)
 
-Tips: 11-google-design-resources, 12-named-motions, 120-sample-motion-library, 3d-builds-broken-part-prompt, 3d-character-from-one-picture, 3d-object-that-passes-for-real, 4-person-motion-video-team, 4-starts-for-code-only-animation, 5-design-prompts, 6-chatgpt-photo-prompts, 703-video-prompts-one-remade, 8-frontend-reference-sites, aaa-graphics-for-your-ai-game, add-on-for-a-better-3d-game, awesome-design-md-shadcn-skill, better-visuals-on-opus-5-6, cinetic-studio-motion-film-skill, claude-motion-project-animation, clickable-design-decision-page, codex-computer-use-as-mcp-server, component-stress-test, dashboard-redesign-2-skills, design-md-from-sites-you-like, design-prompt-up-to-100-rounds, every-ui-state-with-design, fix-fake-looking-game-fire, good-css-css-check, gta-on-your-childhood-street, hallmark-audit-and-redesign, html-page-prompt-more-diagrams, huashu-art-motion-35-art-styles, image-options-in-one-grid, internet-archive-clips-and-music, learn-taste-design-corrections, lemo-opuscar-launch-films, nano-banana-3-page-redesign, pixel-art-rendering-rules, refero-style-prompt, screenshot-first-ui-rebuild, shot-list-from-a-video-you-like, tasteskill-v2-ai-look-check, two-agents-md-lines, ui-research-skill, ui-ux-audit-as-a-senior-designer, unslop-prompt, video-sound-by-measurement, your-desk-as-a-3d-game.
+Tips: 11-google-design-resources, 12-named-motions, 120-sample-motion-library, 3d-builds-broken-part-prompt, 3d-character-from-one-picture, 3d-object-that-passes-for-real, 4-person-motion-video-team, 4-starts-for-code-only-animation, 5-design-prompts, 6-chatgpt-photo-prompts, 703-video-prompts-one-remade, 8-frontend-reference-sites, aaa-graphics-for-your-ai-game, add-on-for-a-better-3d-game, awesome-design-md-shadcn-skill, better-visuals-on-opus-5-6, cinetic-studio-motion-film-skill, claude-motion-project-animation, clickable-design-decision-page, codex-computer-use-as-mcp-server, component-stress-test, dashboard-redesign-2-skills, design-md-from-sites-you-like, design-prompt-up-to-100-rounds, every-ui-state-with-design, fix-fake-looking-game-fire, good-css-css-check, gta-on-your-childhood-street, hallmark-audit-and-redesign, html-page-prompt-more-diagrams, huashu-art-motion-35-art-styles, image-options-in-one-grid, internet-archive-clips-and-music, learn-taste-design-corrections, lemo-opuscar-launch-films, nano-banana-3-page-redesign, pixel-art-rendering-rules, refero-style-prompt, screenshot-first-ui-rebuild, shot-list-from-a-video-you-like, tasteskill-v2-ai-look-check, two-agents-md-lines, ui-research-skill, ui-ux-audit-as-a-senior-designer, unslop-prompt, video-sound-by-measurement, words-for-what-you-explain, your-desk-as-a-3d-game.
 
-### Long runs · 20 tips
+### Long runs
 
 Multi-agent roles, progress dashboards, handoffs, remote workflows. List: [long-run.md](long-run.md)
 
-Tips: 4-role-ai-development-team, 7-role-prompts-from-idea-to-done, agent-task-template, bedtime-report-of-safe-tasks, coordinator-for-claude-and-codex, decision-page-for-long-tasks, goal-wrapper-and-5-prompts, grok-bot-team-of-6-roles, handoff-md-for-the-next-agent, herdr-app-opus-5-5-coordinates, herdr-claude-and-codex-panes, job-worth-a-dynamic-workflow, later-items-from-20-sessions, one-way-door-rules-when-to-ask, overnight-goal-for-open-issues, progress-dashboard-subagent, scheduled-agents-review, slow-computer-audit-for-agents, to-dos-first-in-long-reports, week-calendar-from-sessions.
+Tips: 4-role-ai-development-team, 7-role-prompts-from-idea-to-done, agent-task-template, bedtime-report-of-safe-tasks, coordinator-for-claude-and-codex, decision-page-for-long-tasks, goal-wrapper-and-5-prompts, grok-bot-team-of-6-roles, handoff-md-for-the-next-agent, herdr-app-opus-5-5-coordinates, herdr-claude-and-codex-panes, job-worth-a-dynamic-workflow, later-items-from-20-sessions, mac-checkup-prompt, one-way-door-rules-when-to-ask, overnight-goal-for-open-issues, progress-dashboard-subagent, scheduled-agents-review, six-mac-automations, slow-computer-audit-for-agents, to-dos-first-in-long-reports, week-calendar-from-sessions.
 
-### Models and cost · 17 tips
+### Models and cost
 
 Model pairings, effort, cache timing, leftover quota. List: [model.md](model.md)
 
 Tips: 3-habits-burning-your-usage, advisor-opus-on-call, astra-without-default-subagents, claude-code-token-waste-audit, codex-setup-vs-the-gpt-6-2-guide, fable-5-2-agent-tree, fable-main-opus-subagents, gpt-6-3-astra-setup-review, hillclimb-a-cheaper-feature, leftover-quota-5-goal-prompts, old-rules-review-for-astra, old-rules-review-for-fable-5-2, openais-5-cheap-harness-rules, setup-review-by-the-model-guide, state-md-and-new-session-rules, status-line-cache-countdown, think-carefully-cleanup.
 
-### Launch · 13 tips
+### Launch
 
 Pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown. List: [launch.md](launch.md)
 
 Tips: builder-and-verifier-subagents, free-tool-page-for-google-search, google-search-check-12-items, market-read-before-you-build, overnight-startup-idea-research, pre-launch-14-security-holes, pre-launch-25-behind-page-items, pre-launch-4-test-subagents, pre-launch-check-6-legal-traps, pre-launch-check-site-speed, pre-launch-site-check-20-items, scaling-check, vps-lockdown.
 
-### Writing · 4 tips
+### Writing
 
 Orwell's rules, one-line de-AI prompt, README rewrites, task briefs. List: [writing.md](writing.md)
 

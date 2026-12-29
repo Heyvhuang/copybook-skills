@@ -1414,6 +1414,32 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.134",
+      "date": "2026-12-29",
+      "added": [
+        {
+          "slug": "mac-checkup-prompt-for-claude-code-and-codex",
+          "title": {
+            "en": "Mac checkup: keep it, fix it or buy a new one"
+          }
+        },
+        {
+          "slug": "six-mac-automations",
+          "title": {
+            "en": "Mac automations: stop, clean, queue, back up"
+          }
+        },
+        {
+          "slug": "theres-a-word-for-that",
+          "title": {
+            "en": "Page of words for what you keep explaining"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1873,6 +1899,12 @@
         "en": "VPS lockdown: Cloudflare only, SSH over Tailscale"
       }
     },
+    "mac-checkup-prompt-for-claude-code-and-codex": {
+      "en": "1b66e112e2ef2a91",
+      "title": {
+        "en": "Mac checkup: keep it, fix it or buy a new one"
+      }
+    },
     "make-a-3d-object-pass-for-the-real-one": {
       "en": "f578cd5587367fef",
       "title": {
@@ -2233,6 +2265,12 @@
         "en": "6 ChatGPT photo prompts"
       }
     },
+    "six-mac-automations": {
+      "en": "f684459a127dec74",
+      "title": {
+        "en": "Mac automations: stop, clean, queue, back up"
+      }
+    },
     "six-prompts-that-compound-the-more-you-run-them": {
       "en": "c6ae094c3029ca6e",
       "title": {
@@ -2291,6 +2329,12 @@
       "en": "5b5705bc2fdebf0b",
       "title": {
         "en": "/advisor: Sonnet 5.5 works, Opus on call"
+      }
+    },
+    "theres-a-word-for-that": {
+      "en": "475fc67d02b79e98",
+      "title": {
+        "en": "Page of words for what you keep explaining"
       }
     },
     "tighten-claude-code-permissions-with-deny-ask-allow": {
