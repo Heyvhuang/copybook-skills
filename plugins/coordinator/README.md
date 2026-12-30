@@ -6,7 +6,7 @@ Choose a runner for your project. [Raycast Agents](skills/coordinator/references
 
 Copybook's own run of 25 to 26 Nov 2026 merged 10 changes, at a median 28 minutes from the last commit to the merge ([the run, change by change](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/runs/2026-11-26.md)).
 
-The Herdr writer examples request full access by default. Read [the permission guide](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md#read-this-first-workers-run-with-full-access) before the first run.
+The coordinator's Herdr writer examples request full access by default; those in `parallel-goal-fleet` start in safer modes. Read [the permission guide](https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/README.md#read-this-first-workers-run-with-full-access) before the first run.
 
 ## Install
 

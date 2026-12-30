@@ -1632,6 +1632,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.147",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "make-your-app-feel-instant",
+          "title": {
+            "en": "20 prompts to make your app feel instant"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2179,6 +2193,12 @@
       "en": "b0a4625e79ad6443",
       "title": {
         "en": "AAA graphics upgrade for an AI-made game"
+      }
+    },
+    "make-your-app-feel-instant": {
+      "en": "cab497fc91964a76",
+      "title": {
+        "en": "20 prompts to make your app feel instant"
       }
     },
     "map-your-disk-before-cleaning-up-dev-leftovers": {

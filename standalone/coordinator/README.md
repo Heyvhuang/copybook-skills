@@ -40,7 +40,7 @@ The coordinator picks the lane runtime from where it runs. Name one ("Use Herdr 
 Then check the workers once:
 
 1. Inspect any project hooks before use. Never trust an unknown hook or change permissions to get past a prompt.
-2. Confirm the selected runtime can start the workers you need with the intended access. The Herdr writer examples request full access by default. A reader must be able to report without writing to your project: verify that review restrictions are actually enforced.
+2. Confirm the selected runtime can start the workers you need with the intended access. The coordinator's Herdr writer examples request full access by default; those in `parallel-goal-fleet` start in safer modes. A reader must be able to report without writing to your project: verify that review restrictions are actually enforced.
 
 ## What it holds
 

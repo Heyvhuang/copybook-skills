@@ -1,6 +1,6 @@
-# Design · 54 tips
+# Design · 55 tips
 
-Copybook's 54 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 55 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -43,6 +43,7 @@ Copybook's 54 tips on design. The order is by saves, not by fit: read the whole 
 | 12-named-motions | Asked to make a page move, Claude Code only fades in, counts up and lifts cards: 12 motions by name to drop into the prompt. |
 | internet-archive-clips-and-music | A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. |
 | refero-style-prompt | Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. |
+| 20-prompts-for-an-instant-feel | People tap and then wait: your AI picks the few of 20 fixes your app needs, or you copy just the one you want. |
 | 3d-character-from-one-picture | One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |
 | 3d-object-that-passes-for-real | Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |
 | aaa-graphics-for-your-ai-game | An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |

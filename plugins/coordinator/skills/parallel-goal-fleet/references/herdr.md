@@ -1,6 +1,6 @@
 # Herdr commands
 
-Use one named session per target host for the task and reuse its workers. Examples match the help and bundled guide (`herdr --skill`) of Herdr 0.9.5, the latest release on 25 Nov 2026; the full-access flags were run on 0.9.5. When using a different installed version, check help for the operation that differs; `herdr status` shows the client and server versions, which can differ after an update. Ordinary local workers do not require multi-machine support.
+Use one named session per target host for the task and reuse its workers. Examples match the help and bundled guide (`herdr --skill`) of Herdr 0.9.5, the latest release on 25 Nov 2026; the full-access flags were run on 0.9.5, and the modes below on 30 Dec 2026 with Claude Code 2.1.358 and Codex CLI 0.180, outside Herdr. When using a different installed version, check help for the operation that differs; `herdr status` shows the client and server versions, which can differ after an update. Ordinary local workers do not require multi-machine support.
 
 ## Session and workers
 
@@ -16,18 +16,18 @@ For subsequent local commands, keep the session explicit:
 H=(env -u HERDR_SESSION herdr --session <session>)
 "${H[@]}" workspace create --cwd <absolute_path> --label <worker> --no-focus
 "${H[@]}" agent start <worker> --kind claude --pane <returned_pane_id> \
-  -- --session-id <task_owned_uuid> --model <claude_model> --effort <effort> --permission-mode bypassPermissions
+  -- --session-id <task_owned_uuid> --model <claude_model> --effort <effort> --permission-mode auto
 "${H[@]}" agent start <worker> --kind codex --pane <returned_pane_id> \
-  -- -m <codex_model> -c model_reasoning_effort=<effort> -s danger-full-access -a never
+  -- -m <codex_model> -c model_reasoning_effort=<effort> --approve-for-me
 ```
 
 `<claude_model>`, `<codex_model>` and `<effort>` come from, in this order: the user's explicit choice; the lane assignment of a coordinator running this fleet; otherwise `SKILL.md` step 3, whose role rule also sets effort (the quick text review below is a review role, so its Claude example runs at `high`). Pin an exact model ID instead of a floating alias such as `opus`. Opus 5.5 worked on Claude Code 2.1.280 here; a running 2.1.278 worker rejected it. Fable 5.2 ran on 2.1.319 here but logged `unrecognized_model`; the docs list it from 2.1.321. If a worker rejects the model, upgrade its CLI and restart it with its saved conversation ID. Generate the initial Claude UUID and record it with the task, together with the exact model and effort the worker started on; record the Codex session ID before stopping a Codex worker. To resume in a fresh shell pane after a restart, pass the recorded model and effort again, unless you are deliberately changing the worker's assignment or taking a recorded fallback:
 
 ```bash
 "${H[@]}" agent start <resumed_worker> --kind claude --pane <fresh_pane_id> \
-  -- --resume <claude_session_id> --model <claude_model> --effort <effort> --permission-mode bypassPermissions
+  -- --resume <claude_session_id> --model <claude_model> --effort <effort> --permission-mode auto
 "${H[@]}" agent start <resumed_worker> --kind codex --pane <fresh_pane_id> \
-  -- resume <codex_session_id> -m <codex_model> -c model_reasoning_effort=<effort> -s danger-full-access -a never
+  -- resume <codex_session_id> -m <codex_model> -c model_reasoning_effort=<effort> --approve-for-me
 ```
 
 Each start command targets its own returned pane. `agent start` reports agent detection and readiness; normal work needs no additional UI proof. An agent blocked at startup returns `agent_not_ready` at once and keeps its name. If startup or dispatch encounters an update, trust, hook-review, or permission prompt, inspect and handle that prompt within the task scope before prompting.
@@ -39,7 +39,11 @@ For simultaneous Git writers, create each workspace through a worktree:
   --branch <unique_branch> --path <absolute_path> --label <worker> --no-focus
 ```
 
-Full-access examples apply only to authorized writers. Use `-s read-only -a never` instead for a Codex reviewer. Collect its final text with the READY line. Check the mode after restart. Never bypass a refusal.
+These writers start in the safer modes. Claude's `auto` checks each action and Codex's `--approve-for-me` keeps the sandbox and sends requests for more to an automatic review. In a linked worktree Codex needs that review to commit and to write a report outside it, so say in its goal: "Ask for approval when a step needs more access than the sandbox gives." If the review refuses a step, bring it to the user.
+
+Full access is a choice for an authorized writer in a throwaway worktree, when the user accepts that it can change anything the account can: `--permission-mode bypassPermissions` for Claude, `-s danger-full-access -a never` in place of `--approve-for-me` for Codex.
+
+Use `-s read-only -a never` instead for a Codex reviewer. Collect its final text with the READY line. Check the mode after restart. Never bypass a refusal.
 
 ## Dispatch and follow-up
 
