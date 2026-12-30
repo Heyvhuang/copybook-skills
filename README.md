@@ -1,6 +1,71 @@
+<a href="https://copybook.page/3d-games/playable-synth">
+  <picture>
+    <source media="(max-width: 600px)" srcset=".github/assets/opening-phone.webp">
+    <img alt="Copy a prompt. Paste it into your agent. Made. A prompt on a slip of paper, an agent working through it, and what it made: a small off-white synthesizer with coloured knobs and an orange screen. Opens its page, where you can play it and copy the prompt." src=".github/assets/opening.webp">
+  </picture>
+</a>
+
 # Copybook
 
-<https://copybook.page>
+Prompts, rules and skills for coding agents, ready to copy from [copybook.page](https://copybook.page). Install the plugin and ask for work as usual: your agent finds the tip that fits and follows it.
+
+## Install
+
+### Claude Code
+
+```text
+/plugin install copybook --marketplace Heyvhuang/copybook-skills
+```
+
+### Codex
+
+```bash
+codex plugin marketplace add Heyvhuang/copybook-skills
+codex plugin add copybook@copybook
+```
+
+### Cursor, Copilot, Gemini CLI and others
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills
+```
+
+When it asks which skills to take, choose `copybook` and the 7 that end in `-tips`.
+
+The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server.
+
+The [coordinator](#coordinator) and the [32 skills](#skills) install on their own.
+
+<details>
+<summary>Updates, older versions and ChatGPT workspaces</summary>
+
+To keep it up to date, open `/plugin` → **Marketplaces** → **copybook** → **Enable auto-update**. Do this once. Claude Code then checks for updates at startup.
+
+From a terminal, or for an agent to run:
+
+```bash
+claude plugin install copybook --marketplace Heyvhuang/copybook-skills
+```
+
+Claude Code before 2.1.275:
+
+```text
+/plugin marketplace add Heyvhuang/copybook-skills
+```
+
+```text
+/plugin install copybook@copybook
+```
+
+**ChatGPT workspace.** A workspace admin opens **Admin → Plugins → Add → Import marketplace**. Enter `https://github.com/Heyvhuang/copybook-skills` as the source, leave Path empty and use `main` for Branch.
+
+Members install `copybook` once. ChatGPT syncs the marketplace daily. A ZIP uploaded through **Skills** stays at the uploaded version.
+
+Install it one way per agent: the plugin and the skills.sh copy together list every skill twice.
+
+`copybook` loads by itself and reads 7 topic lists beside it. Claude Code's / menu and Codex's $ picker show only Copybook. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it.
+
+</details>
 
 ## Unslop prompt: stop your AI-built website from looking AI-generated
 
@@ -35,109 +100,34 @@ Signature: one small detail only this product would have
 
 We made up this page as a test. One run on Opus 5.6 took it from the left picture to the right one (23 December 2026). [16 more prompts for the same job](https://copybook.page/design), 6 of them with a picture of the result.
 
+## Play it, then make your own
+
+37 finished pieces are free. Each page has the piece to play and the whole prompt to copy.
+
+<a href="https://copybook.page/3d-games/coast-road-at-sunset"><img alt="Race the sunset to a lighthouse. A small teal car with a surfboard on its roof on a coast road at sunset." src=".github/assets/piece-coast-road-at-sunset.webp" width="415"></a> <a href="https://copybook.page/3d-games/your-name-in-balloons"><img alt="Write your name in foil balloons. HELLO in shiny foil balloon letters, rose gold, blue, silver and red, on ribbons." src=".github/assets/piece-your-name-in-balloons.webp" width="415"></a> <a href="https://copybook.page/3d-games/pencil-race"><img alt="Race through a pencil drawing. An old racing car on a country track, all drawn in coloured pencil hatching." src=".github/assets/piece-pencil-race.webp" width="415"></a> <a href="https://copybook.page/3d-games/peel-a-sticker"><img alt="Peel a holographic sticker. Foil and glitter stickers on a brushed metal laptop lid beside a blue sheet, one corner peeling." src=".github/assets/piece-peel-a-sticker.webp" width="415"></a>
+
+[Whole gallery](https://copybook.page/3d-games)
+
 ## Most copied
 
-The tips readers copied most on copybook.page in the 30 days to 8 Dec 2026.
+The tips readers copied most on copybook.page in the 30 days to 30 Dec 2026.
 
-- [Coordinator skill for Claude Code and Codex](https://copybook.page/t/coordinator-skill-for-claude-code-and-codex)
-- [5 design prompts, from references to polish](https://copybook.page/t/five-design-prompts-from-references-to-polish)
-- [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders)
-- [Claude Code prompt for HTML diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance)
-- [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code)
-- [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md)
-- [Setup review by Anthropic's model guide](https://copybook.page/t/review-your-setup-with-anthropics-model-guide)
-- [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site)
-- [Vibe-coding cleanup: 5 Codex /goal prompts](https://copybook.page/t/five-goal-prompts-to-clean-up-after-vibe-coding)
-- [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research)
-- [codebase-memory MCP: an index of your repo](https://copybook.page/t/index-your-repo-with-codebase-memory)
-- [Parallel PR checks with claude --cloud](https://copybook.page/t/parallel-pr-checks-with-claude-cloud-sessions)
-- [Codex setup review by OpenAI's GPT-6.2 guide](https://copybook.page/t/review-your-codex-setup-with-openais-gpt-6-2-guide)
-- [Unslop prompt for pages that look AI-made](https://copybook.page/t/unslop-prompt-for-pages-that-look-ai-made)
-- [UI/UX audit as a senior designer](https://copybook.page/t/ui-ux-audit-with-a-senior-designer-prompt)
-- [Old-rules review for Astra, by OpenAI's guide](https://copybook.page/t/have-astra-review-your-old-rules-against-openais-guide)
-- [STATE.md and new-session rules for CLAUDE.md](https://copybook.page/t/keep-a-state-md-and-start-new-sessions-to-cut-usage)
-- [Claude Code UI redesign from screenshots](https://copybook.page/t/screenshot-every-page-then-rebuild-the-ui)
-- [Clean Code agent rules: unclebob/ub-mode](https://copybook.page/t/install-ub-mode-the-clean-code-authors-rules-for-agents)
-- [huashu-art-motion: animation in 35 art styles](https://copybook.page/t/animate-in-35-art-styles-with-huashu-art-motion)
+- **[Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders)**<br>Agents fill screens with taglines and helper text: one line keeps new screens clear, one weighs users, developers and agents.
+- **[Claude Code prompt for HTML diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance)**<br>When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles.
+- **[5 design prompts, from references to polish](https://copybook.page/t/five-design-prompts-from-references-to-polish)**<br>Your site looks like every other AI site: get a DESIGN.md from 10 real sites, 3 mockups to pick from and a harsh score out of 10.
+- **[Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md)**<br>Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports.
+- **[Setup review by Anthropic's model guide](https://copybook.page/t/review-your-setup-with-anthropics-model-guide)**<br>The Explore subagent burns big-model quota on reading files: find wrong models and effort levels, each with a config fix to paste.
+- **[Coordinator skill for Claude Code and Codex](https://copybook.page/t/coordinator-skill-for-claude-code-and-codex)**<br>A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result.
 
 ## Coordinator
 
 One session runs a team of Claude Code and Codex workers through the night. It splits the work into lanes, one worker and one branch each, and brings you only the decisions that are yours.
 
-In Claude Code:
-
 ```text
-/plugin marketplace add Heyvhuang/copybook-skills
-```
-
-```text
-/plugin install coordinator@copybook
+/plugin install coordinator --marketplace Heyvhuang/copybook-skills
 ```
 
 It is a plugin of its own, with scripts and full-access writer examples. Read [its README](plugins/coordinator/README.md) before the first run. It also covers Codex and other agents.
-
-## The Copybook plugin
-
-<a href="https://copybook.page/t/two-agents-md-lines-for-vibecoders">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.png">
-    <img alt="Don't add taglines, helper text or secondary labels. If a screen you build needs them to make sense, fix its layout. Leave existing copy alone unless the task is about it." src=".github/assets/header-light.png" width="830">
-  </picture>
-</a>
-
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 177 tips (of the 182 on copybook.page) and follows it.
-
-https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
-
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
-
-[copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
-
-## Install
-
-The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server. Some rules tips carry a check, a hook or script Copybook ran, which you add yourself if you want it. `copybook` loads by itself and reads 7 topic lists beside it. Claude Code's / menu and Codex's $ picker show only Copybook.
-
-### Claude Code
-
-```text
-/plugin install copybook --marketplace Heyvhuang/copybook-skills
-```
-
-After installing, open `/plugin` → **Marketplaces** → **copybook** → **Enable auto-update**. Do this once. Claude Code then checks for updates at startup.
-
-<details>
-<summary>Claude Code before 2.1.275</summary>
-
-```text
-/plugin marketplace add Heyvhuang/copybook-skills
-```
-
-```text
-/plugin install copybook@copybook
-```
-
-</details>
-
-### Codex
-
-```bash
-codex plugin marketplace add Heyvhuang/copybook-skills
-codex plugin add copybook@copybook
-```
-
-### Cursor, Copilot, Gemini CLI and others
-
-```bash
-npx skills@latest add Heyvhuang/copybook-skills
-```
-
-Install it one way per agent: the plugin and the skills.sh copy together list every skill twice.
-
-### ChatGPT workspace
-
-A workspace admin opens **Admin → Plugins → Add → Import marketplace**. Enter `https://github.com/Heyvhuang/copybook-skills` as the source, leave Path empty and use `main` for Branch.
-
-Members install `copybook` once. ChatGPT syncs the marketplace daily. A ZIP uploaded through **Skills** stays at the uploaded version.
 
 ## How it works
 
@@ -163,42 +153,25 @@ copybook ───────────────────
   then follows its steps
 ```
 
-It starts when you ask your coding agent for something Copybook has a tip for: review a PR, get a site ready to launch, trim an AGENTS.md. Before it starts on the work, the agent opens the list for that topic and reads all of it, because a tip's name doesn't say what the tip does. Then it picks one.
+Ask for something Copybook has a tip for: review a PR, get a site ready to launch, trim an AGENTS.md. Your agent reads that topic's whole list, picks one tip and tells you in one sentence which and why. If a second tip would change the result, it names that one too and says how the two differ.
 
-It tells you in one sentence which tip it picked and why. If a second tip would change the result, it names that one too and says how the two differ.
+Then it follows the tip's steps. The prompt or rule is the current Copybook text, which starts from the original post and is updated when it stops working. An ordinary edit stays an ordinary edit, and when no tip fits, your agent carries on without Copybook. It asks before deleting, publishing, sending, paying or making changes outside your project.
 
-Then it follows the tip's steps. The prompt or rule uses the current Copybook tip text. Copybook starts from the original post and updates it when it stops working. When you ask for an ordinary edit in your project, it makes that edit and says what it did. It asks before deleting, publishing, sending, paying or making changes outside your project.
+<details>
+<summary>Watch it work, 15 seconds</summary>
 
-At its first ordinary use each session it checks the version Copybook publishes on GitHub. It asks before running an update. A read-only finish check leaves the update check for the next ordinary use.
+https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-When no tip fits, it leaves Copybook out of it and carries on with your task. If you opened Copybook yourself, it tells you that nothing fits.
-
-## Philosophy
-
-- **Picked by saves.** Only posts people saved most on X.
-- **Word for word.** The export keeps the current Copybook tip text. Copy blocks start from the original post and are updated when they stop working.
-- **Re-tested on new models.** A tip that stops working comes off the list.
+</details>
 
 ## What's inside
 
-Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
+The plugin carries 177 tips, of the 182 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
-- **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 54 tips: image-first pages, motion libraries, reference sites, design skills.
-- **[Long runs](#long-runs)** · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
-- **[Models and cost](#models-and-cost)** · 18 tips: model pairings, effort, cache timing, leftover quota.
-- **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
-- **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
-
-Grouped by topic, most saved first; saves counted between 22 Jul and 30 Dec 2026, each tip's date in its file.
-
-The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
-
-### Codebase
+Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
 <details>
-<summary>Open the list</summary>
+<summary><strong>Codebase</strong> · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -242,10 +215,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Review
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Review</strong> · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -280,10 +251,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Design
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Design</strong> · 54 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -344,10 +313,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Long runs
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Long runs</strong> · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -377,10 +344,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Models and cost
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Models and cost</strong> · 18 tips: model pairings, effort, cache timing, leftover quota.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -405,10 +370,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Launch
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Launch</strong> · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -428,10 +391,8 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
-### Writing
-
 <details>
-<summary>Open the list</summary>
+<summary><strong>Writing</strong> · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -442,101 +403,16 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 
 </details>
 
+Grouped by topic, most saved first; saves counted between 22 Jul and 30 Dec 2026, each tip's date in its file.
+
+The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
+
 ## Skills
 
 Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `copybook-skills`.
 
-A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either. The skills stay out of Claude Code's / menu: each loads when your task fits, or when you ask for it by name.
-
 <details>
-<summary><strong>Claude Code</strong></summary>
-
-```bash
-claude plugin marketplace add Heyvhuang/copybook-skills
-claude plugin install copybook-skills@copybook
-```
-
-Then, in a new session, describe the failure or ask to use `find-root-cause`. To update, run `claude plugin marketplace update copybook`, then `claude plugin update copybook-skills@copybook`.
-
-</details>
-
-<details>
-<summary><strong>Codex</strong></summary>
-
-```bash
-codex plugin marketplace add Heyvhuang/copybook-skills
-codex plugin add copybook-skills@copybook
-```
-
-Then describe the failure, or select `find-root-cause` with `$`. To update, run `codex plugin marketplace upgrade copybook`, then `codex plugin add copybook-skills@copybook`.
-
-</details>
-
-<details>
-<summary><strong>Cursor</strong></summary>
-
-```bash
-npx skills@latest add Heyvhuang/copybook-skills -a cursor
-```
-
-When the installer asks which skills to take, pick them from the table below. Then describe the failure in Agent chat, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
-
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong></summary>
-
-```bash
-gemini skills install https://github.com/Heyvhuang/copybook-skills.git --path plugins/copybook-skills/skills
-```
-
-Then ask for the job and name the skill, as in `use find-root-cause on this failing test`; `/skills list` shows what Gemini CLI has. Run the command again to update.
-
-</details>
-
-<details>
-<summary><strong>GitHub Copilot</strong></summary>
-
-```bash
-npx skills@latest add Heyvhuang/copybook-skills -a github-copilot
-```
-
-When the installer asks which skills to take, pick them from the table below. Then name the skill in your prompt, as in `Use the find-root-cause skill on this failing test`. To update, run `npx skills@latest update`.
-
-</details>
-
-<details>
-<summary><strong>Any other agent</strong></summary>
-
-```bash
-npx skills@latest add Heyvhuang/copybook-skills -a <agent>  # opencode, windsurf, amp, pi; omit -a to choose
-```
-
-When the installer asks which skills to take, pick them from the table below. Then describe the failure, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
-
-</details>
-
-If you added the copybook marketplace before copybook-skills was in it, refresh it first (`claude plugin marketplace update copybook`, in Codex `codex plugin marketplace upgrade copybook`), or the install says the plugin is not found.
-
-### Moving from `skills`
-
-This plugin was called `skills`. Your existing skills keep their names. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
-
-```bash
-claude plugin marketplace update copybook
-claude plugin install copybook-skills@copybook --scope user
-claude plugin uninstall skills@copybook --scope user
-```
-
-In Codex:
-
-```bash
-codex plugin marketplace upgrade copybook
-codex plugin add copybook-skills@copybook
-codex plugin remove skills@copybook
-```
-
-### What it holds
+<summary><strong>What it holds</strong> · 32 skills</summary>
 
 | Skill | What it does | Licence |
 | :-- | :-- | :-- |
@@ -575,6 +451,91 @@ codex plugin remove skills@copybook
 
 Each folder keeps its source's licence and a CHANGES.md naming the source at a fixed commit. The only scripts are ship-web-video, polish-video-motion and optimize-agent-usage's, which run on your own files when their steps call them.
 
+</details>
+
+<details>
+<summary><strong>Install</strong> · Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any other agent</summary>
+
+A plugin updates when you update its marketplace. `npx skills` copies editable files into your project, and you update them by hand. Pick one route per agent: this plugin or `npx skills`. Two routes give you every skill twice. [Copybook in your agent](https://copybook.page/mcp) goes beside either. The skills stay out of Claude Code's / menu: each loads when your task fits, or when you ask for it by name.
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add Heyvhuang/copybook-skills
+claude plugin install copybook-skills@copybook
+```
+
+Then, in a new session, describe the failure or ask to use `find-root-cause`. To update, run `claude plugin marketplace update copybook`, then `claude plugin update copybook-skills@copybook`.
+
+
+**Codex**
+
+```bash
+codex plugin marketplace add Heyvhuang/copybook-skills
+codex plugin add copybook-skills@copybook
+```
+
+Then describe the failure, or select `find-root-cause` with `$`. To update, run `codex plugin marketplace upgrade copybook`, then `codex plugin add copybook-skills@copybook`.
+
+
+**Cursor**
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a cursor
+```
+
+When the installer asks which skills to take, pick them from the list above. Then describe the failure in Agent chat, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
+
+
+**Gemini CLI**
+
+```bash
+gemini skills install https://github.com/Heyvhuang/copybook-skills.git --path plugins/copybook-skills/skills
+```
+
+Then ask for the job and name the skill, as in `use find-root-cause on this failing test`; `/skills list` shows what Gemini CLI has. Run the command again to update.
+
+
+**GitHub Copilot**
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a github-copilot
+```
+
+When the installer asks which skills to take, pick them from the list above. Then name the skill in your prompt, as in `Use the find-root-cause skill on this failing test`. To update, run `npx skills@latest update`.
+
+
+**Any other agent**
+
+```bash
+npx skills@latest add Heyvhuang/copybook-skills -a <agent>  # opencode, windsurf, amp, pi; omit -a to choose
+```
+
+When the installer asks which skills to take, pick them from the list above. Then describe the failure, or ask to use `find-root-cause`. To update, run `npx skills@latest update`.
+
+
+If you added the copybook marketplace before copybook-skills was in it, refresh it first (`claude plugin marketplace update copybook`, in Codex `codex plugin marketplace upgrade copybook`), or the install says the plugin is not found.
+
+**Moving from `skills`**
+
+This plugin was called `skills`. Your existing skills keep their names. Keep one of the two. In Claude Code, add `--scope project` to the last two lines if you installed it in a project:
+
+```bash
+claude plugin marketplace update copybook
+claude plugin install copybook-skills@copybook --scope user
+claude plugin uninstall skills@copybook --scope user
+```
+
+In Codex:
+
+```bash
+codex plugin marketplace upgrade copybook
+codex plugin add copybook-skills@copybook
+codex plugin remove skills@copybook
+```
+
+</details>
+
 ## Single-job skills
 
 These are 10 of the most copied tips on copybook.page, each a skill of its own named for the job it does. Each holds its tip's own text and links to the tip's page. Install the ones you need from skills.sh:
@@ -582,6 +543,9 @@ These are 10 of the most copied tips on copybook.page, each a skill of its own n
 ```bash
 npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 ```
+
+<details>
+<summary>The 10 skills</summary>
 
 | Skill | What it does | Tip |
 | :-- | :-- | :-- |
@@ -596,21 +560,13 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
 | **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |
 
+</details>
+
 ## When something goes wrong
 
 Sometimes a tip misbehaves: on a new model it no longer does what its steps say. [Open an issue](https://github.com/Heyvhuang/copybook-skills/issues/new/choose) and choose "Tip stopped working". Say which tip, which agent and model, and what happened.
 
 The tip goes into the weekly check. One that stops working comes off the list.
-
-## Community
-
-Copybook is written by [@Voxyz_ai](https://x.com/Voxyz_ai).
-
-- **X**: [@Voxyz_ai](https://x.com/Voxyz_ai), where each tip was first posted
-- **Site**: [copybook.page](https://copybook.page), every tip with copy buttons and its original post
-- **Issues**: https://github.com/Heyvhuang/copybook-skills/issues
-- **Star**: [Star this repository](https://github.com/Heyvhuang/copybook-skills) to keep it in your stars. To hear when tips are added, changed or retired, choose **Watch** → **Custom** → **Releases**
-- **New tips by email**: [Sign up](https://copybook.page/about#email-about-title)
 
 ## Contributing
 
@@ -620,10 +576,14 @@ To suggest a tip, open "Suggest a tip" with a link to the post. Copybook takes t
 
 ## Updating
 
+What changed is in the [changelog](CHANGELOG.md). To hear when tips are added, changed or retired, choose **Watch** → **Custom** → **Releases** here, or get [new tips by email](https://copybook.page/about#email-about-title).
+
 First public release: [1.0.0](CHANGELOG.md), 14 Nov 2026, 134 tips.
 
 <details>
 <summary>Update commands</summary>
+
+At its first ordinary use each session Copybook checks the version published on GitHub, and it asks before running an update. A read-only finish check leaves that for the next ordinary use.
 
 Refresh the marketplace and update the plugin using the commands below for a user install; use the recorded scope for another install. Start a new session, check the installed version and compare its router and one reference file with the same files in the published tag. For a skills.sh copy, use [its update command](#skillssh) and verify the refreshed commit and files. For ChatGPT, use Sync now and inspect the import report; upload a new ZIP for a ZIP install. What changed is in the [changelog](CHANGELOG.md).
 
