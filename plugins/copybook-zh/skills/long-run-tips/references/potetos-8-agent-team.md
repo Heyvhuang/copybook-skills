@@ -28,6 +28,8 @@ What have I corrected more than once in this project? Shift each one left: delet
 Install pstack from github.com/cursor/plugins. Then look at what I'm working on and tell me which 3 of these to use first.
 
 Take the next thing I ask you for and rewrite it like the right side. Show me the bold version before you start.
+
+Show me the plan first. Wait for my yes before you delete or merge anything.
 ```
 
 Copybook’s notes for the agent:
@@ -35,8 +37,8 @@ Five pictures go with this: https://copybook.page/pictures/agent-team-1.png, and
 The team (picture 2): a researcher decides what's next, over backlog, research and formalizer. An engineering manager gets it built, over executor, perf demon and lander. Only the lander merges.
 The 3 skills (picture 3): design-principles is my rules, written once. project-goals is the numbers to hit. empirical-research tests an idea before anyone builds it.
 These 9 (picture 5): reframe, in-your-own-words, sharpen, arena, interrogate, blast-radius, correct, ketchup, bro.
-The right side (picture 1) is the bigger ask: "make it faster" becomes "make this 100x faster". The last paragraph is for what I ask after this setup.
-Show me the team, the skills and the checks. Wait for my yes before you delete or merge anything, and say what you didn't test.
+The right side (picture 1) is the bigger ask: "make it faster" becomes "make this 100x faster". The paragraph about the next thing I ask is for after this setup.
+When it's done, show me the team, the skills and the checks, and say what you didn't test.
 
 ## Background
 

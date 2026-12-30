@@ -1590,6 +1590,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.143",
+      "date": "2026-12-30",
+      "added": [],
+      "changed": [
+        {
+          "slug": "run-8-agents-like-a-company",
+          "title": {
+            "en": "poteto's 8-agent team for your project"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -2368,7 +2382,7 @@
       }
     },
     "run-8-agents-like-a-company": {
-      "en": "7dfc9dedd682b99f",
+      "en": "a2c95ffaeb52f52c",
       "title": {
         "en": "poteto's 8-agent team for your project"
       }
