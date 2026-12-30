@@ -1468,6 +1468,50 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.139",
+      "date": "2026-12-30",
+      "added": [],
+      "changed": [
+        {
+          "slug": "check-20-things-before-shipping-a-vibe-coded-site",
+          "title": {
+            "en": "Vibe-coded site pre-launch check: 20 page items"
+          }
+        },
+        {
+          "slug": "check-20-things-that-slow-a-vibe-coded-site-down",
+          "title": {
+            "en": "Pre-launch check: 20 things that slow a site"
+          }
+        },
+        {
+          "slug": "check-25-things-behind-the-scenes-before-shipping",
+          "title": {
+            "en": "Pre-launch check: 25 behind-the-page items"
+          }
+        },
+        {
+          "slug": "check-6-legal-traps-with-6-subagents-before-shipping",
+          "title": {
+            "en": "Pre-launch check: 6 legal traps"
+          }
+        },
+        {
+          "slug": "google-search-check-for-a-live-site",
+          "title": {
+            "en": "Google search check: 12 items for a live site"
+          }
+        },
+        {
+          "slug": "send-4-subagents-to-break-your-app-before-shipping",
+          "title": {
+            "en": "Pre-launch check: 4 test subagents"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -1616,25 +1660,25 @@
       }
     },
     "check-20-things-before-shipping-a-vibe-coded-site": {
-      "en": "30d4d911075b95c7",
+      "en": "5e01d3857f928be8",
       "title": {
         "en": "Vibe-coded site pre-launch check: 20 page items"
       }
     },
     "check-20-things-that-slow-a-vibe-coded-site-down": {
-      "en": "3ac30cfebba86451",
+      "en": "e5ad4639eff31b4a",
       "title": {
         "en": "Pre-launch check: 20 things that slow a site"
       }
     },
     "check-25-things-behind-the-scenes-before-shipping": {
-      "en": "92efd6b7b5f736db",
+      "en": "df3b5149838a4b6e",
       "title": {
         "en": "Pre-launch check: 25 behind-the-page items"
       }
     },
     "check-6-legal-traps-with-6-subagents-before-shipping": {
-      "en": "98d6800dcc595559",
+      "en": "1fe9abadcaac363a",
       "title": {
         "en": "Pre-launch check: 6 legal traps"
       }
@@ -1820,7 +1864,7 @@
       }
     },
     "google-search-check-for-a-live-site": {
-      "en": "79a19447a211ecd4",
+      "en": "5b2862a47dc85910",
       "title": {
         "en": "Google search check: 12 items for a live site"
       }
@@ -2270,7 +2314,7 @@
       }
     },
     "send-4-subagents-to-break-your-app-before-shipping": {
-      "en": "707446f09c8ad3d5",
+      "en": "e74c3a9d47aca73c",
       "title": {
         "en": "Pre-launch check: 4 test subagents"
       }

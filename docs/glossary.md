@@ -148,7 +148,7 @@ For example: One tip makes Opus 5.5 do the work and calls Fable in before a plan
 
 A few tips for one task, some meant in order.
 
-For example: Pre-launch checks gathers the checks to run on a site before it goes live, in the order to run them.
+For example: Everything to check before launch gathers the checks to run on a site before it goes live, in the order to run them.
 
 ## Plugin
 
