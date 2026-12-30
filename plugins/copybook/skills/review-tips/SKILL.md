@@ -1,17 +1,17 @@
 ---
 name: review-tips
-description: "Review · 26 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
+description: "Review · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Review · 26 tips
+# Review · 27 tips
 
-Copybook's 26 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 27 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 167 tips.
+- If none fits, say so and suggest copybook, which looks through all 168 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -19,6 +19,7 @@ Copybook's 26 tips on review, most saved first. Each tip's text, where it goes a
 | [Post-quantum encryption map for your codebase](references/post-quantum-encryption-map.md) `post-quantum-encryption-map` | Your code still relies on RSA, ECC or Diffie-Hellman: get one row for each use with its replacement, long-lived secrets first. |
 | [Bug-score rule for Astra's code reviews](references/bug-score-rule-for-astra.md) `bug-score-rule-for-astra` | Astra flags bugs that almost never happen and Opus fixes each one: score each bug, file low ones as issues, leave the code alone. |
 | [Blast radius, red team and 3 more prompts](references/blast-radius-and-4-more-prompts.md) `blast-radius-and-4-more-prompts` | 'Fix this bug' gets you default answers: 5 prompts to map what a change touches, attack your plan or do a real user walk. |
+| [Two agent builds, blind review](references/two-agent-builds-blind-review.md) `two-agent-builds-blind-review` | Reviewers say 'this looks wrong' and prove nothing: two agents build the feature, you get the version that passes everything. |
 | [iOS simulator UI bug check with iPhone Duo](references/ios-simulator-ui-bug-check.md) `ios-simulator-ui-bug-check` | UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. |
 | [Perf review: the 5 slowest spots](references/perf-review-the-5-slowest-spots.md) `perf-review-the-5-slowest-spots` | Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. |
 | [Agent rules cleanup by Anthropic's guide](references/agent-rules-cleanup.md) `agent-rules-cleanup` | Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. |

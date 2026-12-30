@@ -1,6 +1,6 @@
-# Review · 26 tips
+# Review · 27 tips
 
-Copybook's 26 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
+Copybook's 27 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -8,6 +8,7 @@ Copybook's 26 tips on review. The order is by saves, not by fit: read the whole 
 | post-quantum-encryption-map | Your code still relies on RSA, ECC or Diffie-Hellman: get one row for each use with its replacement, long-lived secrets first. |
 | bug-score-rule-for-astra | Astra flags bugs that almost never happen and Opus fixes each one: score each bug, file low ones as issues, leave the code alone. |
 | blast-radius-and-4-more-prompts | 'Fix this bug' gets you default answers: 5 prompts to map what a change touches, attack your plan or do a real user walk. |
+| two-agent-builds-blind-review | Reviewers say 'this looks wrong' and prove nothing: two agents build the feature, you get the version that passes everything. |
 | ios-simulator-ui-bug-check | UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. |
 | perf-review-the-5-slowest-spots | Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. |
 | agent-rules-cleanup | Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. |

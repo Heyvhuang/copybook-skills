@@ -85,11 +85,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 167 tips (of the 172 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 168 tips (of the 173 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 196K+ saves, as of 30 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -183,7 +183,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
 - **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 26 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 48 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
@@ -252,6 +252,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Post-quantum encryption map for your codebase](./plugins/copybook/skills/review-tips/references/post-quantum-encryption-map.md)** `post-quantum-encryption-map`<br>Your code still relies on RSA, ECC or Diffie-Hellman: get one row for each use with its replacement, long-lived secrets first. | 4K |
 | **[Bug-score rule for Astra's code reviews](./plugins/copybook/skills/review-tips/references/bug-score-rule-for-astra.md)** `bug-score-rule-for-astra`<br>Astra flags bugs that almost never happen and Opus fixes each one: score each bug, file low ones as issues, leave the code alone. | 3.2K |
 | **[Blast radius, red team and 3 more prompts](./plugins/copybook/skills/review-tips/references/blast-radius-and-4-more-prompts.md)** `blast-radius-and-4-more-prompts`<br>'Fix this bug' gets you default answers: 5 prompts to map what a change touches, attack your plan or do a real user walk. | 1.4K |
+| **[Two agent builds, blind review](./plugins/copybook/skills/review-tips/references/two-agent-builds-blind-review.md)** `two-agent-builds-blind-review`<br>Reviewers say 'this looks wrong' and prove nothing: two agents build the feature, you get the version that passes everything. | 1.3K |
 | **[iOS simulator UI bug check with iPhone Duo](./plugins/copybook/skills/review-tips/references/ios-simulator-ui-bug-check.md)** `ios-simulator-ui-bug-check`<br>UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. | 972 |
 | **[Perf review: the 5 slowest spots](./plugins/copybook/skills/review-tips/references/perf-review-the-5-slowest-spots.md)** `perf-review-the-5-slowest-spots`<br>Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. | 840 |
 | **[Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)** `agent-rules-cleanup`<br>Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. | 722 |

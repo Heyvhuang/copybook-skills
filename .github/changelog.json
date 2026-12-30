@@ -1526,6 +1526,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.141",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "two-agent-builds-with-blind-review",
+          "title": {
+            "en": "Two agent builds, blind review"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2487,6 +2501,12 @@
       "en": "42d244c4b09a09ec",
       "title": {
         "en": "Repeated PR comments as AGENTS.md rules"
+      }
+    },
+    "two-agent-builds-with-blind-review": {
+      "en": "2bfcfa4d1f6c4bb1",
+      "title": {
+        "en": "Two agent builds, blind review"
       }
     },
     "two-agents-md-lines-for-vibecoders": {
