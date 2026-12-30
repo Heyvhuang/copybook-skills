@@ -62,7 +62,7 @@ Look at this app and find where people have to wait. From the 20 tricks below, n
 20. Hide the Wait (page transition): On tap, start loading and move to the new screen with a 200 to 300 ms transition. Never hold back a screen that's ready. Show a skeleton if it isn't, and respect reduced motion.
 ```
 
-## 1. Don't Wait for the Server
+## 1. Don’t Wait for the Server
 
 ```text
 Find the buttons that make people wait for the server. Change the screen first, save in the background, and undo only that change if it fails. Not for payments, bookings or one-way actions.
@@ -74,7 +74,7 @@ Find the buttons that make people wait for the server. Change the screen first, 
 Start uploading a file as soon as the user picks it, while they fill in the form. On save, attach it, or wait for it to finish. Keep it private until then, and delete files that never get saved.
 ```
 
-## 3. Undo, Don't Ask
+## 3. Undo, Don’t Ask
 
 ```text
 Replace "Are you sure?" on delete and archive. Do it at once and show Undo for 5 seconds. Hide deleted items, and erase only those 30 days later. Still ask if it can't be undone.
@@ -86,7 +86,7 @@ Replace "Are you sure?" on delete and archive. Do it at once and show Undo for 5
 Replace full page spinners with a skeleton that matches the real layout box for box. Show each part as soon as its own data arrives.
 ```
 
-## 5. Yesterday's Screen First
+## 5. Yesterday’s Screen First
 
 ```text
 Save the last data of the main screens on the device, per user. Leave out passwords and payments. On open, show it at once, refresh it without moving the page, and wipe it on log out.
@@ -188,6 +188,8 @@ Use these 20 tricks to make your app feel instant. Send all 20 and let your AI p
 
 They change how fast the app feels. To measure what slows it down and fix that, use the [pre-launch speed check](https://copybook.page/t/check-20-things-that-slow-a-vibe-coded-site-down).
 
+The original text is in an image.
+
 Ask your AI for: **optimistic UI**. Change the screen first. Save in the background.
 
 Ask your AI for: **upload on select**. Start the slow part while they're still typing.
@@ -230,4 +232,4 @@ Ask your AI for: **page transition**. A short animation covers a short wait.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/make-your-app-feel-instant), published on 30 Dec 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/make-your-app-feel-instant): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2138356949754286327) on 30 Dec 2026, 5 saves as of 30 Dec 2026. For Claude Code and Codex.
