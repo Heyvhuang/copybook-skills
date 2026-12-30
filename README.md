@@ -85,7 +85,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 176 tips (of the 181 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 177 tips (of the 182 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -187,7 +187,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 - **[Review](#review)** · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 54 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
-- **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
+- **[Models and cost](#models-and-cost)** · 18 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
@@ -401,6 +401,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)** `state-md-and-new-session-rules`<br>Using up your Claude Code limit: a STATE.md per task, a summary to switch chats at each approved milestone or 200 thousand tokens. | 695 |
 | **[Codex subagents burning quota: Astra rule](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)** `astra-without-default-subagents`<br>Astra burns Codex quota on subagents: rules that spawn them gone, solo by default; 3 of 3 runs vs 0 on one bug fix. | 686 |
 | **[Token waste audit for Claude Code on Opus 5.5](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Where your setup wastes tokens each turn: measured, each instruction line marked Keep, Move or Cut, applied on your OK. | 348 |
+| **[6 fixes if Opus 5.6 does its own thing](./plugins/copybook/skills/model-tips/references/6-fixes-for-opus-5-6.md)** `6-fixes-for-opus-5-6`<br>If Claude swaps your task for an easier one or follows rules it made up: six fixes, set up with you one at a time. | 7 |
 
 </details>
 

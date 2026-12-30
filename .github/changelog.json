@@ -1618,6 +1618,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.145",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "fix-opus-5-6-doing-its-own-thing",
+          "title": {
+            "en": "6 fixes if Opus 5.6 does its own thing"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1949,6 +1963,12 @@
       "en": "fb905082a4857a11",
       "title": {
         "en": "Fix fake-looking fire in your game"
+      }
+    },
+    "fix-opus-5-6-doing-its-own-thing": {
+      "en": "56aa7c694c03d4dc",
+      "title": {
+        "en": "6 fixes if Opus 5.6 does its own thing"
       }
     },
     "flipping-tile-title": {
