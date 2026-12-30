@@ -1540,6 +1540,56 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.142",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "flipping-tile-title",
+          "title": {
+            "en": "Two words on flipping tiles"
+          }
+        },
+        {
+          "slug": "glass-shard-title",
+          "title": {
+            "en": "Title made of glass shards"
+          }
+        },
+        {
+          "slug": "glowing-orb-title",
+          "title": {
+            "en": "Title over a spinning planet"
+          }
+        },
+        {
+          "slug": "ice-letter-reveal",
+          "title": {
+            "en": "Letters that form from ice"
+          }
+        },
+        {
+          "slug": "run-8-agents-like-a-company",
+          "title": {
+            "en": "poteto's 8-agent team for your project"
+          }
+        },
+        {
+          "slug": "spinning-drink-can",
+          "title": {
+            "en": "A spinning drink can"
+          }
+        },
+        {
+          "slug": "turning-card-carousel",
+          "title": {
+            "en": "A fan of turning cards"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1873,6 +1923,12 @@
         "en": "Fix fake-looking fire in your game"
       }
     },
+    "flipping-tile-title": {
+      "en": "a506ffa91c538e67",
+      "title": {
+        "en": "Two words on flipping tiles"
+      }
+    },
     "four-role-dev-team-in-claude-code": {
       "en": "df1e47e8600ab4b1",
       "title": {
@@ -1889,6 +1945,18 @@
       "en": "8fef77f7eeeac60d",
       "title": {
         "en": "8 frontend reference sites for CLAUDE.md"
+      }
+    },
+    "glass-shard-title": {
+      "en": "6424fd327e946dec",
+      "title": {
+        "en": "Title made of glass shards"
+      }
+    },
+    "glowing-orb-title": {
+      "en": "13fa3cd9dc3d5075",
+      "title": {
+        "en": "Title over a spinning planet"
       }
     },
     "google-search-check-for-a-live-site": {
@@ -1937,6 +2005,12 @@
       "en": "e3995b5fca1fed1e",
       "title": {
         "en": "hillclimb: a cheaper Claude API feature"
+      }
+    },
+    "ice-letter-reveal": {
+      "en": "19e3b26ad218f7fa",
+      "title": {
+        "en": "Letters that form from ice"
       }
     },
     "index-your-repo-with-codebase-memory": {
@@ -2293,6 +2367,12 @@
         "en": "3 checks before installing a skill"
       }
     },
+    "run-8-agents-like-a-company": {
+      "en": "7dfc9dedd682b99f",
+      "title": {
+        "en": "poteto's 8-agent team for your project"
+      }
+    },
     "run-a-1-1-on-your-week-from-git-log-and-sessions": {
       "en": "24a396fed771e13c",
       "title": {
@@ -2393,6 +2473,12 @@
       "en": "51d02a6a1ec2682c",
       "title": {
         "en": "~/.codex and ~/.claude sorted before cleanup"
+      }
+    },
+    "spinning-drink-can": {
+      "en": "1a2bf0db310e7774",
+      "title": {
+        "en": "A spinning drink can"
       }
     },
     "start-a-grok-bot-team-with-six-roles": {
@@ -2501,6 +2587,12 @@
       "en": "42d244c4b09a09ec",
       "title": {
         "en": "Repeated PR comments as AGENTS.md rules"
+      }
+    },
+    "turning-card-carousel": {
+      "en": "c0182f187b52dbb9",
+      "title": {
+        "en": "A fan of turning cards"
       }
     },
     "two-agent-builds-with-blind-review": {

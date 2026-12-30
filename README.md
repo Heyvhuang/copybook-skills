@@ -85,7 +85,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 168 tips (of the 173 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 175 tips (of the 180 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -149,9 +149,10 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 48
-  ·······················•
-  ························
+  Design · 1 of 54
+  ··················
+  ········•·········
+  ··················
 
 › Trim our AGENTS.md
   Codebase · 1 of 37
@@ -184,8 +185,8 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 - **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
-- **[Design](#design)** · 48 tips: image-first pages, motion libraries, reference sites, design skills.
-- **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
+- **[Design](#design)** · 54 tips: image-first pages, motion libraries, reference sites, design skills.
+- **[Long runs](#long-runs)** · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
@@ -327,10 +328,16 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)** `3d-character-from-one-picture`<br>One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |  |
 | **[Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)** `3d-object-that-passes-for-real`<br>Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |  |
 | **[AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)** `aaa-graphics-for-your-ai-game`<br>An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |  |
+| **[A fan of turning cards](./plugins/copybook/skills/design-tips/references/fan-of-turning-cards.md)** `fan-of-turning-cards`<br>A row of cards twists through the air before one turns to face you. |  |
 | **[Fix fake-looking fire in your game](./plugins/copybook/skills/design-tips/references/fix-fake-looking-game-fire.md)** `fix-fake-looking-game-fire`<br>Your fire is a few orange cones: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |  |
 | **[Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)** `gta-on-your-childhood-street`<br>A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |  |
+| **[Letters that form from ice](./plugins/copybook/skills/design-tips/references/letters-that-form-from-ice.md)** `letters-that-form-from-ice`<br>Your mark breaks into ice chips that gather into two titles as the camera circles. |  |
 | **[Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/make-any-3d-prompt-look-better.md)** `make-any-3d-prompt-look-better`<br>Your AI hands you its first draft of a 3D game: this prompt has it play the game, compare it with references and fix it first. |  |
 | **[Shot list prompt to remake a video you like](./plugins/copybook/skills/design-tips/references/shot-list-from-a-video-you-like.md)** `shot-list-from-a-video-you-like`<br>A video stays in your head and you want your own: every shot, line and sound written down, and what the original gets wrong. |  |
+| **[A spinning drink can](./plugins/copybook/skills/design-tips/references/spinning-drink-can.md)** `spinning-drink-can`<br>Put your name and flavour on a can that turns once on a studio stand. |  |
+| **[Title made of glass shards](./plugins/copybook/skills/design-tips/references/title-made-of-glass-shards.md)** `title-made-of-glass-shards`<br>Pieces of glass fly in, join up to spell your name and tumble past the camera. |  |
+| **[Title over a spinning planet](./plugins/copybook/skills/design-tips/references/title-over-a-spinning-planet.md)** `title-over-a-spinning-planet`<br>A glowing planet turns behind your name while the letters stay still. |  |
+| **[Two words on flipping tiles](./plugins/copybook/skills/design-tips/references/two-words-on-flipping-tiles.md)** `two-words-on-flipping-tiles`<br>A wave of flipping tiles replaces your first word with the second. |  |
 | **[Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)** `words-for-what-you-explain`<br>You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |  |
 | **[Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)** `your-desk-as-a-3d-game`<br>A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |  |
 
@@ -365,6 +372,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)** `agent-task-template`<br>An agent that guesses what done means: four lines to fill in, small steps run and logged, a stop when the same fix fails twice. | 197 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result. |  |
 | **[Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)** `mac-checkup-prompt`<br>It feels slow and you wonder if you need a new one: your AI checks it, asks what you use it for and gives a straight answer. |  |
+| **[poteto's 8-agent team for your project](./plugins/copybook/skills/long-run-tips/references/potetos-8-agent-team.md)** `potetos-8-agent-team`<br>Your agents ask you about every little thing and repeat old mistakes: a team with one job each, where only one can merge. |  |
 
 </details>
 

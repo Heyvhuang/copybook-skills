@@ -2,19 +2,26 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.141
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.142
 
 **Added**
 
 - [3 skills: principles, goals and research](./plugins/copybook/skills/codebase-tips/references/principles-goals-research.md)
+- [A fan of turning cards](./plugins/copybook/skills/design-tips/references/fan-of-turning-cards.md)
+- [A spinning drink can](./plugins/copybook/skills/design-tips/references/spinning-drink-can.md)
 - [Claude 3D Builds prompt for a broken part](./plugins/copybook/skills/design-tips/references/3d-builds-broken-part-prompt.md)
+- [Letters that form from ice](./plugins/copybook/skills/design-tips/references/letters-that-form-from-ice.md)
 - [Mac automations: stop, clean, queue, back up](./plugins/copybook/skills/long-run-tips/references/six-mac-automations.md)
 - [Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)
 - [MCP tasks and elicitation check](./plugins/copybook/skills/review-tips/references/mcp-tasks-and-elicitation-check.md)
 - [Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)
+- [poteto's 8-agent team for your project](./plugins/copybook/skills/long-run-tips/references/potetos-8-agent-team.md)
 - [See what your AI remembers about you](./plugins/copybook/skills/review-tips/references/what-your-ai-remembers-about-you.md)
 - [Skill for repeat work, from 30 days of chats](./plugins/copybook/skills/codebase-tips/references/skill-for-repeat-work.md)
+- [Title made of glass shards](./plugins/copybook/skills/design-tips/references/title-made-of-glass-shards.md)
+- [Title over a spinning planet](./plugins/copybook/skills/design-tips/references/title-over-a-spinning-planet.md)
 - [Two agent builds, blind review](./plugins/copybook/skills/review-tips/references/two-agent-builds-blind-review.md)
+- [Two words on flipping tiles](./plugins/copybook/skills/design-tips/references/two-words-on-flipping-tiles.md)
 
 **Changed**
 
