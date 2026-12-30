@@ -46,9 +46,9 @@ Copybook's 48 tips on design. The order is by saves, not by fit: read the whole 
 | 3d-character-from-one-picture | One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |
 | 3d-object-that-passes-for-real | Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |
 | aaa-graphics-for-your-ai-game | An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |
-| add-on-for-a-better-3d-game | Your AI hands you its first draft of a 3D game: this prompt has it play the game, compare it with references and fix it first. |
 | fix-fake-looking-game-fire | Your fire is a few orange cones: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |
 | gta-on-your-childhood-street | A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |
+| make-any-3d-prompt-look-better | Your AI hands you its first draft of a 3D game: this prompt has it play the game, compare it with references and fix it first. |
 | shot-list-from-a-video-you-like | A video stays in your head and you want your own: every shot, line and sound written down, and what the original gets wrong. |
 | words-for-what-you-explain | You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |
 | your-desk-as-a-3d-game | A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |

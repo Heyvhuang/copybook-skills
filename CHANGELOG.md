@@ -37,7 +37,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)
 - [Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)
 - [Pre-launch check: 14 security holes](./plugins/copybook/skills/launch-tips/references/pre-launch-14-security-holes.md)
-- [Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/add-on-for-a-better-3d-game.md)
+- [Prompt add-on for a better-looking 3D game](./plugins/copybook/skills/design-tips/references/make-any-3d-prompt-look-better.md)
 - [Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)
 - [Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)
 - [Shot list prompt to remake a video you like](./plugins/copybook/skills/design-tips/references/shot-list-from-a-video-you-like.md)

@@ -34,9 +34,7 @@ Use quick previews while you work and leave enough time for a really sharp final
 
 Next time you ask Claude for a game, paste this under your request. [Alex Albert](https://x.com/alexalbert__/status/2135109365401309225), a researcher at Anthropic, shared it and adds it to a lot of their own 3D prompts. It's how you get from the game on top to the one on the bottom.
 
-Both started from the same line: "Build me a small browser game with Three.js: I drive a little car through a snowy mountain village at night." Claude wrote the top one in one go, in under six minutes, and I picked it from three tries. The bottom one took an hour with this added, in one run, and Claude spent it checking its own screenshots and fixing whatever looked worst. Both also got a few lines about my setup, like where to save the files. The long one was told no sound, which browser to use and when to be done.
-
-Start it before dinner, check on it after.
+Both runs started with "Build me a small browser game with Three.js: I drive a little car along a coast road at sunset." The first gave us a blue car on a road with blocky kerbs. With the extra prompt, Claude Code spent 43 minutes on the game. Look for the surfboard on the roof and the guardrail catching the light.
 
 ## Source
 
