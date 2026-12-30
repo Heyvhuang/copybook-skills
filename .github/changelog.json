@@ -1660,6 +1660,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.150",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "build-your-own-offline-dictation-app",
+          "title": {
+            "en": "Your own offline dictation app"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1799,6 +1813,12 @@
       "en": "e796a6ecef4acaf9",
       "title": {
         "en": "Builder on low effort, verifier on high"
+      }
+    },
+    "build-your-own-offline-dictation-app": {
+      "en": "39149b21c97be453",
+      "title": {
+        "en": "Your own offline dictation app"
       }
     },
     "check-14-security-holes-before-shipping": {

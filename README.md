@@ -166,7 +166,7 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 178 tips, of the 183 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
+The plugin carries 179 tips, of the 184 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
@@ -393,7 +393,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Writing</strong> · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.</summary>
+<summary><strong>Writing</strong> · 5 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -401,6 +401,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Engineer's task brief from GPT-6 Pro](./plugins/copybook/skills/writing-tips/references/task-brief-from-gpt-6-pro.md)** `task-brief-from-gpt-6-pro`<br>Before a task goes to Codex: GPT-6 Pro finds what you haven't thought through and writes a brief an engineer could take. | 1.5K |
 | **[README rewrite prompt and Impeccable polish](./plugins/copybook/skills/writing-tips/references/readme-rewrite-and-polish.md)** `readme-rewrite-and-polish`<br>Rewrite the whole README for first-time readers when a full rewrite is requested. Single-section edits stay local. | 237 |
 | **[Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)** `content-team-of-9-skill-sets`<br>Making content solo: skills for topics, writing, visuals, video, sound and scheduling, installed and tried on one topic. | 176 |
+| **[Your own offline dictation app](./plugins/copybook/skills/writing-tips/references/your-own-offline-dictation-app.md)** `your-own-offline-dictation-app`<br>You want to talk instead of type, with no monthly bill: an app of your own that turns speech into text offline on your Mac. |  |
 
 </details>
 

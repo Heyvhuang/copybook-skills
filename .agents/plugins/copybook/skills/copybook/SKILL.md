@@ -5,7 +5,7 @@ description: "In Codex, when asked to install, update, or save a Copybook tip, p
 
 # Copybook
 
-Copybook has 178 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
+Copybook has 179 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
 
 Only for local selection below, pick and use an installed skill, a Copybook tip or both in order.
 
@@ -101,4 +101,4 @@ Tips: builder-and-verifier-subagents, free-tool-page-for-google-search, google-s
 
 Orwell's rules, one-line de-AI prompt, README rewrites, task briefs. List: [writing.md](writing.md)
 
-Tips: content-team-of-9-skill-sets, orwells-6-writing-rules, readme-rewrite-and-polish, task-brief-from-gpt-6-pro.
+Tips: content-team-of-9-skill-sets, orwells-6-writing-rules, readme-rewrite-and-polish, task-brief-from-gpt-6-pro, your-own-offline-dictation-app.
