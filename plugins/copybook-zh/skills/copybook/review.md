@@ -1,6 +1,6 @@
-# Review · 25 tips
+# Review · 26 tips
 
-Copybook's 25 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
+Copybook's 26 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -29,3 +29,4 @@ Copybook's 25 tips on review. The order is by saves, not by fit: read the whole 
 | divide-by-30-roadmap-rewrite | On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |
 | parallel-cloud-pr-checks | PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |
 | passing-check-rule | 3/3 runs passed with the rule, 0/3 without. Your AI reports each check's command, output and one bug that could still ship. |
+| what-your-ai-remembers-about-you | Old or wrong memories can shape every answer. See which ones to correct, keep for one project or delete. |

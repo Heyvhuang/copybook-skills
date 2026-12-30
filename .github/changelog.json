@@ -1512,6 +1512,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.140",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "see-what-your-ai-remembers-about-you",
+          "title": {
+            "en": "See what your AI remembers about you"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2311,6 +2325,12 @@
       "en": "c2c6f505af2a2153",
       "title": {
         "en": "Claude Code UI redesign from screenshots"
+      }
+    },
+    "see-what-your-ai-remembers-about-you": {
+      "en": "ad6102415cf003b6",
+      "title": {
+        "en": "See what your AI remembers about you"
       }
     },
     "send-4-subagents-to-break-your-app-before-shipping": {

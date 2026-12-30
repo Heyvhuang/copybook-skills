@@ -85,7 +85,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 166 tips (of the 171 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 167 tips (of the 172 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -183,7 +183,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
 - **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 25 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 26 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 48 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
@@ -273,6 +273,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Software estimation prompt for roadmaps](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 | **[Passing-check rule for bugs that AI tests miss](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>3/3 runs passed with the rule, 0/3 without. Your AI reports each check's command, output and one bug that could still ship. |  |
+| **[See what your AI remembers about you](./plugins/copybook/skills/review-tips/references/what-your-ai-remembers-about-you.md)** `what-your-ai-remembers-about-you`<br>Old or wrong memories can shape every answer. See which ones to correct, keep for one project or delete. |  |
 
 </details>
 
