@@ -1,11 +1,11 @@
 ---
 name: copybook
-description: "Load unasked: plan, multi-file PR review (no tiny edits); repeat mistakes; 2 failed fixes; handoffs; ready-made prompts, rules; usage or models; site launch prep. A one- or two-line edit, one small new file or a single question, such as explaining one error: just do it, unless the user is correcting the same mistake a second time. When the user names Copybook or one of its tips, always load. Also: stopping for the day (notes for next time); long-run reports; multi-session or multi-agent work; which model for main session or subagents; page or dashboard design, redesign or de-AI look; a new or trimmed AGENTS.md or CLAUDE.md, or agent permissions; installing a skill or plugin; rewriting a whole README for new readers, or a task brief. Load even if a built-in skill (init, claude-api, dataviz) fits too. Handle one README section or a small wording fix directly. Also when the user asks for a checklist or a setup, or what Copybook has, or whether finished work is really done. 175 tips, picked by situation."
+description: "Load unasked: plan, multi-file PR review (no tiny edits); repeat mistakes; 2 failed fixes; handoffs; ready-made prompts, rules; usage or models; site launch prep. A one- or two-line edit, one small new file or a single question, such as explaining one error: just do it, unless the user is correcting the same mistake a second time. When the user names Copybook or one of its tips, always load. Also: stopping for the day (notes for next time); long-run reports; multi-session or multi-agent work; which model for main session or subagents; page or dashboard design, redesign or de-AI look; a new or trimmed AGENTS.md or CLAUDE.md, or agent permissions; installing a skill or plugin; rewriting a whole README for new readers, or a task brief. Load even if a built-in skill (init, claude-api, dataviz) fits too. Handle one README section or a small wording fix directly. Also when the user asks for a checklist or a setup, or what Copybook has, or whether finished work is really done. 176 tips, picked by situation."
 ---
 
 # Copybook
 
-Copybook has 175 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
+Copybook has 176 tips for coding agents: prompts, rules, checklists and setups, each from a post readers saved on X. They are filed under the 7 topics below. Each topic's list is a file beside this one; each tip's text is a file in its topic skill's references/.
 
 Only for local selection below, pick and use an installed skill, a Copybook tip or both in order.
 
@@ -71,7 +71,7 @@ Tips: 3-slimmer-agents-md-plans, agent-memory-tools-8-repos, agent-workspace-aud
 
 PR, code, and plan reviews, bug scoring, skill audits and backtests. List: [review.md](review.md)
 
-Tips: 1-1-on-your-week-from-git-log, 3-checks-before-a-skill-install, agent-rules-cleanup, ai-handover-notes-about-you, ai-written-code-review-5-checks, blast-radius-and-4-more-prompts, bug-score-rule-for-astra, claude-api-prompt-audit, code-and-direction-review, divide-by-30-roadmap-rewrite, fake-busy-check, ios-simulator-ui-bug-check, logging-plan-and-daily-fix-list, mcp-tasks-and-elicitation-check, nightly-push-review-routine, one-question-before-it-answers, parallel-cloud-pr-checks, passing-check-rule, perf-review-the-5-slowest-spots, post-quantum-encryption-map, skill-audit-name-only-unused, skill-backtest-on-codex-sessions, skill-score-by-yes-no-questions, state-machine-check, tailscale-preview-links, two-agent-builds-blind-review, what-your-ai-remembers-about-you.
+Tips: 1-1-on-your-week-from-git-log, 3-checks-before-a-skill-install, agent-rules-cleanup, ai-handover-notes-about-you, ai-written-code-review-5-checks, aws-agentic-ai-exam-tutor, blast-radius-and-4-more-prompts, bug-score-rule-for-astra, claude-api-prompt-audit, code-and-direction-review, divide-by-30-roadmap-rewrite, fake-busy-check, ios-simulator-ui-bug-check, logging-plan-and-daily-fix-list, mcp-tasks-and-elicitation-check, nightly-push-review-routine, one-question-before-it-answers, parallel-cloud-pr-checks, passing-check-rule, perf-review-the-5-slowest-spots, post-quantum-encryption-map, skill-audit-name-only-unused, skill-backtest-on-codex-sessions, skill-score-by-yes-no-questions, state-machine-check, tailscale-preview-links, two-agent-builds-blind-review, what-your-ai-remembers-about-you.
 
 ### Design
 

@@ -85,7 +85,7 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 175 tips (of the 180 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 176 tips (of the 181 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
@@ -184,7 +184,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
 - **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
-- **[Review](#review)** · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
+- **[Review](#review)** · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 54 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
 - **[Models and cost](#models-and-cost)** · 17 tips: model pairings, effort, cache timing, leftover quota.
@@ -266,6 +266,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[Check today's Git commit history for busywork](./plugins/copybook/skills/review-tips/references/fake-busy-check.md)** `fake-busy-check`<br>3/3 runs passed with the prompt, 0/3 without. Asks up to 5 blunt questions on your Git history, then picks tomorrow's first task. | 395 |
 | **[Nightly routine reviewing the day's pushes](./plugins/copybook/skills/review-tips/references/nightly-push-review-routine.md)** `nightly-push-review-routine`<br>Today's pushes to main, reviewed while you sleep: a draft PR per bug with a test that fails first, in the cloud, laptop closed. | 387 |
 | **[Logging plan and daily fix list](./plugins/copybook/skills/review-tips/references/logging-plan-and-daily-fix-list.md)** `logging-plan-and-daily-fix-list`<br>Broken features, stuck users, slow steps: ranked by users affected, with log lines; the worst one already has a test. | 363 |
+| **[Tutor for AWS's free Agentic AI exam](./plugins/copybook/skills/review-tips/references/aws-agentic-ai-exam-tutor.md)** `aws-agentic-ai-exam-tutor`<br>Fail it and you wait 25 days to retake it: your agent looks up what's on it, then has you fix broken agents until you're ready. | 326 |
 | **[Skill score with yes/no questions](./plugins/copybook/skills/review-tips/references/skill-score-by-yes-no-questions.md)** `skill-score-by-yes-no-questions`<br>Did the skill edit help: 10 real tasks, 8 yes/no questions, a blind judge subagent; keep only a fix that raises the score. | 315 |
 | **[3 checks before installing a skill](./plugins/copybook/skills/review-tips/references/3-checks-before-a-skill-install.md)** `3-checks-before-a-skill-install`<br>Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. | 308 |
 | **[1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)** `1-1-on-your-week-from-git-log`<br>Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. | 192 |

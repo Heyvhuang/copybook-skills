@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.143
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.144
 
 **Added**
 
@@ -20,6 +20,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Skill for repeat work, from 30 days of chats](./plugins/copybook/skills/codebase-tips/references/skill-for-repeat-work.md)
 - [Title made of glass shards](./plugins/copybook/skills/design-tips/references/title-made-of-glass-shards.md)
 - [Title over a spinning planet](./plugins/copybook/skills/design-tips/references/title-over-a-spinning-planet.md)
+- [Tutor for AWS's free Agentic AI exam](./plugins/copybook/skills/review-tips/references/aws-agentic-ai-exam-tutor.md)
 - [Two agent builds, blind review](./plugins/copybook/skills/review-tips/references/two-agent-builds-blind-review.md)
 - [Two words on flipping tiles](./plugins/copybook/skills/design-tips/references/two-words-on-flipping-tiles.md)
 

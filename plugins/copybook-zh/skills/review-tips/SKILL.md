@@ -1,17 +1,17 @@
 ---
 name: review-tips
-description: "Review · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
+description: "Review · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Review · 27 tips
+# Review · 28 tips
 
-Copybook's 27 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 28 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 175 tips.
+- If none fits, say so and suggest copybook, which looks through all 176 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -32,6 +32,7 @@ Copybook's 27 tips on review, most saved first. Each tip's text, where it goes a
 | [Check today's Git commit history for busywork](references/fake-busy-check.md) `fake-busy-check` | 3/3 runs passed with the prompt, 0/3 without. Asks up to 5 blunt questions on your Git history, then picks tomorrow's first task. |
 | [Nightly routine reviewing the day's pushes](references/nightly-push-review-routine.md) `nightly-push-review-routine` | Today's pushes to main, reviewed while you sleep: a draft PR per bug with a test that fails first, in the cloud, laptop closed. |
 | [Logging plan and daily fix list](references/logging-plan-and-daily-fix-list.md) `logging-plan-and-daily-fix-list` | Broken features, stuck users, slow steps: ranked by users affected, with log lines; the worst one already has a test. |
+| [Tutor for AWS's free Agentic AI exam](references/aws-agentic-ai-exam-tutor.md) `aws-agentic-ai-exam-tutor` | Fail it and you wait 25 days to retake it: your agent looks up what's on it, then has you fix broken agents until you're ready. |
 | [Skill score with yes/no questions](references/skill-score-by-yes-no-questions.md) `skill-score-by-yes-no-questions` | Did the skill edit help: 10 real tasks, 8 yes/no questions, a blind judge subagent; keep only a fix that raises the score. |
 | [3 checks before installing a skill](references/3-checks-before-a-skill-install.md) `3-checks-before-a-skill-install` | Someone put 314 malicious skills on ClawHub: check the source, scan the code, question the permissions, in under five minutes. |
 | [1:1 on your week from git log and sessions](references/1-1-on-your-week-from-git-log.md) `1-1-on-your-week-from-git-log` | Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. |

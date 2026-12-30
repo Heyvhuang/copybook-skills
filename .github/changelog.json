@@ -1604,6 +1604,20 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.144",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "get-ready-for-the-free-aws-agentic-ai-exam",
+          "title": {
+            "en": "Tutor for AWS's free Agentic AI exam"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -1953,6 +1967,12 @@
       "en": "536b08e933ca8de2",
       "title": {
         "en": "4 starting points for a code-only animation"
+      }
+    },
+    "get-ready-for-the-free-aws-agentic-ai-exam": {
+      "en": "58ab5b7fbd6bbc99",
+      "title": {
+        "en": "Tutor for AWS's free Agentic AI exam"
       }
     },
     "give-opus-5-5-eight-frontend-reference-sites": {
