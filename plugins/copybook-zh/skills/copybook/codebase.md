@@ -1,6 +1,6 @@
-# Codebase · 36 tips
+# Codebase · 37 tips
 
-Copybook's 36 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
+Copybook's 37 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -12,6 +12,7 @@ Copybook's 36 tips on codebase. The order is by saves, not by fit: read the whol
 | one-agents-md-for-both-agents | You use both agents: one rules file has them plan first, use subagents, verify before done and add a lesson per correction. |
 | untangle-goal | Months of vibe coding left your code in knots: see them on a diagram, the worst numbered in red, then fix and test one at a time. |
 | investigate-and-plan-prompt | Codex starts building on a guess: now it reads the repo, restates the goal, lists assumptions and a plan, and waits for your OK. |
+| principles-goals-research | Your agent asks you about every choice: three skills from your own commits and numbers, tested on 5 decisions you already made. |
 | pr-comments-as-agents-md-rules | A reviewer keeps flagging the same things: 50 recent PRs scanned, issues ranked by count, your picks written into AGENTS.md. |
 | archify-system-diagrams | A system you have to explain: an HTML diagram you can search, trace up and downstream, compare across versions, export as PNG. |
 | rea-take-apart-a-feature | A feature you like and can't see how it's built: taken down layer by layer, each finding with evidence, then a plan for your own. |

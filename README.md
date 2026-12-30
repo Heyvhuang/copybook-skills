@@ -85,11 +85,11 @@ It is a plugin of its own, with scripts and full-access writer examples. Read [i
   </picture>
 </a>
 
-Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 165 tips (of the 170 on copybook.page) and follows it.
+Prompts, rules and skills for coding agents, ready to copy. This repository is the plugin for Claude Code and Codex: you ask for the work as usual, and Copybook reads the situation, finds the right method among its 166 tips (of the 171 on copybook.page) and follows it.
 
 https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
-The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 195K+ saves, as of 29 Dec 2026.
+The tips are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 196K+ saves, as of 30 Dec 2026.
 
 [copybook.page](https://copybook.page) · [New tips by email](https://copybook.page/about#email-about-title) · [Changelog](CHANGELOG.md)
 
@@ -154,9 +154,9 @@ copybook ───────────────────
   ························
 
 › Trim our AGENTS.md
-  Codebase · 1 of 36
-  ··················
-  ········•·········
+  Codebase · 1 of 37
+  ···················
+  ·······•··········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -182,7 +182,7 @@ When no tip fits, it leaves Copybook out of it and carries on with your task. If
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself:
 
-- **[Codebase](#codebase)** · 36 tips: repo index and map, coding principles, AGENTS.md, scope rules.
+- **[Codebase](#codebase)** · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.
 - **[Review](#review)** · 25 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.
 - **[Design](#design)** · 48 tips: image-first pages, motion libraries, reference sites, design skills.
 - **[Long runs](#long-runs)** · 22 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.
@@ -190,7 +190,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 - **[Launch](#launch)** · 13 tips: pre-launch, speed, and legal checks, SEO tool pages, VPS lockdown.
 - **[Writing](#writing)** · 4 tips: Orwell's rules, one-line de-AI prompt, README rewrites, task briefs.
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 29 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul and 30 Dec 2026, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -209,6 +209,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 | **[One AGENTS.md for Claude Code and Codex](./plugins/copybook/skills/codebase-tips/references/one-agents-md-for-both-agents.md)** `one-agents-md-for-both-agents`<br>You use both agents: one rules file has them plan first, use subagents, verify before done and add a lesson per correction. | 1.9K |
 | **[Untangle /goal for spaghetti code](./plugins/copybook/skills/codebase-tips/references/untangle-goal.md)** `untangle-goal`<br>Months of vibe coding left your code in knots: see them on a diagram, the worst numbered in red, then fix and test one at a time. | 1.7K |
 | **[Codex plan prompt: stop before implementing](./plugins/copybook/skills/codebase-tips/references/investigate-and-plan-prompt.md)** `investigate-and-plan-prompt`<br>Codex starts building on a guess: now it reads the repo, restates the goal, lists assumptions and a plan, and waits for your OK. | 1.7K |
+| **[3 skills: principles, goals and research](./plugins/copybook/skills/codebase-tips/references/principles-goals-research.md)** `principles-goals-research`<br>Your agent asks you about every choice: three skills from your own commits and numbers, tested on 5 decisions you already made. | 1.7K |
 | **[Repeated PR comments as AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/pr-comments-as-agents-md-rules.md)** `pr-comments-as-agents-md-rules`<br>A reviewer keeps flagging the same things: 50 recent PRs scanned, issues ranked by count, your picks written into AGENTS.md. | 1.6K |
 | **[Archify: system diagrams from code](./plugins/copybook/skills/codebase-tips/references/archify-system-diagrams.md)** `archify-system-diagrams`<br>A system you have to explain: an HTML diagram you can search, trace up and downstream, compare across versions, export as PNG. | 1.6K |
 | **[REA: take apart another app's feature](./plugins/copybook/skills/codebase-tips/references/rea-take-apart-a-feature.md)** `rea-take-apart-a-feature`<br>A feature you like and can't see how it's built: taken down layer by layer, each finding with evidence, then a plan for your own. | 1.5K |

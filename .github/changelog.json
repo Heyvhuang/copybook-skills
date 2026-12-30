@@ -1454,6 +1454,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.137",
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "three-skills-principles-goals-research",
+          "title": {
+            "en": "3 skills: principles, goals and research"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2349,6 +2363,12 @@
       "en": "475fc67d02b79e98",
       "title": {
         "en": "Page of words for what you keep explaining"
+      }
+    },
+    "three-skills-principles-goals-research": {
+      "en": "7039d582dd37687b",
+      "title": {
+        "en": "3 skills: principles, goals and research"
       }
     },
     "tighten-claude-code-permissions-with-deny-ask-allow": {
