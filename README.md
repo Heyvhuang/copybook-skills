@@ -166,7 +166,7 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 182 tips, of the 187 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
+The plugin carries 183 tips, of the 188 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
@@ -217,7 +217,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Review</strong> · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
+<summary><strong>Review</strong> · 29 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -245,6 +245,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 142 |
 | **[Claude Code skills not triggering: audit](./plugins/copybook/skills/review-tips/references/skill-audit-name-only-unused.md)** `skill-audit-name-only-unused`<br>Extra skills cut to bare names: budget raised, descriptions rewritten trigger-first, unused listed; tested on 179 skills. | 79 |
 | **[AI code review checklist: 5 checks](./plugins/copybook/skills/review-tips/references/ai-written-code-review-5-checks.md)** `ai-written-code-review-5-checks`<br>An agent's diff can pass its tests and still break things: 5 fresh-session checks, APPROVE or CHANGES; tested on a planted diff. |  |
+| **[Learn to tell when your AI's code is wrong](./plugins/copybook/skills/review-tips/references/catch-your-ais-wrong-code.md)** `catch-your-ais-wrong-code`<br>Your AI says it works and you can't tell if it does: one small lesson a day on your own app, until you catch what it missed. |  |
 | **[Software estimation prompt for roadmaps](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 | **[Passing-check rule for bugs that AI tests miss](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>3/3 runs passed with the rule, 0/3 without. Your AI reports each check's command, output and one bug that could still ship. |  |

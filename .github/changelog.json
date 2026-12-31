@@ -1722,6 +1722,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.154",
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "learn-to-tell-when-your-ais-code-is-wrong",
+          "title": {
+            "en": "Learn to tell when your AI's code is wrong"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2215,6 +2229,12 @@
       "en": "168b517d802d6a65",
       "title": {
         "en": "/teach: strategic programming on your project"
+      }
+    },
+    "learn-to-tell-when-your-ais-code-is-wrong": {
+      "en": "65092193420ff19b",
+      "title": {
+        "en": "Learn to tell when your AI's code is wrong"
       }
     },
     "list-every-decision-made-without-asking": {
