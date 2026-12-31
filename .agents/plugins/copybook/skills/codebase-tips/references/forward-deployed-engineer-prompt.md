@@ -23,7 +23,7 @@ Train me as a forward deployed engineer on the project in this folder.
 
 Play a busy business owner who's losing money on something my project could almost fix. Don't tell me what it is, make me find it by asking. When I think I've got it, tell me what I missed.
 
-Then build the smallest fix with me, and as the owner, only say yes once I can explain it in words your staff would understand. Whenever I get stuck, teach me the one lesson I need from Anthropic's courses (https://academy.claude.com).
+Then build the smallest fix with me, and as the owner, only say yes once I can explain it in words your staff would understand. Whenever I get stuck, teach me the one lesson I need from Anthropic's free courses (https://academy.claude.com/courses).
 
 At the end, write it up as one page I can show in an interview.
 ```
@@ -34,7 +34,7 @@ This prompt trains you as a forward deployed engineer (FDE) on the project in yo
 
 Your agent plays a busy business owner who's losing money on something your project could almost fix, and you have to find it by asking. Then you build the smallest fix together, and the owner only says yes once you can explain it in words their staff would understand.
 
-Whenever you get stuck, it teaches you the one lesson you need from [Claude Academy](https://academy.claude.com), Anthropic's site of courses on using Claude.
+Whenever you get stuck, it teaches you the one lesson you need from [Claude Academy](https://academy.claude.com/courses), Anthropic's free courses on using Claude.
 
 ## Source
 

@@ -1688,6 +1688,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.152",
+      "date": "2026-12-31",
+      "added": [],
+      "changed": [
+        {
+          "slug": "practice-forward-deployed-engineer-work-on-your-project",
+          "title": {
+            "en": "Forward deployed engineer practice prompt"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -2340,7 +2354,7 @@
       }
     },
     "practice-forward-deployed-engineer-work-on-your-project": {
-      "en": "e76775d4daae5bd4",
+      "en": "5b57d81dbaeae3b5",
       "title": {
         "en": "Forward deployed engineer practice prompt"
       }
