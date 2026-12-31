@@ -145,9 +145,9 @@ copybook ───────────────────
   ··················
 
 › Trim our AGENTS.md
-  Codebase · 1 of 37
+  Codebase · 1 of 38
   ···················
-  ·······•··········
+  ········•··········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -166,12 +166,12 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 179 tips, of the 184 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
+The plugin carries 180 tips, of the 185 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
 <details>
-<summary><strong>Codebase</strong> · 37 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
+<summary><strong>Codebase</strong> · 38 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -206,6 +206,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)** `teach-strategic-programming`<br>Spend tokens learning what AI can't replace: 3 questions about your codebase, then MISSION.md, a curriculum and lessons on it. | 326 |
 | **[Claude Code stuck in a bug-fix loop: 4 rules](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)** `bug-fix-loop-rules`<br>Agents that fix and review go back and forth: stop after two failed fixes, review only this round's changes; 3 of 3 runs vs 0. | 317 |
 | **[Clean Code agent rules: unclebob/ub-mode](./plugins/copybook/skills/codebase-tips/references/ub-mode-clean-code-agent-rules.md)** `ub-mode-clean-code-agent-rules`<br>Your agent's code hides bugs and its tests fool you: a skill it follows on every change, with crapper, dryer and mutator checks. | 312 |
+| **[Forward deployed engineer practice prompt](./plugins/copybook/skills/codebase-tips/references/forward-deployed-engineer-prompt.md)** `forward-deployed-engineer-prompt`<br>You want to be a forward deployed engineer but have no customer: your AI plays one, and you get a page to show in interviews. | 258 |
 | **[Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)** `outdated-claude-md-review`<br>Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | 215 |
 | **[Claude Code repeat mistakes: helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>Agent repeats one mistake: right way wrapped in a helper, old pattern banned with an error naming it; 3 of 3 runs vs 1. | 184 |
 | **[Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)** `settings-that-block-env-reads`<br>Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. | 139 |

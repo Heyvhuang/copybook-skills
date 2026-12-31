@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.150
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.151
 
 **Added**
 
@@ -12,6 +12,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [A fan of turning cards](./plugins/copybook/skills/design-tips/references/fan-of-turning-cards.md)
 - [A spinning drink can](./plugins/copybook/skills/design-tips/references/spinning-drink-can.md)
 - [Claude 3D Builds prompt for a broken part](./plugins/copybook/skills/design-tips/references/3d-builds-broken-part-prompt.md)
+- [Forward deployed engineer practice prompt](./plugins/copybook/skills/codebase-tips/references/forward-deployed-engineer-prompt.md)
 - [Letters that form from ice](./plugins/copybook/skills/design-tips/references/letters-that-form-from-ice.md)
 - [Mac automations: stop, clean, queue, back up](./plugins/copybook/skills/long-run-tips/references/six-mac-automations.md)
 - [Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)

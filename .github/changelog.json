@@ -1674,6 +1674,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.151",
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "practice-forward-deployed-engineer-work-on-your-project",
+          "title": {
+            "en": "Forward deployed engineer practice prompt"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2323,6 +2337,12 @@
       "en": "002f8bb029cf6449",
       "title": {
         "en": "Post-quantum encryption map for your codebase"
+      }
+    },
+    "practice-forward-deployed-engineer-work-on-your-project": {
+      "en": "e76775d4daae5bd4",
+      "title": {
+        "en": "Forward deployed engineer practice prompt"
       }
     },
     "profile-the-5-slowest-spots-instead-of-adding-a-cache": {
