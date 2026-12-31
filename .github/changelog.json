@@ -1702,6 +1702,26 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.153",
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "finish-your-half-built-app-while-you-are-out",
+          "title": {
+            "en": "Finish your half-built app while you're out"
+          }
+        },
+        {
+          "slug": "your-2026-wrapped-from-claude-code",
+          "title": {
+            "en": "Your 2026 Wrapped from Claude Code"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2009,6 +2029,12 @@
       "en": "c53cd155ee6a04a3",
       "title": {
         "en": "Later items from your last 20 Claude Code sessions"
+      }
+    },
+    "finish-your-half-built-app-while-you-are-out": {
+      "en": "1eb1b3f198d0edae",
+      "title": {
+        "en": "Finish your half-built app while you're out"
       }
     },
     "five-design-prompts-from-references-to-polish": {
@@ -2783,6 +2809,12 @@
       "en": "8fe6cebdf9fd555c",
       "title": {
         "en": "Claude Code project instructions from your sessions"
+      }
+    },
+    "your-2026-wrapped-from-claude-code": {
+      "en": "84d98e91d8d8bece",
+      "title": {
+        "en": "Your 2026 Wrapped from Claude Code"
       }
     }
   }

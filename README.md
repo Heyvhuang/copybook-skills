@@ -139,9 +139,9 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 55
+  Design · 1 of 56
   ···················
-  ········•·········
+  ········•··········
   ··················
 
 › Trim our AGENTS.md
@@ -166,7 +166,7 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 180 tips, of the 185 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
+The plugin carries 182 tips, of the 187 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
@@ -253,7 +253,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Design</strong> · 55 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
+<summary><strong>Design</strong> · 56 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -311,12 +311,13 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Title over a spinning planet](./plugins/copybook/skills/design-tips/references/title-over-a-spinning-planet.md)** `title-over-a-spinning-planet`<br>A glowing planet turns behind your name while the letters stay still. |  |
 | **[Two words on flipping tiles](./plugins/copybook/skills/design-tips/references/two-words-on-flipping-tiles.md)** `two-words-on-flipping-tiles`<br>A wave of flipping tiles replaces your first word with the second. |  |
 | **[Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)** `words-for-what-you-explain`<br>You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |  |
+| **[Your 2026 Wrapped from Claude Code](./plugins/copybook/skills/design-tips/references/your-2026-wrapped.md)** `your-2026-wrapped`<br>Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. |  |
 | **[Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)** `your-desk-as-a-3d-game`<br>A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |  |
 
 </details>
 
 <details>
-<summary><strong>Long runs</strong> · 23 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.</summary>
+<summary><strong>Long runs</strong> · 24 tips: multi-agent roles, progress dashboards, handoffs, remote workflows.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -341,6 +342,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 253 |
 | **[Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)** `agent-task-template`<br>An agent that guesses what done means: four lines to fill in, small steps run and logged, a stop when the same fix fails twice. | 197 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result. |  |
+| **[Finish your half-built app while you're out](./plugins/copybook/skills/long-run-tips/references/finish-your-app-while-youre-out.md)** `finish-your-app-while-youre-out`<br>Your app is half done and you're out tonight: agents try it as strangers, fix what stops them and leave one step to go live. |  |
 | **[Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)** `mac-checkup-prompt`<br>It feels slow and you wonder if you need a new one: your AI checks it, asks what you use it for and gives a straight answer. |  |
 | **[poteto's 8-agent team for your project](./plugins/copybook/skills/long-run-tips/references/potetos-8-agent-team.md)** `potetos-8-agent-team`<br>Your agents ask you about every little thing and repeat old mistakes: a team with one job each, where only one can merge. |  |
 
