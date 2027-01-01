@@ -102,9 +102,9 @@ We made up this page as a test. One run on Opus 5.6 took it from the left pictur
 
 ## Play it, then make your own
 
-37 finished pieces are free. Each page has the piece to play and the whole prompt to copy.
+38 finished pieces are free. Each page has the piece to play and the whole prompt to copy.
 
-<a href="https://copybook.page/3d-games/coast-road-at-sunset"><img alt="Race the sunset to a lighthouse. A small teal car with a surfboard on its roof on a coast road at sunset." src=".github/assets/piece-coast-road-at-sunset.webp" width="415"></a> <a href="https://copybook.page/3d-games/your-name-in-balloons"><img alt="Write your name in foil balloons. HELLO in shiny foil balloon letters, rose gold, blue, silver and red, on ribbons." src=".github/assets/piece-your-name-in-balloons.webp" width="415"></a> <a href="https://copybook.page/3d-games/pencil-race"><img alt="Race through a pencil drawing. An old racing car on a country track, all drawn in coloured pencil hatching." src=".github/assets/piece-pencil-race.webp" width="415"></a> <a href="https://copybook.page/3d-games/peel-a-sticker"><img alt="Peel a holographic sticker. Foil and glitter stickers on a brushed metal laptop lid beside a blue sheet, one corner peeling." src=".github/assets/piece-peel-a-sticker.webp" width="415"></a>
+<a href="https://copybook.page/3d-games/coast-road-at-sunset"><img alt="Race the sunset to a lighthouse. A small teal car with a surfboard on its roof on a coast road at sunset." src=".github/assets/piece-coast-road-at-sunset.webp" width="415"></a> <a href="https://copybook.page/3d-games/your-name-in-balloons"><img alt="Write your name in foil balloons. HELLO in shiny foil balloon letters, rose gold, blue, silver and red, on ribbons." src=".github/assets/piece-your-name-in-balloons.webp" width="415"></a> <a href="https://copybook.page/3d-games/tear-off-ticket"><img alt="Print a ticket to anywhere. A cream enamel press with brass teeth releases a torn ferry ticket for the Isle of Skye." src=".github/assets/piece-tear-off-ticket.webp" width="415"></a> <a href="https://copybook.page/3d-games/pencil-race"><img alt="Race through a pencil drawing. An old racing car on a country track, all drawn in coloured pencil hatching." src=".github/assets/piece-pencil-race.webp" width="415"></a>
 
 [Whole gallery](https://copybook.page/3d-games)
 
