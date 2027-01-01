@@ -1,6 +1,6 @@
 # 20 prompts to make your app feel instant
 
-People tap and then wait: your AI picks the few of 20 fixes your app needs, or you copy just the one you want.
+People tap and then wait: your AI picks the few of 20 prompts your app needs, or you copy just the one you want.
 
 ## Steps
 
@@ -16,7 +16,7 @@ The user chose this tip. The steps above are written for a person; do them for t
 - Fill each bracket or placeholder from what the user said, or ask.
 - Step 3 is what the user should end up with.
 
-## All 20 tricks
+## All 20 prompts
 
 ```text
 Look at this app and find where people have to wait. From the 20 tricks below, name the few it needs most and say why. Wait for my yes, then do them one at a time.
@@ -184,7 +184,7 @@ On tap, start loading and move to the new screen with a 200 to 300 ms transition
 
 ## Background
 
-Use these 20 tricks to make your app feel instant. Send all 20 and let your AI pick the ones your app needs, or copy the one you want.
+Use these 20 prompts to make your app feel instant. Send all 20 and let your AI pick the ones your app needs, or copy the one you want.
 
 They change how fast the app feels. To measure what slows it down and fix that, use the [pre-launch speed check](https://copybook.page/t/check-20-things-that-slow-a-vibe-coded-site-down).
 

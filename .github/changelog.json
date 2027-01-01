@@ -1736,6 +1736,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.158",
+      "date": "2027-01-01",
+      "added": [],
+      "changed": [
+        {
+          "slug": "index-your-repo-with-codebase-memory",
+          "title": {
+            "en": "codebase-memory MCP: an index of your repo"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -2184,7 +2198,7 @@
       }
     },
     "index-your-repo-with-codebase-memory": {
-      "en": "61ed16a4196c17cd",
+      "en": "d493ae62b332218b",
       "title": {
         "en": "codebase-memory MCP: an index of your repo"
       }

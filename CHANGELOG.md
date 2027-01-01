@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.154
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.158
 
 **Added**
 
@@ -33,6 +33,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
+- [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
 - [Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)
 - [Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)
 - [Pre-launch check: 25 behind-the-page items](./plugins/copybook/skills/launch-tips/references/pre-launch-25-behind-page-items.md)
