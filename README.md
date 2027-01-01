@@ -72,33 +72,27 @@ Install it one way per agent: the plugin and the skills.sh copy together list ev
 Paste this into Claude Code, in your project:
 
 ```text
-Take the AI look out of this page. Don't touch features, content or section order. Only change the craft.
+Take the AI look out of this page. Keep its features, facts and section order. Change the craft, and any words that could sit on another company's site.
 
-1. Audit: list every sign of AI slop and where it is. Start with purple gradients, glows, gradient text, emoji labels, "New ✨" badges, all-caps labels with wide letter spacing, animations that never stop, spacing that's bigger here and smaller there.
+1. Audit: save a copy of the page first. Then list every sign of AI slop and where it is, worst first. Look for purple gradients, glows, gradient text, emoji labels, "New ✨" badges, all-caps labels with wide letter spacing, animations that never stop, and uneven spacing.
 
-2. Direction: before you change anything, write a five-line direction and wait for my OK:
-Product: one sentence on what it does and who it's for
-Character: two or three concrete words, not clean, modern, sleek, minimal or premium
-World: the setting or material this product naturally belongs to
-Focus: only one or two spots get rich color and detail; everything else stays quiet
-Signature: one small detail only this product would have
+2. Direction: think of three real things this product's customers know, such as a paper form, a tool, a place or a habit. Choose the one that would make the least sense on another company's page, and build the whole page out of it. Before you start, tell me in three lines: the thing, the one spot that gets rich color and detail while everything else stays quiet, and the one small detail only this product would have.
 
-3. Passes: once I confirm, fix it in this order, one thing per pass, finishing the whole page before starting the next: spacing, color, icons, copy, type, layout, details, visuals, motion.
+3. Passes: go through the whole page in this order: spacing, color, icons, copy, type, layout, details, visuals, motion.
 - Spacing: everything on a 4px grid, things of the same kind the same size
 - Color: one slightly tinted neutral scale, three text levels, one accent color. No hue gradients, glows or colored shadows
 - Icons: swap emoji for one set of line icons, same size and stroke width
 - Copy: no exclamation marks, no "Welcome back!" headings, no words like seamless or supercharge
-- Type: font weights 400 and 500 only
-- Motion: remove pointless looping animations, transition-all and hover scale-ups
+- Motion: remove looping animations, transition-all and hover scale-ups
 
-4. Check: swap in another company's product name. If the page still makes sense, it isn't distinctive enough yet. Push World and Signature further.
+4. Check: swap in another company's product name. If the page still makes sense, it isn't distinctive enough yet, so push the real thing and the small detail further. Then open the page 1280 and 390 pixels wide, fix what is cut off or hard to read, and show me before and after, the signs you found, and any you left in and why.
 ```
 
 | Before | After |
 | --- | --- |
-| ![An invoice app’s page in purple, with glows, gradient text and emoji on every label](.github/assets/design-before.webp) | ![The same page on pale paper, with one headline, a paper invoice and the three reminders as a list](.github/assets/design-after.webp) |
+| ![An invoice app’s page in purple, with glows, gradient text and emoji on every label](.github/assets/design-before.webp) | ![The same page in pale green, with one headline and an invoice under three stickers that say ahem, louder each time](.github/assets/design-after.webp) |
 
-We made up this page as a test. One run on Opus 5.6 took it from the left picture to the right one (23 December 2026). [15 more prompts for the same job](https://copybook.page/design), 6 of them with a picture of the result.
+We made up this page as a test. One run on Opus 5.6 took it from the left picture to the right one (1 January 2027). [15 more prompts for the same job](https://copybook.page/design), 6 of them with a picture of the result.
 
 ## Play it, then make your own
 
@@ -139,15 +133,15 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 55
+  Design · 1 of 57
   ···················
-  ········•·········
-  ··················
+  ·········•·········
+  ···················
 
 › Trim our AGENTS.md
-  Codebase · 1 of 36
-  ··················
-  ········•·········
+  Codebase · 1 of 38
+  ···················
+  ········•··········
 ────────────────────────────
   says which one, and why,
   then follows its steps
@@ -166,12 +160,12 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 179 tips, of the 185 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 197K+ saves, as of 1 Jan 2027.
+The plugin carries 181 tips, of the 187 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 193K+ saves, as of 1 Jan 2027.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
 <details>
-<summary><strong>Codebase</strong> · 36 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
+<summary><strong>Codebase</strong> · 38 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -192,9 +186,10 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)** `axiomatic-design-coupling-check`<br>Fixing one bug breaks ten other things: an MIT axiomatic design analysis that says whether your code is coupled. | 1.2K |
 | **[Agent workspace audit](./plugins/copybook/skills/codebase-tips/references/agent-workspace-audit.md)** `agent-workspace-audit`<br>Your agent feels dumber over time: every instruction, skill, MCP and memory marked KEEP or REMOVE, cleared on your OK. | 887 |
 | **[Agent memory tools: 8 repos in 4 kinds](./plugins/copybook/skills/codebase-tips/references/agent-memory-tools-8-repos.md)** `agent-memory-tools-8-repos`<br>No memory of code, notes, sessions or long tasks: 8 repos in those 4 kinds, one of each installed on your OK. | 869 |
-| **[3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)** `3-slimmer-agents-md-plans`<br>AGENTS.md past 200 lines gets followed less: 3 slimmer versions, each more aggressive, nothing lost, shown before changes. | 781 |
+| **[3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)** `3-slimmer-agents-md-plans`<br>AGENTS.md past 200 lines gets followed less: 3 slimmer versions side by side, with the cuts listed, before anything changes. | 781 |
 | **[No compatibility code yet: AGENTS.md rules](./plugins/copybook/skills/codebase-tips/references/no-compatibility-code-yet.md)** `no-compatibility-code-yet`<br>No users yet, but the agent adds compatibility code and migrations: skip both, then docs, tests, smallest change and cleanup. | 756 |
 | **[Claude Code permissions: deny, ask and allow commands](./plugins/copybook/skills/codebase-tips/references/deny-ask-and-allow-permissions.md)** `deny-ask-and-allow-permissions`<br>Claude deleted a config that 'looked unused': risky commands blocked, pushes ask first, routine ones run, deny always wins. | 662 |
+| **[Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)** `ask-before-edge-case-code`<br>The agent codes for races that never happen: one line makes it state the risk and the odds, then wait for your OK. | 598 |
 | **[Repo bloat audit and cut plan](./plugins/copybook/skills/codebase-tips/references/repo-bloat-audit-and-cut-plan.md)** `repo-bloat-audit-and-cut-plan`<br>A vibe-coded repo where every fix breaks two things: 5 bloat sources found, stale configs flagged, a cut plan for your OK. | 516 |
 | **[Claude Code project instructions from your sessions](./plugins/copybook/skills/codebase-tips/references/instructions-from-your-sessions.md)** `instructions-from-your-sessions`<br>Background you re-explain every new session: pulled from your last 20 sessions and written up as project instructions. | 490 |
 | **[Claude Code auto memory review against code](./plugins/copybook/skills/codebase-tips/references/claude-code-memory-review.md)** `claude-code-memory-review`<br>Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. | 475 |
@@ -206,16 +201,17 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Claude Code stuck in a bug-fix loop: 4 rules](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)** `bug-fix-loop-rules`<br>Agents that fix and review go back and forth: stop after two failed fixes, review only this round's changes; 3 of 3 runs vs 0. | 317 |
 | **[Clean Code agent rules: unclebob/ub-mode](./plugins/copybook/skills/codebase-tips/references/ub-mode-clean-code-agent-rules.md)** `ub-mode-clean-code-agent-rules`<br>Your agent's code hides bugs and its tests fool you: a skill it follows on every change, with crapper, dryer and mutator checks. | 312 |
 | **[Forward deployed engineer practice prompt](./plugins/copybook/skills/codebase-tips/references/forward-deployed-engineer-prompt.md)** `forward-deployed-engineer-prompt`<br>You want to be a forward deployed engineer but have no customer: your AI plays one, and you get a page to show in interviews. | 258 |
-| **[Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)** `outdated-claude-md-review`<br>Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | 215 |
+| **[Rule for an outdated CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-rule.md)** `outdated-claude-md-rule`<br>Agents follow an outdated CLAUDE.md over your code: one rule that puts your code first, and names each line that is out of date. | 215 |
 | **[Claude Code repeat mistakes: helpers and lint rules](./plugins/copybook/skills/codebase-tips/references/repeat-mistakes-as-lint-rules.md)** `repeat-mistakes-as-lint-rules`<br>Agent repeats one mistake: right way wrapped in a helper, old pattern banned with an error naming it; 3 of 3 runs vs 1. | 184 |
 | **[Claude Code settings that block .env and key reads](./plugins/copybook/skills/codebase-tips/references/settings-that-block-env-reads.md)** `settings-that-block-env-reads`<br>Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. | 139 |
+| **[Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)** `situation-routing-for-skills`<br>Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. | 116 |
 | **[Claude Code Co-Authored-By off: commits and PRs](./plugins/copybook/skills/codebase-tips/references/claude-code-attribution-off.md)** `claude-code-attribution-off`<br>Claude Code adds Co-Authored-By to commits and a Generated line to PRs: one setting hides both, tested on Claude Code 2.1.333. |  |
 | **[IMPOSSIBLE.md: log failed agent tasks to rerun on new models](./plugins/copybook/skills/codebase-tips/references/impossible-md-for-failed-tasks.md)** `impossible-md-for-failed-tasks`<br>Our Codex task failed 6/6 runs, then passed 6/6 after one skill edit. Log the starting revision, prompt and failed check. |  |
 
 </details>
 
 <details>
-<summary><strong>Review</strong> · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
+<summary><strong>Review</strong> · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -226,7 +222,6 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Two agent builds, blind review](./plugins/copybook/skills/review-tips/references/two-agent-builds-blind-review.md)** `two-agent-builds-blind-review`<br>Reviewers say 'this looks wrong' and prove nothing: two agents build the feature, you get the version that passes everything. | 1.3K |
 | **[iOS simulator UI bug check with iPhone Duo](./plugins/copybook/skills/review-tips/references/ios-simulator-ui-bug-check.md)** `ios-simulator-ui-bug-check`<br>UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. | 972 |
 | **[Perf review: the 5 slowest spots](./plugins/copybook/skills/review-tips/references/perf-review-the-5-slowest-spots.md)** `perf-review-the-5-slowest-spots`<br>Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. | 840 |
-| **[Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)** `agent-rules-cleanup`<br>Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. | 722 |
 | **[AI handover notes about you](./plugins/copybook/skills/review-tips/references/ai-handover-notes-about-you.md)** `ai-handover-notes-about-you`<br>What your AI says about you behind your back: traits, recurring problems and workarounds on one screen, with real examples. | 696 |
 | **[One question before it answers](./plugins/copybook/skills/review-tips/references/one-question-before-it-answers.md)** `one-question-before-it-answers`<br>Ten questions at once get ignored: assumptions, missing info, the usual mistake, then the one question that changes its approach. | 631 |
 | **[Skill backtest against past Codex sessions](./plugins/copybook/skills/review-tips/references/skill-backtest-on-codex-sessions.md)** `skill-backtest-on-codex-sessions`<br>A skill written from memory drifts from how you work: compared with your past sessions, a dry-run diff, a recurring review. | 554 |
@@ -251,7 +246,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Design</strong> · 55 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
+<summary><strong>Design</strong> · 57 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -270,6 +265,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)** `better-visuals-on-opus-5-6`<br>Opus 5.6 keeps pages and graphics simple unless you ask for more: one line for a more polished result, for more tokens and time. | 1.1K |
 | **[Claude Code UI redesign from screenshots](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)** `screenshot-first-ui-rebuild`<br>For crowded pages, Claude Code flags the five biggest layout problems and rebuilds each page with consistent spacing and type. | 1.1K |
 | **[Codex computer use as a local MCP server](./plugins/copybook/skills/design-tips/references/codex-computer-use-as-mcp-server.md)** `codex-computer-use-as-mcp-server`<br>A fast browser for Claude Code: ChatGPT's computer use as a local MCP server, clicking pages and comparing live with local. | 1.1K |
+| **[Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)** `design-prompt-up-to-100-rounds`<br>Opus calls a design done after one pass: a commit per round, the best version kept, even if that's your original. | 765 |
 | **[Claude Code prompt for HTML diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)** `html-page-prompt-more-diagrams`<br>When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | 745 |
 | **[UI/UX audit as a senior designer](./plugins/copybook/skills/design-tips/references/ui-ux-audit-as-a-senior-designer.md)** `ui-ux-audit-as-a-senior-designer`<br>Your interface works but parts of it feel cheap: a designer's review fixes what is wrong and only proposes the biggest changes. | 645 |
 | **[lemo-opuscar: narrated launch films in code](./plugins/copybook/skills/design-tips/references/lemo-opuscar-launch-films.md)** `lemo-opuscar-launch-films`<br>No video model on hand: narration by TTS, music from free sample libraries, every frame in one of 43 styles, 30 to 60 minutes. | 634 |
@@ -286,18 +282,19 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[/learn-taste: design corrections as rules](./plugins/copybook/skills/design-tips/references/learn-taste-design-corrections.md)** `learn-taste-design-corrections`<br>You keep fixing the same design mistakes: each correction in a session turned into a strict rule with reasoning. | 342 |
 | **[5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)** `5-design-prompts`<br>Your site looks like every other AI site: get a DESIGN.md from 10 real sites, 3 mockups to pick from and a harsh score out of 10. | 331 |
 | **[Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)** `pixel-art-rendering-rules`<br>Your sprites are crisp in the file and blurry on screen: textures on Nearest, whole-number scaling, a camera that stops jittering. | 304 |
-| **[Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)** `unslop-prompt`<br>Your page looks AI-made at first glance: get every sign of it listed, then a five-line plan and nine passes, each for your OK. | 238 |
+| **[Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)** `unslop-prompt`<br>Your page looks AI-made at first glance: the glows and emoji go, and it's rebuilt around one real thing your customers know. | 238 |
 | **[703 Opus 5.5 video prompts, one remade for you](./plugins/copybook/skills/design-tips/references/703-video-prompts-one-remade.md)** `703-video-prompts-one-remade`<br>A product video like the viral ones: the 5 of 703 prompts that fit your product, your pick remade as one HTML file. | 212 |
 | **[/ui-research skill for UI references](./plugins/copybook/skills/design-tips/references/ui-research-skill.md)** `ui-research-skill`<br>Agents answer UI questions from memory: this makes yours check 4 to 6 references, label each finding and recommend one answer. | 203 |
 | **[Hallmark: audit and redesign AI-looking pages](./plugins/copybook/skills/design-tips/references/hallmark-audit-and-redesign.md)** `hallmark-audit-and-redesign`<br>A tiny label above every heading gives AI away: one command lists what's wrong with a page, another rebuilds it, content kept. | 185 |
-| **[12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)** `12-named-motions`<br>Asked to make a page move, Claude Code only fades in, counts up and lifts cards: 12 motions by name to drop into the prompt. | 176 |
+| **[12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)** `12-named-motions`<br>Your landing page sits still: your AI picks the one of 12 named motions that suits your product, and keeps the rest quiet. | 176 |
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
 | **[Your 2026 Wrapped from Claude Code](./plugins/copybook/skills/design-tips/references/your-2026-wrapped.md)** `your-2026-wrapped`<br>Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. | 7 |
 | **[20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)** `20-prompts-for-an-instant-feel`<br>People tap and then wait: your AI picks the few of 20 prompts your app needs, or you copy just the one you want. | 5 |
 | **[Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)** `3d-character-from-one-picture`<br>One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |  |
 | **[Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)** `3d-object-that-passes-for-real`<br>Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |  |
-| **[AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)** `aaa-graphics-for-your-ai-game`<br>An AI-made game that looks too cheap to show: better light, materials, shadows and reflections, with the gameplay kept. |  |
+| **[AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)** `aaa-graphics-for-your-ai-game`<br>An AI-made game that looks too cheap to show: better shapes, materials, light and reflections, with the gameplay kept. |  |
+| **[Family tree from real records](./plugins/copybook/skills/design-tips/references/family-tree-from-real-records.md)** `family-tree-from-real-records`<br>A family tree page to explore together, with the record behind every proven line. Plain AI trees pick up strangers. |  |
 | **[A fan of turning cards](./plugins/copybook/skills/design-tips/references/fan-of-turning-cards.md)** `fan-of-turning-cards`<br>A row of cards twists through the air before one turns to face you. |  |
 | **[Fix fake-looking fire in your game](./plugins/copybook/skills/design-tips/references/fix-fake-looking-game-fire.md)** `fix-fake-looking-game-fire`<br>Your fire is a few orange cones: your AI studies a real campfire frame by frame, then redraws yours in your game's own style. |  |
 | **[Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)** `gta-on-your-childhood-street`<br>A game in your browser with the real houses, hills and corner store of your street, from map data and photos. |  |
@@ -346,17 +343,16 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Models and cost</strong> · 18 tips: model pairings, effort, cache timing, leftover quota.</summary>
+<summary><strong>Models and cost</strong> · 17 tips: model pairings, effort, cache timing, leftover quota.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Old-rules review for Astra, by OpenAI's guide](./plugins/copybook/skills/model-tips/references/old-rules-review-for-astra.md)** `old-rules-review-for-astra`<br>Rules from older models make Astra over-read or stop early: the triggers, required reading, checks and stop rules to cut. | 5K |
 | **[Setup review by Anthropic's model guide](./plugins/copybook/skills/model-tips/references/setup-review-by-the-model-guide.md)** `setup-review-by-the-model-guide`<br>The Explore subagent burns big-model quota on reading files: find wrong models and effort levels, each with a config fix to paste. | 3.3K |
 | **[5 /goal prompts for leftover Codex quota](./plugins/copybook/skills/model-tips/references/leftover-quota-5-goal-prompts.md)** `leftover-quota-5-goal-prompts`<br>Quota unused before it resets: a UI/UX audit, a clickable code map, measurable speedups, a workspace and a Codex cleanup. | 2.6K |
 | **[Cache countdown in the status line](./plugins/copybook/skills/model-tips/references/status-line-cache-countdown.md)** `status-line-cache-countdown`<br>The cache expires without warning: the status line shows minutes left, then what the next message re-caches. | 2.5K |
 | **[Think-carefully cleanup for Opus 5.5](./plugins/copybook/skills/model-tips/references/think-carefully-cleanup.md)** `think-carefully-cleanup`<br>Opus 5.5 already thinks before it answers: find rules that push more thinking or needless stops to confirm, with a fix for each. | 2.1K |
 | **[Codex setup review by OpenAI's GPT-6.2 guide](./plugins/copybook/skills/model-tips/references/codex-setup-vs-the-gpt-6-2-guide.md)** `codex-setup-vs-the-gpt-6-2-guide`<br>You max out Astra where Sol would do: check model, effort, subagent rules and AGENTS.md, with a config fix to paste for each. | 1.9K |
-| **[Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)** `gpt-6-3-astra-setup-review`<br>Your prompts, rules and API calls predate GPT-6.3 Astra: find broad style rules and old Pro or Ultrafast configs, a diff for each. | 1.8K |
+| **[Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)** `gpt-6-3-astra-setup-review`<br>Your rules and API calls are older than GPT-6.3 Astra: what makes it over-read, stop early or break, with a diff for each. | 1.8K |
 | **[hillclimb: a cheaper Claude API feature](./plugins/copybook/skills/model-tips/references/hillclimb-a-cheaper-feature.md)** `hillclimb-a-cheaper-feature`<br>Your costliest Claude API feature: a test set first, then cheaper models and lower effort step by step while accuracy holds. | 1.7K |
 | **[Fable 5.2 agent tree with Opus 5.5 and Haiku](./plugins/copybook/skills/model-tips/references/fable-5-2-agent-tree.md)** `fable-5-2-agent-tree`<br>Picking a model and effort per role: Haiku 5.5 finds files and runs tests, Opus 5.5 edits code, Fable on high only if stuck. | 1.3K |
 | **[/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)** `advisor-opus-on-call`<br>$20 plan on Opus by default: Haiku reads, Sonnet works, Opus advises, until Claude Code turns /advisor off on 5 January 2027. | 959 |
@@ -366,7 +362,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Setup check: OpenAI's 5 cheap-harness rules](./plugins/copybook/skills/model-tips/references/openais-5-cheap-harness-rules.md)** `openais-5-cheap-harness-rules`<br>Your setup may cost more than OpenAI's own: get a pass or fail on each of 5 rules, with the file and the one thing to change. | 715 |
 | **[STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)** `state-md-and-new-session-rules`<br>Using up your Claude Code limit: a STATE.md per task, a summary to switch chats at each approved milestone or 200 thousand tokens. | 695 |
 | **[Codex subagents burning quota: Astra rule](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)** `astra-without-default-subagents`<br>Astra burns Codex quota on subagents: rules that spawn them gone, solo by default; 3 of 3 runs vs 0 on one bug fix. | 686 |
-| **[Token waste audit for Claude Code on Opus 5.5](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Where your setup wastes tokens each turn: measured, each instruction line marked Keep, Move or Cut, applied on your OK. | 348 |
+| **[Token waste audit for Claude Code](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)** `claude-code-token-waste-audit`<br>Your setup spends tokens on every turn: the waste found, fixed in a copy and proven on one real job, before you say yes. | 348 |
 | **[6 fixes if Opus 5.6 does its own thing](./plugins/copybook/skills/model-tips/references/6-fixes-for-opus-5-6.md)** `6-fixes-for-opus-5-6`<br>If Claude swaps your task for an easier one or follows rules it made up: six fixes, set up with you one at a time. | 7 |
 
 </details>
@@ -432,7 +428,7 @@ Popular open-source skills for coding agents, rewritten by Copybook. Each loads 
 | **[write-issue-briefs](./plugins/copybook-skills/skills/write-issue-briefs/SKILL.md)** | Sorts open issues and outside PRs into duplicate, needs info, or ready, reproduces bugs on the current code, and turns each ready item into a brief an agent can build from. | [MIT](./plugins/copybook-skills/skills/write-issue-briefs/LICENSE) |
 | **[write-domain-glossary](./plugins/copybook-skills/skills/write-domain-glossary/SKILL.md)** | Writes GLOSSARY.md with one term per concept, the aliases to stop using, and every file where two concepts share one word. | [MIT](./plugins/copybook-skills/skills/write-domain-glossary/LICENSE) |
 | **[stop-destructive-git](./plugins/copybook-skills/skills/stop-destructive-git/SKILL.md)** | Installs a Claude Code PreToolUse hook that parses Bash commands into real tokens and blocks destructive git actions, verified with piped JSON tests. | [MIT](./plugins/copybook-skills/skills/stop-destructive-git/LICENSE) |
-| **[check-skill-before-install](./plugins/copybook-skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and recommends one pick with a proposed install command. | [MIT](./plugins/copybook-skills/skills/check-skill-before-install/LICENSE) |
+| **[check-skill-before-install](./plugins/copybook-skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and suggests an install command only if a skill passes the checks. | [MIT](./plugins/copybook-skills/skills/check-skill-before-install/LICENSE) |
 | **[check-current-docs](./plugins/copybook-skills/skills/check-current-docs/SKILL.md)** | Reads the project lockfile and manifest, checks the official docs or browser guidance for the exact pinned versions, implements the current pattern without deprecated calls, and cites each choice with its URL, version, and date read. | [Apache-2.0](./plugins/copybook-skills/skills/check-current-docs/LICENSE) |
 | **[plan-fixes-for-agents](./plugins/copybook-skills/skills/plan-fixes-for-agents/SKILL.md)** | Audits the repo read-only and writes ranked, self-contained fix plans with exact verification commands so another agent can land each change cold. | [MIT](./plugins/copybook-skills/skills/plan-fixes-for-agents/LICENSE) |
 | **[add-pre-commit-checks](./plugins/copybook-skills/skills/add-pre-commit-checks/SKILL.md)** | Sets up a pre-commit hook that formats staged files, type-checks with the project config, and runs related tests, proven by blocked and fast commits. | [MIT](./plugins/copybook-skills/skills/add-pre-commit-checks/LICENSE) |
@@ -557,7 +553,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[add-agents-md-rules](./standalone/tips/add-agents-md-rules/SKILL.md)** | Agents fill screens with taglines and helper text: one line keeps new screens clear, one weighs users, developers and agents. | [Two AGENTS.md lines: less text, UX/DX/AX](https://copybook.page/t/two-agents-md-lines-for-vibecoders) |
 | **[design-html-pages](./standalone/tips/design-html-pages/SKILL.md)** | When a page reads like a wall of text, show the main ideas in diagrams and keep the details in tooltips and toggles. | [Claude Code prompt for HTML diagrams](https://copybook.page/t/make-html-pages-you-get-at-a-glance) |
 | **[clean-mac-disk](./standalone/tips/clean-mac-disk/SKILL.md)** | Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | [Disk map of dev leftovers](https://copybook.page/t/map-your-disk-before-cleaning-up-dev-leftovers) |
-| **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. | [Outdated CLAUDE.md and AGENTS.md review](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
+| **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: one rule that puts your code first, and names each line that is out of date. | [Rule for an outdated CLAUDE.md](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
 | **[add-writing-rules](./standalone/tips/add-writing-rules/SKILL.md)** | Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md) |
 | **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
 | **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |

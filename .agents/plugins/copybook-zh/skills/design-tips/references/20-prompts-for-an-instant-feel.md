@@ -4,7 +4,7 @@ People tap and then wait: your AI picks the few of 20 prompts your app needs, or
 
 ## Steps
 
-1. Copy the first prompt for all 20, or one trick on its own.
+1. Copy the one that fits the wait your app has, or the first prompt for all 20.
 2. Send it to Claude Code or Codex in your app's project.
 3. You get: The few tricks your app needs most and why, then built one at a time after your yes.
 
@@ -184,7 +184,7 @@ On tap, start loading and move to the new screen with a 200 to 300 ms transition
 
 ## Background
 
-Use these 20 prompts to make your app feel instant. Send all 20 and let your AI pick the ones your app needs, or copy the one you want.
+Use these 20 prompts to make your app feel instant. Copy the one that fits the wait your app has, or send all 20 and let your AI pick.
 
 They change how fast the app feels. To measure what slows it down and fix that, use the [pre-launch speed check](https://copybook.page/t/check-20-things-that-slow-a-vibe-coded-site-down).
 
@@ -232,4 +232,4 @@ Ask your AI for: **page transition**. A short animation covers a short wait.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/make-your-app-feel-instant): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2138356949754286327) on 30 Dec 2026, 5 saves as of 30 Dec 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/make-your-app-feel-instant): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2138356949754286327) on 30 Dec 2026, 5 saves as of 30 Dec 2026. Last check: works on Opus 5.6, 1 Jan 2027. For Claude Code and Codex.

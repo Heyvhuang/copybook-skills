@@ -1,6 +1,6 @@
-# Review · 28 tips
+# Review · 27 tips
 
-Copybook's 28 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
+Copybook's 27 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -11,7 +11,6 @@ Copybook's 28 tips on review. The order is by saves, not by fit: read the whole 
 | two-agent-builds-blind-review | Reviewers say 'this looks wrong' and prove nothing: two agents build the feature, you get the version that passes everything. |
 | ios-simulator-ui-bug-check | UI bugs in your iOS app: main screens tapped through, Duo poses checked if its simulator exists, smallest changes suggested. |
 | perf-review-the-5-slowest-spots | Ask for faster code and you probably get a cache: timings from a profile, one matching fix each, its lines and expected speedup. |
-| agent-rules-cleanup | Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare. |
 | ai-handover-notes-about-you | What your AI says about you behind your back: traits, recurring problems and workarounds on one screen, with real examples. |
 | one-question-before-it-answers | Ten questions at once get ignored: assumptions, missing info, the usual mistake, then the one question that changes its approach. |
 | skill-backtest-on-codex-sessions | A skill written from memory drifts from how you work: compared with your past sessions, a dry-run diff, a recurring review. |

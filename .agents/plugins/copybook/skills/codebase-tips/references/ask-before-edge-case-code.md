@@ -1,12 +1,12 @@
-# Agent rules cleanup by Anthropic's guide
+# Ask before edge-case code: one AGENTS.md line
 
-Rules that once helped can hold the model back: outdated, redundant and conflicting ones found, 3 leaner versions to compare.
+The agent codes for races that never happen: one line makes it state the risk and the odds, then wait for your OK.
 
 ## Steps
 
-1. Copy the prompt with its link.
-2. Send it to Claude Code or Codex in your project.
-3. You get: Three cleaned-up versions side by side, each cutting more than the last, before anything changes.
+1. Copy the line.
+2. Paste it into your AI.
+3. You get: No extra code for problems that only exist in theory until you give your OK.
 
 The user chose this tip. The steps above are written for a person; do them for the user.
 
@@ -16,20 +16,19 @@ The user chose this tip. The steps above are written for a person; do them for t
 - Fill each bracket or placeholder from what the user said, or ask.
 - Step 3 is what the user should end up with.
 
-## Prompt
+## AGENTS.md rule
 
 ```text
-Read this official guide closely. Based on what the current model can do and how I actually work, thoroughly review my global instructions, project config, skills and workflows. Find every rule that's outdated, redundant, conflicting or holding the model back. Have three subagents write three cleaned-up versions, each cutting more than the last. Don't lose a single useful rule. Keep the necessary safeguards, and show me the three versions side by side before you change anything.
-
-https://claude.dev/blog/rethinking-claude-code-best-practices/
+Before you add code for a race condition or security edge case that is unlikely or purely hypothetical, tell me exactly what would go wrong, how likely that is, and how much complexity the extra code adds, in words a 10-year-old could understand. Then wait for my OK. Don't quietly widen the scope to guard against problems that only exist in theory.
 ```
+
+Copybook’s notes for the agent:
+Add these lines to the rules file you read at the start of every task in this project (CLAUDE.md for Claude Code, AGENTS.md for Codex, a file in .cursor/rules for Cursor); create it if there is none.
 
 ## Background
 
-Anthropic's new Claude Code guide says the prompts that used to make models smarter can now hold them back. Even repeating "IMPORTANT" and "MUST" can backfire.
-
-This prompt has your agent read the guide, then review your global instructions, project config, skills and workflows against it. Three subagents each write a cleaned-up version, and you see all three before anything changes.
+Add this line to your AGENTS.md so your agent stops reflexively adding code for race conditions and security issues that will almost never happen.
 
 ## Source
 
-From [Copybook](https://copybook.page/t/clean-up-agent-rules-with-anthropics-claude-code-guide): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2134755175441256504) on 20 Dec 2026, 722 saves as of 21 Dec 2026. For Claude Code and Codex.
+From [Copybook](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases): [posted on X by @Voxyz_ai](https://x.com/Voxyz_ai/status/2113632785759973649) on 23 Oct 2026, 598 saves as of 20 Nov 2026. For Claude Code and Codex.

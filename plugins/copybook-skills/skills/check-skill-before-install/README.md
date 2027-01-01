@@ -2,7 +2,7 @@
 
 For when you want to find a skill for a task, to check if a skill could help, to learn how to do something with an agent, to pick a plugin, or to install a skill.
 
-Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and recommends one pick with a proposed install command.
+Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and suggests an install command only if a skill passes the checks.
 
 ## Install
 

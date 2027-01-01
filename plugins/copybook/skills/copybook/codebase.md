@@ -1,6 +1,6 @@
-# Codebase · 36 tips
+# Codebase · 38 tips
 
-Copybook's 36 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
+Copybook's 38 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -21,9 +21,10 @@ Copybook's 36 tips on codebase. The order is by saves, not by fit: read the whol
 | axiomatic-design-coupling-check | Fixing one bug breaks ten other things: an MIT axiomatic design analysis that says whether your code is coupled. |
 | agent-workspace-audit | Your agent feels dumber over time: every instruction, skill, MCP and memory marked KEEP or REMOVE, cleared on your OK. |
 | agent-memory-tools-8-repos | No memory of code, notes, sessions or long tasks: 8 repos in those 4 kinds, one of each installed on your OK. |
-| 3-slimmer-agents-md-plans | AGENTS.md past 200 lines gets followed less: 3 slimmer versions, each more aggressive, nothing lost, shown before changes. |
+| 3-slimmer-agents-md-plans | AGENTS.md past 200 lines gets followed less: 3 slimmer versions side by side, with the cuts listed, before anything changes. |
 | no-compatibility-code-yet | No users yet, but the agent adds compatibility code and migrations: skip both, then docs, tests, smallest change and cleanup. |
 | deny-ask-and-allow-permissions | Claude deleted a config that 'looked unused': risky commands blocked, pushes ask first, routine ones run, deny always wins. |
+| ask-before-edge-case-code | The agent codes for races that never happen: one line makes it state the risk and the odds, then wait for your OK. |
 | repo-bloat-audit-and-cut-plan | A vibe-coded repo where every fix breaks two things: 5 bloat sources found, stale configs flagged, a cut plan for your OK. |
 | instructions-from-your-sessions | Background you re-explain every new session: pulled from your last 20 sessions and written up as project instructions. |
 | claude-code-memory-review | Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. |
@@ -35,8 +36,9 @@ Copybook's 36 tips on codebase. The order is by saves, not by fit: read the whol
 | bug-fix-loop-rules | Agents that fix and review go back and forth: stop after two failed fixes, review only this round's changes; 3 of 3 runs vs 0. |
 | ub-mode-clean-code-agent-rules | Your agent's code hides bugs and its tests fool you: a skill it follows on every change, with crapper, dryer and mutator checks. |
 | forward-deployed-engineer-prompt | You want to be a forward deployed engineer but have no customer: your AI plays one, and you get a page to show in interviews. |
-| outdated-claude-md-review | Agents follow an outdated CLAUDE.md over your code: its old instructions identified, and a rule that puts code first. |
+| outdated-claude-md-rule | Agents follow an outdated CLAUDE.md over your code: one rule that puts your code first, and names each line that is out of date. |
 | repeat-mistakes-as-lint-rules | Agent repeats one mistake: right way wrapped in a helper, old pattern banned with an error naming it; 3 of 3 runs vs 1. |
 | settings-that-block-env-reads | Claude Code opened in your home folder can read every key: .env, ~/.ssh and ~/.aws reads denied, bypass mode off, sandbox on. |
+| situation-routing-for-skills | Your agent often forgets to use what you install, so you call each by name: the best fit per task, with one line on which and why. |
 | claude-code-attribution-off | Claude Code adds Co-Authored-By to commits and a Generated line to PRs: one setting hides both, tested on Claude Code 2.1.333. |
 | impossible-md-for-failed-tasks | Our Codex task failed 6/6 runs, then passed 6/6 after one skill edit. Log the starting revision, prompt and failed check. |

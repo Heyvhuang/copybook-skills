@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.159
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.160
 
 **Added**
 
@@ -12,6 +12,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [A fan of turning cards](./plugins/copybook/skills/design-tips/references/fan-of-turning-cards.md)
 - [A spinning drink can](./plugins/copybook/skills/design-tips/references/spinning-drink-can.md)
 - [Claude 3D Builds prompt for a broken part](./plugins/copybook/skills/design-tips/references/3d-builds-broken-part-prompt.md)
+- [Family tree from real records](./plugins/copybook/skills/design-tips/references/family-tree-from-real-records.md)
 - [Finish your half-built app while you're out](./plugins/copybook/skills/long-run-tips/references/finish-your-app-while-youre-out.md)
 - [Forward deployed engineer practice prompt](./plugins/copybook/skills/codebase-tips/references/forward-deployed-engineer-prompt.md)
 - [Learn to tell when your AI's code is wrong](./plugins/copybook/skills/review-tips/references/catch-your-ais-wrong-code.md)
@@ -34,15 +35,31 @@ What each version of Copybook's skills added, changed and retired, by week (from
 **Changed**
 
 - [/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)
+- [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
+- [3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)
+- [5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)
+- [AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)
+- [Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)
+- [Claude Code UI redesign from screenshots](./plugins/copybook/skills/design-tips/references/screenshot-first-ui-rebuild.md)
 - [CLAUDE.md old-rules review for Fable 5.2](./plugins/copybook/skills/model-tips/references/old-rules-review-for-fable-5-2.md)
 - [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
+- [Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)
 - [Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)
 - [Hallmark: audit and redesign AI-looking pages](./plugins/copybook/skills/design-tips/references/hallmark-audit-and-redesign.md)
 - [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)
+- [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](./plugins/copybook/skills/writing-tips/references/orwells-6-writing-rules.md)
+- [Play GTA on the street you grew up on](./plugins/copybook/skills/design-tips/references/gta-on-your-childhood-street.md)
 - [Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)
 - [Pre-launch check: 25 behind-the-page items](./plugins/copybook/skills/launch-tips/references/pre-launch-25-behind-page-items.md)
 - [Pre-launch check: 4 test subagents](./plugins/copybook/skills/launch-tips/references/pre-launch-4-test-subagents.md)
 - [Pre-launch check: 6 legal traps](./plugins/copybook/skills/launch-tips/references/pre-launch-check-6-legal-traps.md)
+- [Rule for an outdated CLAUDE.md](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-rule.md)
+- [Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)
+- [Setup review by Anthropic's model guide](./plugins/copybook/skills/model-tips/references/setup-review-by-the-model-guide.md)
+- [Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)
+- [Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)
+- [Token waste audit for Claude Code](./plugins/copybook/skills/model-tips/references/claude-code-token-waste-audit.md)
+- [Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)
 - [Two AGENTS.md lines: less text, UX/DX/AX](./plugins/copybook/skills/design-tips/references/two-agents-md-lines.md)
 - [Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)
 - [Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)
@@ -50,9 +67,8 @@ What each version of Copybook's skills added, changed and retired, by week (from
 **Retired**
 
 - [/claude-api prompt-audit: skill audit for Fable 5.1](https://copybook.page/t/audit-your-skills-with-claude-api-prompt-audit)
-- [Ask before edge-case code: one AGENTS.md line](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases)
-- [Design prompt for Opus 5.6: up to 100 rounds](https://copybook.page/t/run-up-to-100-design-rounds-on-opus-5-6)
-- [Situation routing rules for skills](https://copybook.page/t/route-every-skill-by-situation)
+- [Agent rules cleanup by Anthropic's guide](https://copybook.page/t/clean-up-agent-rules-with-anthropics-claude-code-guide)
+- [Old-rules review for Astra, by OpenAI's guide](https://copybook.page/t/have-astra-review-your-old-rules-against-openais-guide)
 
 ## Week of 21 Dec 2026 · 1.0.94 to 1.0.127
 
@@ -61,12 +77,12 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [11 Google design resources in one prompt](./plugins/copybook/skills/design-tips/references/11-google-design-resources.md)
 - [4-role AI development team for Claude Code](./plugins/copybook/skills/long-run-tips/references/4-role-ai-development-team.md)
 - [AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)
-- [Agent rules cleanup by Anthropic's guide](./plugins/copybook/skills/review-tips/references/agent-rules-cleanup.md)
+- [Agent rules cleanup by Anthropic's guide](https://copybook.page/t/clean-up-agent-rules-with-anthropics-claude-code-guide)
 - [Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)
 - [AI handover notes about you](./plugins/copybook/skills/review-tips/references/ai-handover-notes-about-you.md)
 - [Codex prompt for a faster app](./plugins/copybook/skills/codebase-tips/references/codex-prompt-for-a-faster-app.md)
 - [Design decision page with clickable picks](./plugins/copybook/skills/design-tips/references/clickable-design-decision-page.md)
-- [Design prompt for Opus 5.6: up to 100 rounds](https://copybook.page/t/run-up-to-100-design-rounds-on-opus-5-6)
+- [Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)
 - [Fix fake-looking fire in your game](./plugins/copybook/skills/design-tips/references/fix-fake-looking-game-fire.md)
 - [Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)
 - [One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)
@@ -141,7 +157,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
-- [Ask before edge-case code: one AGENTS.md line](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases)
+- [Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)
 - [Bug-fix loop rules for CLAUDE.md or AGENTS.md](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)
 - [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
 - [Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)
@@ -151,7 +167,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
 - [Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)
 - [Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)
-- [Situation routing rules for skills](https://copybook.page/t/route-every-skill-by-situation)
+- [Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)
 - [STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)
 - [To-dos first in long reports: an AGENTS.md rule](./plugins/copybook/skills/long-run-tips/references/to-dos-first-in-long-reports.md)
 
@@ -162,7 +178,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)
 - [5 design prompts, from references to polish](./plugins/copybook/skills/design-tips/references/5-design-prompts.md)
 - [HTML page prompt: less text, more diagrams](./plugins/copybook/skills/design-tips/references/html-page-prompt-more-diagrams.md)
-- [Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-review.md)
+- [Outdated CLAUDE.md and AGENTS.md review](./plugins/copybook/skills/codebase-tips/references/outdated-claude-md-rule.md)
 - [Overnight market research for startup ideas](./plugins/copybook/skills/launch-tips/references/overnight-startup-idea-research.md)
 - [Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)
 - [STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)

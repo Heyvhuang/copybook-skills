@@ -1807,6 +1807,148 @@
           }
         }
       ]
+    },
+    {
+      "version": "1.0.160",
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "ask-before-adding-code-for-unlikely-edge-cases",
+          "title": {
+            "en": "Ask before edge-case code: one AGENTS.md line"
+          }
+        },
+        {
+          "slug": "family-tree-from-real-records",
+          "title": {
+            "en": "Family tree from real records"
+          }
+        },
+        {
+          "slug": "route-every-skill-by-situation",
+          "title": {
+            "en": "Situation routing rules for skills"
+          }
+        },
+        {
+          "slug": "run-up-to-100-design-rounds-on-opus-5-6",
+          "title": {
+            "en": "Design prompt for Opus 5.6: up to 100 rounds"
+          }
+        }
+      ],
+      "changed": [
+        {
+          "slug": "audit-claude-code-token-waste-on-opus-5-5",
+          "title": {
+            "en": "Token waste audit for Claude Code"
+          }
+        },
+        {
+          "slug": "check-20-things-before-shipping-a-vibe-coded-site",
+          "title": {
+            "en": "Vibe-coded site pre-launch check: 20 page items"
+          }
+        },
+        {
+          "slug": "five-design-prompts-from-references-to-polish",
+          "title": {
+            "en": "5 design prompts, from references to polish"
+          }
+        },
+        {
+          "slug": "make-your-ai-built-game-look-aaa",
+          "title": {
+            "en": "AAA graphics upgrade for an AI-made game"
+          }
+        },
+        {
+          "slug": "make-your-app-feel-instant",
+          "title": {
+            "en": "20 prompts to make your app feel instant"
+          }
+        },
+        {
+          "slug": "name-12-motions-to-make-a-landing-page-move",
+          "title": {
+            "en": "12 named motions for a landing page"
+          }
+        },
+        {
+          "slug": "orwell-writing-rules-for-claude-md-and-agents-md",
+          "title": {
+            "en": "Orwell's 6 writing rules for CLAUDE.md and AGENTS.md"
+          }
+        },
+        {
+          "slug": "review-outdated-claude-md-rules-against-your-code",
+          "title": {
+            "en": "Rule for an outdated CLAUDE.md"
+          }
+        },
+        {
+          "slug": "review-your-setup-with-anthropics-model-guide",
+          "title": {
+            "en": "Setup review by Anthropic's model guide"
+          }
+        },
+        {
+          "slug": "review-your-setup-with-openais-gpt-6-3-astra-guide",
+          "title": {
+            "en": "Setup review by OpenAI's GPT-6.3 Astra guide"
+          }
+        },
+        {
+          "slug": "ride-your-bike-down-your-childhood-street",
+          "title": {
+            "en": "Play GTA on the street you grew up on"
+          }
+        },
+        {
+          "slug": "run-around-your-own-desk-one-inch-tall",
+          "title": {
+            "en": "Run around your own desk, one inch tall"
+          }
+        },
+        {
+          "slug": "screenshot-every-page-then-rebuild-the-ui",
+          "title": {
+            "en": "Claude Code UI redesign from screenshots"
+          }
+        },
+        {
+          "slug": "slim-your-agents-md-with-three-restructure-plans",
+          "title": {
+            "en": "3 slimmer AGENTS.md plans side by side"
+          }
+        },
+        {
+          "slug": "turn-one-picture-into-a-3d-character",
+          "title": {
+            "en": "Turn one picture into a 3D character"
+          }
+        },
+        {
+          "slug": "unslop-prompt-for-pages-that-look-ai-made",
+          "title": {
+            "en": "Unslop prompt for pages that look AI-made"
+          }
+        }
+      ],
+      "retired": [
+        {
+          "slug": "clean-up-agent-rules-with-anthropics-claude-code-guide",
+          "title": {
+            "en": "Agent rules cleanup by Anthropic's guide"
+          }
+        },
+        {
+          "slug": "have-astra-review-your-old-rules-against-openais-guide",
+          "title": {
+            "en": "Old-rules review for Astra, by OpenAI's guide"
+          }
+        }
+      ]
     }
   ],
   "tips": {
@@ -1846,6 +1988,12 @@
         "en": "Project animation by the Claude Motion guide"
       }
     },
+    "ask-before-adding-code-for-unlikely-edge-cases": {
+      "en": "9d933525ccf148bd",
+      "title": {
+        "en": "Ask before edge-case code: one AGENTS.md line"
+      }
+    },
     "ask-gpt-6-pro-for-an-engineer-task-brief": {
       "en": "b7abb90cb503e665",
       "title": {
@@ -1871,9 +2019,9 @@
       }
     },
     "audit-claude-code-token-waste-on-opus-5-5": {
-      "en": "f6c0ce224641dd92",
+      "en": "af34feabf3eb9fc2",
       "title": {
-        "en": "Token waste audit for Claude Code on Opus 5.5"
+        "en": "Token waste audit for Claude Code"
       }
     },
     "audit-what-slows-your-computer-when-agents-run": {
@@ -1949,7 +2097,7 @@
       }
     },
     "check-20-things-before-shipping-a-vibe-coded-site": {
-      "en": "5e01d3857f928be8",
+      "en": "4708e8472c59fe2f",
       "title": {
         "en": "Vibe-coded site pre-launch check: 20 page items"
       }
@@ -2020,12 +2168,6 @@
         "en": "Claude Code settings that block .env and key reads"
       }
     },
-    "clean-up-agent-rules-with-anthropics-claude-code-guide": {
-      "en": "51c183b20de85c80",
-      "title": {
-        "en": "Agent rules cleanup by Anthropic's guide"
-      }
-    },
     "content-team-of-9-skill-sets-in-claude-code": {
       "en": "f4160633a784e6f9",
       "title": {
@@ -2074,6 +2216,12 @@
         "en": "Check today's Git commit history for busywork"
       }
     },
+    "family-tree-from-real-records": {
+      "en": "0e55faf7c536e723",
+      "title": {
+        "en": "Family tree from real records"
+      }
+    },
     "feed-your-agent-11-google-design-resources": {
       "en": "1950aa03ba64c805",
       "title": {
@@ -2111,7 +2259,7 @@
       }
     },
     "five-design-prompts-from-references-to-polish": {
-      "en": "932ead49a89cda64",
+      "en": "31830e8b696b59a1",
       "title": {
         "en": "5 design prompts, from references to polish"
       }
@@ -2198,12 +2346,6 @@
       "en": "bb2447662269b9a7",
       "title": {
         "en": "AI handover notes about you"
-      }
-    },
-    "have-astra-review-your-old-rules-against-openais-guide": {
-      "en": "de258cf47fb7a344",
-      "title": {
-        "en": "Old-rules review for Astra, by OpenAI's guide"
       }
     },
     "have-codex-build-a-clickable-map-of-your-repo": {
@@ -2357,13 +2499,13 @@
       }
     },
     "make-your-ai-built-game-look-aaa": {
-      "en": "b0a4625e79ad6443",
+      "en": "c56157af40e04ff5",
       "title": {
         "en": "AAA graphics upgrade for an AI-made game"
       }
     },
     "make-your-app-feel-instant": {
-      "en": "cab497fc91964a76",
+      "en": "5c9ba35038552a60",
       "title": {
         "en": "20 prompts to make your app feel instant"
       }
@@ -2393,7 +2535,7 @@
       }
     },
     "name-12-motions-to-make-a-landing-page-move": {
-      "en": "bc4be0ab896f5c68",
+      "en": "27ce23b07db57610",
       "title": {
         "en": "12 named motions for a landing page"
       }
@@ -2417,7 +2559,7 @@
       }
     },
     "orwell-writing-rules-for-claude-md-and-agents-md": {
-      "en": "8e74cbc8ff59452d",
+      "en": "67030b31fd9a48cb",
       "title": {
         "en": "Orwell's 6 writing rules for CLAUDE.md and AGENTS.md"
       }
@@ -2555,9 +2697,9 @@
       }
     },
     "review-outdated-claude-md-rules-against-your-code": {
-      "en": "ee7123baecaed537",
+      "en": "e4cf35cf493789c1",
       "title": {
-        "en": "Outdated CLAUDE.md and AGENTS.md review"
+        "en": "Rule for an outdated CLAUDE.md"
       }
     },
     "review-the-days-pushes-with-a-nightly-claude-code-routine": {
@@ -2579,13 +2721,13 @@
       }
     },
     "review-your-setup-with-anthropics-model-guide": {
-      "en": "60e08eff4ec04efb",
+      "en": "b6808a575976abb8",
       "title": {
         "en": "Setup review by Anthropic's model guide"
       }
     },
     "review-your-setup-with-openais-gpt-6-3-astra-guide": {
-      "en": "7ea2874758b2c9a5",
+      "en": "a4199bce0916200a",
       "title": {
         "en": "Setup review by OpenAI's GPT-6.3 Astra guide"
       }
@@ -2597,9 +2739,15 @@
       }
     },
     "ride-your-bike-down-your-childhood-street": {
-      "en": "186eebfd582eef82",
+      "en": "16fbbdae06829cf5",
       "title": {
         "en": "Play GTA on the street you grew up on"
+      }
+    },
+    "route-every-skill-by-situation": {
+      "en": "0b1d4a1bc9debad2",
+      "title": {
+        "en": "Situation routing rules for skills"
       }
     },
     "run-3-checks-before-you-install-any-skill": {
@@ -2621,7 +2769,7 @@
       }
     },
     "run-around-your-own-desk-one-inch-tall": {
-      "en": "bc335117640a7170",
+      "en": "b84dc4042141d362",
       "title": {
         "en": "Run around your own desk, one inch tall"
       }
@@ -2630,6 +2778,12 @@
       "en": "07bc11d4af9bd978",
       "title": {
         "en": "Herdr: one task across Claude and Codex panes"
+      }
+    },
+    "run-up-to-100-design-rounds-on-opus-5-6": {
+      "en": "c967d1e92cb77773",
+      "title": {
+        "en": "Design prompt for Opus 5.6: up to 100 rounds"
       }
     },
     "schedule-a-bedtime-report-of-overnight-tasks": {
@@ -2651,7 +2805,7 @@
       }
     },
     "screenshot-every-page-then-rebuild-the-ui": {
-      "en": "c2c6f505af2a2153",
+      "en": "b1647079a908347c",
       "title": {
         "en": "Claude Code UI redesign from screenshots"
       }
@@ -2699,7 +2853,7 @@
       }
     },
     "slim-your-agents-md-with-three-restructure-plans": {
-      "en": "77c3373f7f30534e",
+      "en": "060d959fd29eea7b",
       "title": {
         "en": "3 slimmer AGENTS.md plans side by side"
       }
@@ -2807,7 +2961,7 @@
       }
     },
     "turn-one-picture-into-a-3d-character": {
-      "en": "af6d83543ce4691e",
+      "en": "6c9ccf0d227a8162",
       "title": {
         "en": "Turn one picture into a 3D character"
       }
@@ -2849,7 +3003,7 @@
       }
     },
     "unslop-prompt-for-pages-that-look-ai-made": {
-      "en": "81f682fff3b8e704",
+      "en": "f78c023fce5da0a7",
       "title": {
         "en": "Unslop prompt for pages that look AI-made"
       }
