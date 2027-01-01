@@ -166,7 +166,7 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 183 tips, of the 188 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 198K+ saves, as of 30 Dec 2026.
+The plugin carries 183 tips, of the 188 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 199K+ saves, as of 1 Jan 2027.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
@@ -244,8 +244,8 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[1:1 on your week from git log and sessions](./plugins/copybook/skills/review-tips/references/1-1-on-your-week-from-git-log.md)** `1-1-on-your-week-from-git-log`<br>Moving this week or just busy: 7 days of git log and sessions, every judgment backed by a commit or conversation, 3 commitments. | 192 |
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 142 |
 | **[Claude Code skills not triggering: audit](./plugins/copybook/skills/review-tips/references/skill-audit-name-only-unused.md)** `skill-audit-name-only-unused`<br>Extra skills cut to bare names: budget raised, descriptions rewritten trigger-first, unused listed; tested on 179 skills. | 79 |
+| **[Learn to tell when your AI's code is wrong](./plugins/copybook/skills/review-tips/references/catch-your-ais-wrong-code.md)** `catch-your-ais-wrong-code`<br>Your AI says it works and you can't tell if it does: one small lesson a day on your own app, until you catch what it missed. | 47 |
 | **[AI code review checklist: 5 checks](./plugins/copybook/skills/review-tips/references/ai-written-code-review-5-checks.md)** `ai-written-code-review-5-checks`<br>An agent's diff can pass its tests and still break things: 5 fresh-session checks, APPROVE or CHANGES; tested on a planted diff. |  |
-| **[Learn to tell when your AI's code is wrong](./plugins/copybook/skills/review-tips/references/catch-your-ais-wrong-code.md)** `catch-your-ais-wrong-code`<br>Your AI says it works and you can't tell if it does: one small lesson a day on your own app, until you catch what it missed. |  |
 | **[Software estimation prompt for roadmaps](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
 | **[Passing-check rule for bugs that AI tests miss](./plugins/copybook/skills/review-tips/references/passing-check-rule.md)** `passing-check-rule`<br>3/3 runs passed with the rule, 0/3 without. Your AI reports each check's command, output and one bug that could still ship. |  |
@@ -297,6 +297,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)** `12-named-motions`<br>Asked to make a page move, Claude Code only fades in, counts up and lifts cards: 12 motions by name to drop into the prompt. | 176 |
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
+| **[Your 2026 Wrapped from Claude Code](./plugins/copybook/skills/design-tips/references/your-2026-wrapped.md)** `your-2026-wrapped`<br>Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. | 7 |
 | **[20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)** `20-prompts-for-an-instant-feel`<br>People tap and then wait: your AI picks the few of 20 fixes your app needs, or you copy just the one you want. | 5 |
 | **[Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)** `3d-character-from-one-picture`<br>One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |  |
 | **[Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)** `3d-object-that-passes-for-real`<br>Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |  |
@@ -312,7 +313,6 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Title over a spinning planet](./plugins/copybook/skills/design-tips/references/title-over-a-spinning-planet.md)** `title-over-a-spinning-planet`<br>A glowing planet turns behind your name while the letters stay still. |  |
 | **[Two words on flipping tiles](./plugins/copybook/skills/design-tips/references/two-words-on-flipping-tiles.md)** `two-words-on-flipping-tiles`<br>A wave of flipping tiles replaces your first word with the second. |  |
 | **[Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)** `words-for-what-you-explain`<br>You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |  |
-| **[Your 2026 Wrapped from Claude Code](./plugins/copybook/skills/design-tips/references/your-2026-wrapped.md)** `your-2026-wrapped`<br>Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. |  |
 | **[Run around your own desk, one inch tall](./plugins/copybook/skills/design-tips/references/your-desk-as-a-3d-game.md)** `your-desk-as-a-3d-game`<br>A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |  |
 
 </details>
@@ -340,10 +340,10 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[AGENTS.md rule: decisions made without asking](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)** `decision-page-for-long-tasks`<br>A summary hides choices: missed work fixed, result-changing ones put on one page, those to confirm in red; 3 of 3 runs vs 0. | 377 |
 | **[Claude Code or Codex /goal for open issues and TODOs overnight](./plugins/copybook/skills/long-run-tips/references/overnight-goal-for-open-issues.md)** `overnight-goal-for-open-issues`<br>3/3 runs passed with the prompt, 0/3 without. Does safe work, moves on if stuck and shows what's done, stuck or your call in HTML. | 314 |
 | **[Goal wrapper and 5 prompts built on it](./plugins/copybook/skills/long-run-tips/references/goal-wrapper-and-5-prompts.md)** `goal-wrapper-and-5-prompts`<br>One preference typed in three places: a goal wrapper, plus prompts for components, parallel runs, review, states and corrections. | 309 |
+| **[Finish your half-built app while you're out](./plugins/copybook/skills/long-run-tips/references/finish-your-app-while-youre-out.md)** `finish-your-app-while-youre-out`<br>Your app is half done and you're out tonight: agents try it as strangers, fix what stops them and leave one step to go live. | 261 |
 | **[One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)** `one-way-door-rules-when-to-ask`<br>Questions you'd only rubber-stamp: work you can undo done and shown after, a stop at anything you can't undo. | 253 |
 | **[Agent task template: goal, done, limits](./plugins/copybook/skills/long-run-tips/references/agent-task-template.md)** `agent-task-template`<br>An agent that guesses what done means: four lines to fill in, small steps run and logged, a stop when the same fix fails twice. | 197 |
 | **[Coordinator skill for Claude Code and Codex](./plugins/copybook/skills/long-run-tips/references/coordinator-for-claude-and-codex.md)** `coordinator-for-claude-and-codex`<br>A job too big for one chat: one agent splits it up, gives the parts to other agents, and tests the combined result. |  |
-| **[Finish your half-built app while you're out](./plugins/copybook/skills/long-run-tips/references/finish-your-app-while-youre-out.md)** `finish-your-app-while-youre-out`<br>Your app is half done and you're out tonight: agents try it as strangers, fix what stops them and leave one step to go live. |  |
 | **[Mac checkup: keep it, fix it or buy a new one](./plugins/copybook/skills/long-run-tips/references/mac-checkup-prompt.md)** `mac-checkup-prompt`<br>It feels slow and you wonder if you need a new one: your AI checks it, asks what you use it for and gives a straight answer. |  |
 | **[poteto's 8-agent team for your project](./plugins/copybook/skills/long-run-tips/references/potetos-8-agent-team.md)** `potetos-8-agent-team`<br>Your agents ask you about every little thing and repeat old mistakes: a team with one job each, where only one can merge. |  |
 
@@ -405,11 +405,11 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Engineer's task brief from GPT-6 Pro](./plugins/copybook/skills/writing-tips/references/task-brief-from-gpt-6-pro.md)** `task-brief-from-gpt-6-pro`<br>Before a task goes to Codex: GPT-6 Pro finds what you haven't thought through and writes a brief an engineer could take. | 1.5K |
 | **[README rewrite prompt and Impeccable polish](./plugins/copybook/skills/writing-tips/references/readme-rewrite-and-polish.md)** `readme-rewrite-and-polish`<br>Rewrite the whole README for first-time readers when a full rewrite is requested. Single-section edits stay local. | 237 |
 | **[Content team of 9 skill sets in Claude Code](./plugins/copybook/skills/writing-tips/references/content-team-of-9-skill-sets.md)** `content-team-of-9-skill-sets`<br>Making content solo: skills for topics, writing, visuals, video, sound and scheduling, installed and tried on one topic. | 176 |
-| **[Your own offline dictation app](./plugins/copybook/skills/writing-tips/references/your-own-offline-dictation-app.md)** `your-own-offline-dictation-app`<br>You want to talk instead of type, with no monthly bill: an app of your own that turns speech into text offline on your Mac. |  |
+| **[Your own offline dictation app](./plugins/copybook/skills/writing-tips/references/your-own-offline-dictation-app.md)** `your-own-offline-dictation-app`<br>You want to talk instead of type, with no monthly bill: an app of your own that turns speech into text offline on your Mac. | 85 |
 
 </details>
 
-Grouped by topic, most saved first; saves counted between 22 Jul and 30 Dec 2026, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul 2026 and 1 Jan 2027, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 

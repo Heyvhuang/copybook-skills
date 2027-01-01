@@ -43,6 +43,7 @@ Copybook's 56 tips on design. The order is by saves, not by fit: read the whole 
 | 12-named-motions | Asked to make a page move, Claude Code only fades in, counts up and lifts cards: 12 motions by name to drop into the prompt. |
 | internet-archive-clips-and-music | A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. |
 | refero-style-prompt | Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. |
+| your-2026-wrapped | Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. |
 | 20-prompts-for-an-instant-feel | People tap and then wait: your AI picks the few of 20 fixes your app needs, or you copy just the one you want. |
 | 3d-character-from-one-picture | One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |
 | 3d-object-that-passes-for-real | Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |
@@ -58,5 +59,4 @@ Copybook's 56 tips on design. The order is by saves, not by fit: read the whole 
 | title-over-a-spinning-planet | A glowing planet turns behind your name while the letters stay still. |
 | two-words-on-flipping-tiles | A wave of flipping tiles replaces your first word with the second. |
 | words-for-what-you-explain | You explain the same thing to your AI the long way: it finds the nine words you were missing and draws them on one page. |
-| your-2026-wrapped | Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. |
 | your-desk-as-a-3d-game | A photo of your desk becomes a 3D game in your browser: you're one inch tall, and your keyboard is something to climb. |
