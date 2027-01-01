@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.158
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.159
 
 **Added**
 
@@ -33,8 +33,12 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
+- [/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)
+- [CLAUDE.md old-rules review for Fable 5.2](./plugins/copybook/skills/model-tips/references/old-rules-review-for-fable-5-2.md)
 - [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
 - [Google search check: 12 items for a live site](./plugins/copybook/skills/launch-tips/references/google-search-check-12-items.md)
+- [Hallmark: audit and redesign AI-looking pages](./plugins/copybook/skills/design-tips/references/hallmark-audit-and-redesign.md)
+- [MIT axiomatic design check for coupled code](./plugins/copybook/skills/codebase-tips/references/axiomatic-design-coupling-check.md)
 - [Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)
 - [Pre-launch check: 25 behind-the-page items](./plugins/copybook/skills/launch-tips/references/pre-launch-25-behind-page-items.md)
 - [Pre-launch check: 4 test subagents](./plugins/copybook/skills/launch-tips/references/pre-launch-4-test-subagents.md)
@@ -42,6 +46,13 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [Two AGENTS.md lines: less text, UX/DX/AX](./plugins/copybook/skills/design-tips/references/two-agents-md-lines.md)
 - [Unslop prompt for pages that look AI-made](./plugins/copybook/skills/design-tips/references/unslop-prompt.md)
 - [Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)
+
+**Retired**
+
+- [/claude-api prompt-audit: skill audit for Fable 5.1](https://copybook.page/t/audit-your-skills-with-claude-api-prompt-audit)
+- [Ask before edge-case code: one AGENTS.md line](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases)
+- [Design prompt for Opus 5.6: up to 100 rounds](https://copybook.page/t/run-up-to-100-design-rounds-on-opus-5-6)
+- [Situation routing rules for skills](https://copybook.page/t/route-every-skill-by-situation)
 
 ## Week of 21 Dec 2026 · 1.0.94 to 1.0.127
 
@@ -55,7 +66,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [AI handover notes about you](./plugins/copybook/skills/review-tips/references/ai-handover-notes-about-you.md)
 - [Codex prompt for a faster app](./plugins/copybook/skills/codebase-tips/references/codex-prompt-for-a-faster-app.md)
 - [Design decision page with clickable picks](./plugins/copybook/skills/design-tips/references/clickable-design-decision-page.md)
-- [Design prompt for Opus 5.6: up to 100 rounds](./plugins/copybook/skills/design-tips/references/design-prompt-up-to-100-rounds.md)
+- [Design prompt for Opus 5.6: up to 100 rounds](https://copybook.page/t/run-up-to-100-design-rounds-on-opus-5-6)
 - [Fix fake-looking fire in your game](./plugins/copybook/skills/design-tips/references/fix-fake-looking-game-fire.md)
 - [Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)
 - [One-line prompt for better Opus 5.6 visuals](./plugins/copybook/skills/design-tips/references/better-visuals-on-opus-5-6.md)
@@ -130,7 +141,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
-- [Ask before edge-case code: one AGENTS.md line](./plugins/copybook/skills/codebase-tips/references/ask-before-edge-case-code.md)
+- [Ask before edge-case code: one AGENTS.md line](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases)
 - [Bug-fix loop rules for CLAUDE.md or AGENTS.md](./plugins/copybook/skills/codebase-tips/references/bug-fix-loop-rules.md)
 - [codebase-memory MCP: an index of your repo](./plugins/copybook/skills/codebase-tips/references/codebase-memory-repo-index.md)
 - [Codex: Astra without default subagents](./plugins/copybook/skills/model-tips/references/astra-without-default-subagents.md)
@@ -140,7 +151,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [One-way door rules for AGENTS.md: when to ask](./plugins/copybook/skills/long-run-tips/references/one-way-door-rules-when-to-ask.md)
 - [Pixel art rendering rules for CLAUDE.md](./plugins/copybook/skills/design-tips/references/pixel-art-rendering-rules.md)
 - [Scope Guard: AGENTS.md rules for small tasks](./plugins/copybook/skills/codebase-tips/references/scope-guard-rules.md)
-- [Situation routing rules for skills](./plugins/copybook/skills/codebase-tips/references/situation-routing-for-skills.md)
+- [Situation routing rules for skills](https://copybook.page/t/route-every-skill-by-situation)
 - [STATE.md and new-session rules for CLAUDE.md](./plugins/copybook/skills/model-tips/references/state-md-and-new-session-rules.md)
 - [To-dos first in long reports: an AGENTS.md rule](./plugins/copybook/skills/long-run-tips/references/to-dos-first-in-long-reports.md)
 
@@ -214,7 +225,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
-- [/claude-api prompt-audit: skill audit for Fable 5.1](./plugins/copybook/skills/review-tips/references/claude-api-prompt-audit.md)
+- [/claude-api prompt-audit: skill audit for Fable 5.1](https://copybook.page/t/audit-your-skills-with-claude-api-prompt-audit)
 - [Progress dashboard subagent for long tasks](./plugins/copybook/skills/long-run-tips/references/progress-dashboard-subagent.md)
 
 ## 1.0.0 · First public version

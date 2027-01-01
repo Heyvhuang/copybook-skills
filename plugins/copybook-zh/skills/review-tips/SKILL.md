@@ -1,17 +1,17 @@
 ---
 name: review-tips
-description: "Review · 29 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
+description: "Review · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Review · 29 tips
+# Review · 28 tips
 
-Copybook's 29 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 28 tips on review, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 183 tips.
+- If none fits, say so and suggest copybook, which looks through all 179 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -27,7 +27,6 @@ Copybook's 29 tips on review, most saved first. Each tip's text, where it goes a
 | [One question before it answers](references/one-question-before-it-answers.md) `one-question-before-it-answers` | Ten questions at once get ignored: assumptions, missing info, the usual mistake, then the one question that changes its approach. |
 | [Skill backtest against past Codex sessions](references/skill-backtest-on-codex-sessions.md) `skill-backtest-on-codex-sessions` | A skill written from memory drifts from how you work: compared with your past sessions, a dry-run diff, a recurring review. |
 | [Code and direction review prompts](references/code-and-direction-review.md) `code-and-direction-review` | Code too complicated, or busy a long time with no clear direction: one finds what needn't exist, one rechecks the direction. |
-| [/claude-api prompt-audit: skill audit for Fable 5.1](references/claude-api-prompt-audit.md) `claude-api-prompt-audit` | Skills for older models misfire on Fable 5.1: duplicate rules, dead commands and old model names listed, with a diff. |
 | [MCP tasks and elicitation check](references/mcp-tasks-and-elicitation-check.md) `mcp-tasks-and-elicitation-check` | MCP tools that run for minutes or act without asking: each problem named, with what happens now and the smallest change. |
 | [Check today's Git commit history for busywork](references/fake-busy-check.md) `fake-busy-check` | 3/3 runs passed with the prompt, 0/3 without. Asks up to 5 blunt questions on your Git history, then picks tomorrow's first task. |
 | [Nightly routine reviewing the day's pushes](references/nightly-push-review-routine.md) `nightly-push-review-routine` | Today's pushes to main, reviewed while you sleep: a draft PR per bug with a test that fails first, in the cloud, laptop closed. |

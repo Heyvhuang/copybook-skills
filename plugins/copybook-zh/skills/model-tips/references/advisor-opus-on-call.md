@@ -64,7 +64,7 @@ Launch with `claude --model sonnet --advisor opus` to make Opus an advisor on th
 
 Opus reads the whole session and gives advice. Sonnet still writes the code.
 
-The advisor docs, with the setting that keeps `/advisor` on after Claude Code turns it off for Claude subscriptions: https://code.claude.com/docs/en/advisor
+To keep `/advisor` after 5 January, set `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1` and restart Claude Code (2.1.353 or later). Docs: https://code.claude.com/docs/en/advisor
 
 The original text is in an image.
 

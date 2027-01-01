@@ -2,8 +2,10 @@
 
 A tip comes into these plugins when its post gives text an agent can carry out: a prompt, rules, a setup. Installation-only entries and selected reading guides stay on the site. The following articles are outside the plugin catalogue:
 
+- [Ask before edge-case code: one AGENTS.md line](https://copybook.page/t/ask-before-adding-code-for-unlikely-edge-cases) (retired)
 - [Mod request for Claude Code itself](https://copybook.page/t/ask-claude-code-to-build-a-mod-for-itself) (retired)
 - [Whole-project audit with ASCII diagrams](https://copybook.page/t/audit-your-messiest-project-on-fable-5-2) (retired)
+- [/claude-api prompt-audit: skill audit for Fable 5.1](https://copybook.page/t/audit-your-skills-with-claude-api-prompt-audit)
 - [A designer's landing-page skill](https://copybook.page/t/build-a-landing-page-with-a-designers-skill) (retired)
 - [Camera moves to name in video prompts](https://copybook.page/t/camera-moves-to-name-in-video-prompts) (retired)
 - [Rules check for Sol and Luna after Astra cleanup](https://copybook.page/t/check-astra-rule-cleanups-still-work-for-sol-and-luna) (retired)
@@ -28,8 +30,10 @@ A tip comes into these plugins when its post gives text an agent can carry out: 
 - [Mac disk reconciliation for hidden usage](https://copybook.page/t/reconcile-your-mac-disk-to-find-hidden-usage) (retired)
 - [One line against AI prose](https://copybook.page/t/remove-mannered-prose-with-one-line) (retired)
 - [Setup review by the Opus 5.5 cost guide](https://copybook.page/t/review-your-setup-with-the-opus-5-5-cost-guide) (retired)
+- [Situation routing rules for skills](https://copybook.page/t/route-every-skill-by-situation) (retired)
 - [Delete-first prompt for your messiest project](https://copybook.page/t/run-a-delete-first-pass-when-a-new-model-drops) (retired)
 - [Herdr overnight: Opus 5.5 builds, Sol reviews](https://copybook.page/t/run-opus-5-5-overnight-with-a-sol-reviewer-in-herdr) (retired)
+- [Design prompt for Opus 5.6: up to 100 rounds](https://copybook.page/t/run-up-to-100-design-rounds-on-opus-5-6) (retired)
 - [Claude's official security plugin](https://copybook.page/t/scan-your-repo-with-the-claude-security-plugin)
 - [Awwwards scoring loop](https://copybook.page/t/score-sites-on-the-awwwards-sheet-until-7-5) (retired)
 - [Open-Source Scout and Closer prompts](https://copybook.page/t/search-github-first-and-finish-the-whole-job) (retired)

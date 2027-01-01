@@ -1750,6 +1750,63 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.159",
+      "date": "2027-01-01",
+      "added": [],
+      "changed": [
+        {
+          "slug": "audit-and-redesign-ai-looking-pages-with-hallmark",
+          "title": {
+            "en": "Hallmark: audit and redesign AI-looking pages"
+          }
+        },
+        {
+          "slug": "check-coupling-with-an-axiomatic-design-matrix",
+          "title": {
+            "en": "MIT axiomatic design check for coupled code"
+          }
+        },
+        {
+          "slug": "learn-strategic-programming-with-the-teach-skill",
+          "title": {
+            "en": "/teach: strategic programming on your project"
+          }
+        },
+        {
+          "slug": "review-old-rules-with-anthropics-fable-5-2-guide",
+          "title": {
+            "en": "CLAUDE.md old-rules review for Fable 5.2"
+          }
+        }
+      ],
+      "retired": [
+        {
+          "slug": "ask-before-adding-code-for-unlikely-edge-cases",
+          "title": {
+            "en": "Ask before edge-case code: one AGENTS.md line"
+          }
+        },
+        {
+          "slug": "audit-your-skills-with-claude-api-prompt-audit",
+          "title": {
+            "en": "/claude-api prompt-audit: skill audit for Fable 5.1"
+          }
+        },
+        {
+          "slug": "route-every-skill-by-situation",
+          "title": {
+            "en": "Situation routing rules for skills"
+          }
+        },
+        {
+          "slug": "run-up-to-100-design-rounds-on-opus-5-6",
+          "title": {
+            "en": "Design prompt for Opus 5.6: up to 100 rounds"
+          }
+        }
+      ]
     }
   ],
   "tips": {
@@ -1789,12 +1846,6 @@
         "en": "Project animation by the Claude Motion guide"
       }
     },
-    "ask-before-adding-code-for-unlikely-edge-cases": {
-      "en": "9d933525ccf148bd",
-      "title": {
-        "en": "Ask before edge-case code: one AGENTS.md line"
-      }
-    },
     "ask-gpt-6-pro-for-an-engineer-task-brief": {
       "en": "b7abb90cb503e665",
       "title": {
@@ -1808,7 +1859,7 @@
       }
     },
     "audit-and-redesign-ai-looking-pages-with-hallmark": {
-      "en": "fcc85981c243b72a",
+      "en": "fcc5381ca9c65801",
       "title": {
         "en": "Hallmark: audit and redesign AI-looking pages"
       }
@@ -1841,12 +1892,6 @@
       "en": "80d23bbb0b030148",
       "title": {
         "en": "Agent workspace audit"
-      }
-    },
-    "audit-your-skills-with-claude-api-prompt-audit": {
-      "en": "58069b87f3fc48cf",
-      "title": {
-        "en": "/claude-api prompt-audit: skill audit for Fable 5.1"
       }
     },
     "backtest-a-skill-against-your-past-sessions": {
@@ -1928,7 +1973,7 @@
       }
     },
     "check-coupling-with-an-axiomatic-design-matrix": {
-      "en": "031803484df87791",
+      "en": "e5c89f9a5b126aa9",
       "title": {
         "en": "MIT axiomatic design check for coupled code"
       }
@@ -2240,7 +2285,7 @@
       }
     },
     "learn-strategic-programming-with-the-teach-skill": {
-      "en": "168b517d802d6a65",
+      "en": "212baa63041e42b7",
       "title": {
         "en": "/teach: strategic programming on your project"
       }
@@ -2504,7 +2549,7 @@
       }
     },
     "review-old-rules-with-anthropics-fable-5-2-guide": {
-      "en": "04a01648a125be0d",
+      "en": "57186c4c5c8e44ae",
       "title": {
         "en": "CLAUDE.md old-rules review for Fable 5.2"
       }
@@ -2557,12 +2602,6 @@
         "en": "Play GTA on the street you grew up on"
       }
     },
-    "route-every-skill-by-situation": {
-      "en": "0b1d4a1bc9debad2",
-      "title": {
-        "en": "Situation routing rules for skills"
-      }
-    },
     "run-3-checks-before-you-install-any-skill": {
       "en": "0c077a005a30a05d",
       "title": {
@@ -2591,12 +2630,6 @@
       "en": "07bc11d4af9bd978",
       "title": {
         "en": "Herdr: one task across Claude and Codex panes"
-      }
-    },
-    "run-up-to-100-design-rounds-on-opus-5-6": {
-      "en": "c967d1e92cb77773",
-      "title": {
-        "en": "Design prompt for Opus 5.6: up to 100 rounds"
       }
     },
     "schedule-a-bedtime-report-of-overnight-tasks": {
