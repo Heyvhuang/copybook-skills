@@ -11,11 +11,11 @@ Copybook's 13 tips on launch, most saved first. Each tip's text, where it goes a
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 181 tips.
+- If none fits, say so and suggest copybook, which looks through all 183 tips.
 
 | Tip | What it does |
 | --- | --- |
-| [Vibe-coded site pre-launch check: 20 page items](references/pre-launch-site-check-20-items.md) `pre-launch-site-check-20-items` | Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details. |
+| [Vibe-coded site pre-launch check: 20 page items](references/pre-launch-site-check-20-items.md) `pre-launch-site-check-20-items` | Your vibe-coded site is about to go live: one launch check fixes design, mobile layout, broken buttons, links and error states. |
 | [Pre-launch check: 20 things that slow a site](references/pre-launch-check-site-speed.md) `pre-launch-check-site-speed` | A vibe-coded site that loads slowly: images, fonts, frontend, database, APIs and servers, fixed in one pass and re-measured. |
 | [Pre-launch check: 4 test subagents](references/pre-launch-4-test-subagents.md) `pre-launch-4-test-subagents` | Try to break it yourself first: 16 questions on security, data, flows and environment, issues ranked by severity, then fixed. |
 | [A free tool page for users from Google search](references/free-tool-page-for-google-search.md) `free-tool-page-for-google-search` | Users from Google search: 3 free tools people already search for, your pick built as an SEO page with one button to your app. |

@@ -1,17 +1,17 @@
 ---
 name: codebase-tips
-description: "Codebase · 38 tips: repo index and map, coding principles, AGENTS.md, scope rules."
+description: "Codebase · 39 tips: repo index and map, coding principles, AGENTS.md, scope rules."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Codebase · 38 tips
+# Codebase · 39 tips
 
-Copybook's 38 tips on codebase, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 39 tips on codebase, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 181 tips.
+- If none fits, say so and suggest copybook, which looks through all 183 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -41,6 +41,7 @@ Copybook's 38 tips on codebase, most saved first. Each tip's text, where it goes
 | [Claude Code auto memory review against code](references/claude-code-memory-review.md) `claude-code-memory-review` | Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. |
 | [Codex prompt for a faster app](references/codex-prompt-for-a-faster-app.md) `codex-prompt-for-a-faster-app` | Your app is slow: Codex is dared to find and fix a 50x speedup Claude won't share; one API endpoint came back 323x faster. |
 | [Skill for repeat work, from 30 days of chats](references/skill-for-repeat-work.md) `skill-for-repeat-work` | You explain the same tasks to your AI again and again: the one that costs you the most time becomes a skill you call by name. |
+| [Prompts picked for your project](references/prompts-picked-for-your-project.md) `prompts-picked-for-your-project` | You don't know what to ask your AI next: up to three prompts that fit your project, each with the file and line that needs it. |
 | [\~/.codex and \~/.claude sorted before cleanup](references/codex-and-claude-sorted.md) `codex-and-claude-sorted` | A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. |
 | [Mod ideas from your last 20 sessions](references/mod-ideas-from-20-sessions.md) `mod-ideas-from-20-sessions` | Requests you repeat, commands you stop or undo, how you check changes: ranked by how much each would help, your words quoted. |
 | [/teach: strategic programming on your project](references/teach-strategic-programming.md) `teach-strategic-programming` | AI writes the code now, so you plan it: a lesson page built on your own project, with a quiz and a task your AI marks. |

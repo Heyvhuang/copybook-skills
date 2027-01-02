@@ -1,6 +1,6 @@
-# Codebase · 38 tips
+# Codebase · 39 tips
 
-Copybook's 38 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
+Copybook's 39 tips on codebase. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../codebase-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -30,6 +30,7 @@ Copybook's 38 tips on codebase. The order is by saves, not by fit: read the whol
 | claude-code-memory-review | Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. |
 | codex-prompt-for-a-faster-app | Your app is slow: Codex is dared to find and fix a 50x speedup Claude won't share; one API endpoint came back 323x faster. |
 | skill-for-repeat-work | You explain the same tasks to your AI again and again: the one that costs you the most time becomes a skill you call by name. |
+| prompts-picked-for-your-project | You don't know what to ask your AI next: up to three prompts that fit your project, each with the file and line that needs it. |
 | codex-and-claude-sorted | A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. |
 | mod-ideas-from-20-sessions | Requests you repeat, commands you stop or undo, how you check changes: ranked by how much each would help, your words quoted. |
 | teach-strategic-programming | AI writes the code now, so you plan it: a lesson page built on your own project, with a quiz and a task your AI marks. |

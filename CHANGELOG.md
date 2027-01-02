@@ -2,10 +2,11 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.161
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.162
 
 **Added**
 
+- ["1000x better" prompt with blind rounds](./plugins/copybook/skills/design-tips/references/1000x-better-prompt.md)
 - [20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)
 - [3 skills: principles, goals and research](./plugins/copybook/skills/codebase-tips/references/principles-goals-research.md)
 - [6 fixes if Opus 5.6 does its own thing](./plugins/copybook/skills/model-tips/references/6-fixes-for-opus-5-6.md)
@@ -22,6 +23,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 - [MCP tasks and elicitation check](./plugins/copybook/skills/review-tips/references/mcp-tasks-and-elicitation-check.md)
 - [Page of words for what you keep explaining](./plugins/copybook/skills/design-tips/references/words-for-what-you-explain.md)
 - [poteto's 8-agent team for your project](./plugins/copybook/skills/long-run-tips/references/potetos-8-agent-team.md)
+- [Prompts picked for your project](./plugins/copybook/skills/codebase-tips/references/prompts-picked-for-your-project.md)
 - [See what your AI remembers about you](./plugins/copybook/skills/review-tips/references/what-your-ai-remembers-about-you.md)
 - [Skill for repeat work, from 30 days of chats](./plugins/copybook/skills/codebase-tips/references/skill-for-repeat-work.md)
 - [Title made of glass shards](./plugins/copybook/skills/design-tips/references/title-made-of-glass-shards.md)

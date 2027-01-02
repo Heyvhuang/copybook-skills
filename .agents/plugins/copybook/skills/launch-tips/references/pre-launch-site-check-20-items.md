@@ -1,6 +1,6 @@
 # Vibe-coded site pre-launch check: 20 page items
 
-Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details.
+Your vibe-coded site is about to go live: one launch check fixes design, mobile layout, broken buttons, links and error states.
 
 ## Steps
 

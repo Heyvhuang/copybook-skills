@@ -1,6 +1,6 @@
-# Design · 57 tips
+# Design · 58 tips
 
-Copybook's 57 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
+Copybook's 58 tips on design. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../design-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -26,6 +26,7 @@ Copybook's 57 tips on design. The order is by saves, not by fit: read the whole 
 | clickable-design-decision-page | You never know what you want until you see it: each choice your prompt left out, shown beside the rejected options to pick from. |
 | 4-starts-for-code-only-animation | An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. |
 | awesome-design-md-shadcn-skill | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
+| 1000x-better-prompt | You ask for better and get one pass: up to 20 changes on a copy, each kept only if a fresh agent picks it blind. |
 | component-stress-test | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
 | 11-google-design-resources | Your agent lacks a designer's taste: Google's free design guides and skills checked, rules written into DESIGN.md and CLAUDE.md. |
 | 3d-builds-broken-part-prompt | A part broke and nobody sells it anymore: a 3D model of a new one from a photo, its guessed sizes listed and a small test piece. |

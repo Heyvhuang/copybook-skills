@@ -1,17 +1,17 @@
 ---
 name: design-tips
-description: "Design · 57 tips: image-first pages, motion libraries, reference sites, design skills."
+description: "Design · 58 tips: image-first pages, motion libraries, reference sites, design skills."
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Design · 57 tips
+# Design · 58 tips
 
-Copybook's 57 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
+Copybook's 58 tips on design, most saved first. Each tip's text, where it goes and what the user should get are in its file in references/.
 
 - If the user names a tip, use that tip. If they describe a task, choose the tip that best meets their goal and constraints from those that work with the agent doing the work. If several fit equally well, choose one. Tell the user in one sentence which tip you picked and why, then read its file and follow it. If another tip also fits and would materially change the approach or result, name it and say how it differs.
 - If the user said nothing, show them the list below (each tip's name and what it does) and ask which to use.
-- If none fits, say so and suggest copybook, which looks through all 181 tips.
+- If none fits, say so and suggest copybook, which looks through all 183 tips.
 
 | Tip | What it does |
 | --- | --- |
@@ -37,6 +37,7 @@ Copybook's 57 tips on design, most saved first. Each tip's text, where it goes a
 | [Design decision page with clickable picks](references/clickable-design-decision-page.md) `clickable-design-decision-page` | You never know what you want until you see it: each choice your prompt left out, shown beside the rejected options to pick from. |
 | [4 starting points for a code-only animation](references/4-starts-for-code-only-animation.md) `4-starts-for-code-only-animation` | An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. |
 | [awesome-design-md and the shadcn skill](references/awesome-design-md-shadcn-skill.md) `awesome-design-md-shadcn-skill` | Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. |
+| ["1000x better" prompt with blind rounds](references/1000x-better-prompt.md) `1000x-better-prompt` | You ask for better and get one pass: up to 20 changes on a copy, each kept only if a fresh agent picks it blind. |
 | [Component stress test in every state](references/component-stress-test.md) `component-stress-test` | Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. |
 | [11 Google design resources in one prompt](references/11-google-design-resources.md) `11-google-design-resources` | Your agent lacks a designer's taste: Google's free design guides and skills checked, rules written into DESIGN.md and CLAUDE.md. |
 | [Claude 3D Builds prompt for a broken part](references/3d-builds-broken-part-prompt.md) `3d-builds-broken-part-prompt` | A part broke and nobody sells it anymore: a 3D model of a new one from a photo, its guessed sizes listed and a small test piece. |

@@ -133,14 +133,14 @@ copybook ───────────────────
   ·······•·····
 
 › This page looks AI-made
-  Design · 1 of 57
-  ···················
-  ·········•·········
+  Design · 1 of 58
+  ····················
+  ········•··········
   ···················
 
 › Trim our AGENTS.md
-  Codebase · 1 of 38
-  ···················
+  Codebase · 1 of 39
+  ····················
   ········•··········
 ────────────────────────────
   says which one, and why,
@@ -160,12 +160,12 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 181 tips, of the 187 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 193K+ saves, as of 1 Jan 2027.
+The plugin carries 183 tips, of the 189 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 194K+ saves, as of 2 Jan 2027.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
 <details>
-<summary><strong>Codebase</strong> · 38 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
+<summary><strong>Codebase</strong> · 39 tips: repo index and map, coding principles, AGENTS.md, scope rules.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -195,6 +195,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Claude Code auto memory review against code](./plugins/copybook/skills/codebase-tips/references/claude-code-memory-review.md)** `claude-code-memory-review`<br>Claude Code feels dumber the longer you use it: stale or unverified memory notes quoted, smallest change suggested for each. | 475 |
 | **[Codex prompt for a faster app](./plugins/copybook/skills/codebase-tips/references/codex-prompt-for-a-faster-app.md)** `codex-prompt-for-a-faster-app`<br>Your app is slow: Codex is dared to find and fix a 50x speedup Claude won't share; one API endpoint came back 323x faster. | 465 |
 | **[Skill for repeat work, from 30 days of chats](./plugins/copybook/skills/codebase-tips/references/skill-for-repeat-work.md)** `skill-for-repeat-work`<br>You explain the same tasks to your AI again and again: the one that costs you the most time becomes a skill you call by name. | 441 |
+| **[Prompts picked for your project](./plugins/copybook/skills/codebase-tips/references/prompts-picked-for-your-project.md)** `prompts-picked-for-your-project`<br>You don't know what to ask your AI next: up to three prompts that fit your project, each with the file and line that needs it. | 424 |
 | **[\~/.codex and \~/.claude sorted before cleanup](./plugins/copybook/skills/codebase-tips/references/codex-and-claude-sorted.md)** `codex-and-claude-sorted`<br>A cleanup that could delete your chats: items sorted Keep, History, Work, Clearable or Unknown, each command approved by you. | 367 |
 | **[Mod ideas from your last 20 sessions](./plugins/copybook/skills/codebase-tips/references/mod-ideas-from-20-sessions.md)** `mod-ideas-from-20-sessions`<br>Requests you repeat, commands you stop or undo, how you check changes: ranked by how much each would help, your words quoted. | 354 |
 | **[/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)** `teach-strategic-programming`<br>AI writes the code now, so you plan it: a lesson page built on your own project, with a quiz and a task your AI marks. | 326 |
@@ -246,7 +247,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Design</strong> · 57 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
+<summary><strong>Design</strong> · 58 tips: image-first pages, motion libraries, reference sites, design skills.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -272,6 +273,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Design decision page with clickable picks](./plugins/copybook/skills/design-tips/references/clickable-design-decision-page.md)** `clickable-design-decision-page`<br>You never know what you want until you see it: each choice your prompt left out, shown beside the rejected options to pick from. | 621 |
 | **[4 starting points for a code-only animation](./plugins/copybook/skills/design-tips/references/4-starts-for-code-only-animation.md)** `4-starts-for-code-only-animation`<br>An animation you love, a one-line idea, a character image or an art style: a prompt for each, one HTML file rendered, plus sound. | 589 |
 | **[awesome-design-md and the shadcn skill](./plugins/copybook/skills/design-tips/references/awesome-design-md-shadcn-skill.md)** `awesome-design-md-shadcn-skill`<br>Pages still look like default shadcn: a Stripe or Linear style DESIGN.md, every component restyled, a design system page too. | 538 |
+| **["1000x better" prompt with blind rounds](./plugins/copybook/skills/design-tips/references/1000x-better-prompt.md)** `1000x-better-prompt`<br>You ask for better and get one pass: up to 20 changes on a copy, each kept only if a fresh agent picks it blind. | 527 |
 | **[Component stress test in every state](./plugins/copybook/skills/design-tips/references/component-stress-test.md)** `component-stress-test`<br>Sample data proves little: the real component rendered in every state that matters, fixed only where a failure reproduces. | 487 |
 | **[11 Google design resources in one prompt](./plugins/copybook/skills/design-tips/references/11-google-design-resources.md)** `11-google-design-resources`<br>Your agent lacks a designer's taste: Google's free design guides and skills checked, rules written into DESIGN.md and CLAUDE.md. | 466 |
 | **[Claude 3D Builds prompt for a broken part](./plugins/copybook/skills/design-tips/references/3d-builds-broken-part-prompt.md)** `3d-builds-broken-part-prompt`<br>A part broke and nobody sells it anymore: a 3D model of a new one from a photo, its guessed sizes listed and a small test piece. | 437 |
@@ -372,7 +374,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 | Tip | Saves |
 | :-- | :-: |
-| **[Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)** `pre-launch-site-check-20-items`<br>Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details. | 6.9K |
+| **[Vibe-coded site pre-launch check: 20 page items](./plugins/copybook/skills/launch-tips/references/pre-launch-site-check-20-items.md)** `pre-launch-site-check-20-items`<br>Your vibe-coded site is about to go live: one launch check fixes design, mobile layout, broken buttons, links and error states. | 6.9K |
 | **[Pre-launch check: 20 things that slow a site](./plugins/copybook/skills/launch-tips/references/pre-launch-check-site-speed.md)** `pre-launch-check-site-speed`<br>A vibe-coded site that loads slowly: images, fonts, frontend, database, APIs and servers, fixed in one pass and re-measured. | 3.2K |
 | **[Pre-launch check: 4 test subagents](./plugins/copybook/skills/launch-tips/references/pre-launch-4-test-subagents.md)** `pre-launch-4-test-subagents`<br>Try to break it yourself first: 16 questions on security, data, flows and environment, issues ranked by severity, then fixed. | 2.1K |
 | **[A free tool page for users from Google search](./plugins/copybook/skills/launch-tips/references/free-tool-page-for-google-search.md)** `free-tool-page-for-google-search`<br>Users from Google search: 3 free tools people already search for, your pick built as an SEO page with one button to your app. | 1.5K |
@@ -401,7 +403,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 
 </details>
 
-Grouped by topic, most saved first; saves counted between 22 Jul 2026 and 1 Jan 2027, each tip's date in its file.
+Grouped by topic, most saved first; saves counted between 22 Jul 2026 and 2 Jan 2027, each tip's date in its file.
 
 The words the tips use are in the [glossary](docs/glossary.md); the tips that stay on copybook.page are listed in [scope](docs/scope.md).
 
@@ -554,7 +556,7 @@ npx skills@latest add Heyvhuang/copybook-skills --skill stop-overengineering
 | **[clean-mac-disk](./standalone/tips/clean-mac-disk/SKILL.md)** | Disk almost full: a read-only scan, a treemap of what development left behind, and a cleanup script only for what you tick. | [Disk map of dev leftovers](https://copybook.page/t/map-your-disk-before-cleaning-up-dev-leftovers) |
 | **[review-agent-rules](./standalone/tips/review-agent-rules/SKILL.md)** | Agents follow an outdated CLAUDE.md over your code: one rule that puts your code first, and names each line that is out of date. | [Rule for an outdated CLAUDE.md](https://copybook.page/t/review-outdated-claude-md-rules-against-your-code) |
 | **[add-writing-rules](./standalone/tips/add-writing-rules/SKILL.md)** | Banning AI words one by one never ends: 6 rules from 1946 for your global rules file, plus prompts for docs, PRs and reports. | [Orwell's 6 writing rules for CLAUDE.md and AGENTS.md](https://copybook.page/t/orwell-writing-rules-for-claude-md-and-agents-md) |
-| **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | Your vibe-coded site is about to go live: one pass checks and fixes design, mobile, loading and error states, and launch details. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
+| **[check-before-launch](./standalone/tips/check-before-launch/SKILL.md)** | Your vibe-coded site is about to go live: one launch check fixes design, mobile layout, broken buttons, links and error states. | [Vibe-coded site pre-launch check: 20 page items](https://copybook.page/t/check-20-things-before-shipping-a-vibe-coded-site) |
 | **[find-startup-ideas](./standalone/tips/find-startup-ideas/SKILL.md)** | To find a problem people would pay to solve, the prompt ranks three startup ideas using customer complaints with links. | [Market research prompt for startup ideas](https://copybook.page/t/find-startup-ideas-with-overnight-market-research) |
 
 </details>

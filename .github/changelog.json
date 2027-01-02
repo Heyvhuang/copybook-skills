@@ -1969,6 +1969,26 @@
         }
       ],
       "retired": []
+    },
+    {
+      "version": "1.0.162",
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "make-your-project-1000x-better",
+          "title": {
+            "en": "\"1000x better\" prompt with blind rounds"
+          }
+        },
+        {
+          "slug": "pick-the-prompts-your-project-needs-most",
+          "title": {
+            "en": "Prompts picked for your project"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2530,6 +2550,12 @@
         "en": "20 prompts to make your app feel instant"
       }
     },
+    "make-your-project-1000x-better": {
+      "en": "2f180e6a49062e46",
+      "title": {
+        "en": "\"1000x better\" prompt with blind rounds"
+      }
+    },
     "map-your-disk-before-cleaning-up-dev-leftovers": {
       "en": "2e07867377e0db36",
       "title": {
@@ -2606,6 +2632,12 @@
       "en": "25da8574ba53b7a6",
       "title": {
         "en": "Clickable library of 120 motion samples"
+      }
+    },
+    "pick-the-prompts-your-project-needs-most": {
+      "en": "62333fb103680853",
+      "title": {
+        "en": "Prompts picked for your project"
       }
     },
     "pixel-art-rendering-rules-for-claude-md": {
