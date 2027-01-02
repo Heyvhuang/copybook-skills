@@ -1,6 +1,6 @@
 # HANDOFF.md for the next agent
 
-Your agent keeps forgetting what you decided in a long task: progress, decisions, files, checks, next steps in one file.
+When your agent forgets decisions mid-task, one file keeps track of what changed, why, what passed and what comes next.
 
 ## Steps
 

@@ -2,11 +2,12 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.162
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.163
 
 **Added**
 
 - ["1000x better" prompt with blind rounds](./plugins/copybook/skills/design-tips/references/1000x-better-prompt.md)
+- [10 principles for Claude Code and Codex](./plugins/copybook/skills/review-tips/references/10-principles-one-prompt-each.md)
 - [20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)
 - [3 skills: principles, goals and research](./plugins/copybook/skills/codebase-tips/references/principles-goals-research.md)
 - [6 fixes if Opus 5.6 does its own thing](./plugins/copybook/skills/model-tips/references/6-fixes-for-opus-5-6.md)

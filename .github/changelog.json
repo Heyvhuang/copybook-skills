@@ -1989,6 +1989,20 @@
       ],
       "changed": [],
       "retired": []
+    },
+    {
+      "version": "1.0.163",
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "ten-principles-for-claude-code-and-codex",
+          "title": {
+            "en": "10 principles for Claude Code and Codex"
+          }
+        }
+      ],
+      "changed": [],
+      "retired": []
     }
   ],
   "tips": {
@@ -2962,6 +2976,12 @@
       "en": "63b78660b0aba679",
       "title": {
         "en": "/advisor: Sonnet 5.5 works, Opus on call"
+      }
+    },
+    "ten-principles-for-claude-code-and-codex": {
+      "en": "e635dad0992746e2",
+      "title": {
+        "en": "10 principles for Claude Code and Codex"
       }
     },
     "theres-a-word-for-that": {

@@ -160,7 +160,7 @@ https://github.com/user-attachments/assets/93a45b93-01bd-4643-9464-d21cd91eccca
 
 ## What's inside
 
-The plugin carries 183 tips, of the 189 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 194K+ saves, as of 2 Jan 2027.
+The plugin carries 184 tips, of the 190 on copybook.page. They are the posts readers saved most from [@Voxyz_ai](https://x.com/Voxyz_ai) on X: 194K+ saves, as of 2 Jan 2027.
 
 Describe your task in a new session and Copybook picks the tip. For a manual pick, type `/copybook` (if that name is taken, `/copybook:copybook`), or select Copybook with `$` in Codex. Add the task, topic or tip name. Copybook reads these topic lists itself.
 
@@ -212,7 +212,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 </details>
 
 <details>
-<summary><strong>Review</strong> · 27 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
+<summary><strong>Review</strong> · 28 tips: PR, code, and plan reviews, bug scoring, skill audits and backtests.</summary>
 
 | Tip | Saves |
 | :-- | :-: |
@@ -238,6 +238,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[State machine check: wrong transitions in red](./plugins/copybook/skills/review-tips/references/state-machine-check.md)** `state-machine-check`<br>Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. | 142 |
 | **[Claude Code skills not triggering: audit](./plugins/copybook/skills/review-tips/references/skill-audit-name-only-unused.md)** `skill-audit-name-only-unused`<br>Extra skills cut to bare names: budget raised, descriptions rewritten trigger-first, unused listed; tested on 179 skills. | 79 |
 | **[Learn to tell when your AI's code is wrong](./plugins/copybook/skills/review-tips/references/catch-your-ais-wrong-code.md)** `catch-your-ais-wrong-code`<br>Your AI says it works and you can't tell if it does: one small lesson a day on your own app, until you catch what it missed. | 47 |
+| **[10 principles for Claude Code and Codex](./plugins/copybook/skills/review-tips/references/10-principles-one-prompt-each.md)** `10-principles-one-prompt-each`<br>Your AI overbuilds, guesses and says done too soon: Occam's razor, first principles, Murphy's law and 7 more, one prompt each. |  |
 | **[AI code review checklist: 5 checks](./plugins/copybook/skills/review-tips/references/ai-written-code-review-5-checks.md)** `ai-written-code-review-5-checks`<br>An agent's diff can pass its tests and still break things: 5 fresh-session checks, APPROVE or CHANGES; tested on a planted diff. |  |
 | **[Software estimation prompt for roadmaps](./plugins/copybook/skills/review-tips/references/divide-by-30-roadmap-rewrite.md)** `divide-by-30-roadmap-rewrite`<br>On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |  |
 | **[Parallel PR checks with claude --cloud](./plugins/copybook/skills/review-tips/references/parallel-cloud-pr-checks.md)** `parallel-cloud-pr-checks`<br>PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |  |
@@ -330,7 +331,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[The job worth a dynamic workflow in Claude Code](./plugins/copybook/skills/long-run-tips/references/job-worth-a-dynamic-workflow.md)** `job-worth-a-dynamic-workflow`<br>Which job is worth many agents: repo-wide checks, migrations or fix loops, planned on one directory with at most 10 agents. | 670 |
 | **[Bedtime report of tasks safe to run overnight](./plugins/copybook/skills/long-run-tips/references/bedtime-report-of-safe-tasks.md)** `bedtime-report-of-safe-tasks`<br>Unused quota overnight: an hour before bed, 3-5 reversible, verifiable tasks from today, prompts ready, nothing changed. | 570 |
 | **[4-role AI development team for Claude Code](./plugins/copybook/skills/long-run-tips/references/4-role-ai-development-team.md)** `4-role-ai-development-team`<br>One session doing every job slows down: a board and a file per role; nothing merges until the tester and reviewer both pass it. | 536 |
-| **[HANDOFF.md for the next agent](./plugins/copybook/skills/long-run-tips/references/handoff-md-for-the-next-agent.md)** `handoff-md-for-the-next-agent`<br>Your agent keeps forgetting what you decided in a long task: progress, decisions, files, checks, next steps in one file. | 429 |
+| **[HANDOFF.md for the next agent](./plugins/copybook/skills/long-run-tips/references/handoff-md-for-the-next-agent.md)** `handoff-md-for-the-next-agent`<br>When your agent forgets decisions mid-task, one file keeps track of what changed, why, what passed and what comes next. | 429 |
 | **[Scheduled-agents review by Anthropic's guide](./plugins/copybook/skills/long-run-tips/references/scheduled-agents-review.md)** `scheduled-agents-review`<br>'The last 24 hours' in a scheduled task skips or repeats work: fixed windows, silent read failures and risky posting flagged. | 380 |
 | **[AGENTS.md rule: decisions made without asking](./plugins/copybook/skills/long-run-tips/references/decision-page-for-long-tasks.md)** `decision-page-for-long-tasks`<br>A summary hides choices: missed work fixed, result-changing ones put on one page, those to confirm in red; 3 of 3 runs vs 0. | 377 |
 | **[Claude Code or Codex /goal for open issues and TODOs overnight](./plugins/copybook/skills/long-run-tips/references/overnight-goal-for-open-issues.md)** `overnight-goal-for-open-issues`<br>3/3 runs passed with the prompt, 0/3 without. Does safe work, moves on if stuck and shows what's done, stuck or your call in HTML. | 314 |

@@ -1,6 +1,6 @@
-# Review · 27 tips
+# Review · 28 tips
 
-Copybook's 27 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
+Copybook's 28 tips on review. The order is by saves, not by fit: read the whole list before choosing, since the tip that fits is often further down. Each tip's file is `../review-tips/references/<name>.md`.
 
 | Tip | What it does |
 | --- | --- |
@@ -26,6 +26,7 @@ Copybook's 27 tips on review. The order is by saves, not by fit: read the whole 
 | state-machine-check | Bugs between a feature's states: every state from UI to server on one HTML page, then a numbered list with file, line and why. |
 | skill-audit-name-only-unused | Extra skills cut to bare names: budget raised, descriptions rewritten trigger-first, unused listed; tested on 179 skills. |
 | catch-your-ais-wrong-code | Your AI says it works and you can't tell if it does: one small lesson a day on your own app, until you catch what it missed. |
+| 10-principles-one-prompt-each | Your AI overbuilds, guesses and says done too soon: Occam's razor, first principles, Murphy's law and 7 more, one prompt each. |
 | ai-written-code-review-5-checks | An agent's diff can pass its tests and still break things: 5 fresh-session checks, APPROVE or CHANGES; tested on a planted diff. |
 | divide-by-30-roadmap-rewrite | On a repair shop roadmap, 3/3 runs passed with the prompt and 0/3 without. Divide estimates by 30 on paper to spot blockers. |
 | parallel-cloud-pr-checks | PRs wait their turn for one machine's checks: each head runs your gate in its own cloud session and gets a PASS or FAIL comment. |
