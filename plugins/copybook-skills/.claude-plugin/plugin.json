@@ -1,6 +1,6 @@
 {
   "name": "copybook-skills",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits.",
   "author": {
     "name": "Copybook",
@@ -33,7 +33,6 @@
     "./skills/build-throwaway-prototype",
     "./skills/write-issue-briefs",
     "./skills/write-domain-glossary",
-    "./skills/stop-destructive-git",
     "./skills/check-skill-before-install",
     "./skills/check-current-docs",
     "./skills/plan-fixes-for-agents",

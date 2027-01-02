@@ -1949,6 +1949,26 @@
           }
         }
       ]
+    },
+    {
+      "version": "1.0.161",
+      "date": "2027-01-02",
+      "added": [],
+      "changed": [
+        {
+          "slug": "make-your-app-feel-instant",
+          "title": {
+            "en": "20 prompts to make your app feel instant"
+          }
+        },
+        {
+          "slug": "switch-to-sonnet-5-5-with-opus-on-call",
+          "title": {
+            "en": "/advisor: Sonnet 5.5 works, Opus on call"
+          }
+        }
+      ],
+      "retired": []
     }
   ],
   "tips": {
@@ -2505,7 +2525,7 @@
       }
     },
     "make-your-app-feel-instant": {
-      "en": "5c9ba35038552a60",
+      "en": "454712674c958b43",
       "title": {
         "en": "20 prompts to make your app feel instant"
       }
@@ -2907,7 +2927,7 @@
       }
     },
     "switch-to-sonnet-5-5-with-opus-on-call": {
-      "en": "5b5705bc2fdebf0b",
+      "en": "63b78660b0aba679",
       "title": {
         "en": "/advisor: Sonnet 5.5 works, Opus on call"
       }

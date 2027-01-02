@@ -2,7 +2,7 @@
 
 What each version of Copybook's skills added, changed and retired, by week (from Monday, UTC). A tip counts as changed when its copy blocks or steps change; a version that only updates saves or dates is not listed.
 
-## Week of 28 Dec 2026 · 1.0.128 to 1.0.160
+## Week of 28 Dec 2026 · 1.0.128 to 1.0.161
 
 **Added**
 
@@ -34,6 +34,7 @@ What each version of Copybook's skills added, changed and retired, by week (from
 
 **Changed**
 
+- [/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)
 - [/teach: strategic programming on your project](./plugins/copybook/skills/codebase-tips/references/teach-strategic-programming.md)
 - [12 named motions for a landing page](./plugins/copybook/skills/design-tips/references/12-named-motions.md)
 - [3 slimmer AGENTS.md plans side by side](./plugins/copybook/skills/codebase-tips/references/3-slimmer-agents-md-plans.md)

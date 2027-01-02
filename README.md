@@ -34,7 +34,7 @@ When it asks which skills to take, choose `copybook` and the 7 that end in `-tip
 
 The plugin holds only Markdown, YAML, JSON and PNG files and installs no scripts, hooks or MCP server.
 
-The [coordinator](#coordinator) and the [32 skills](#skills) are separate installs.
+The [coordinator](#coordinator) and the [31 skills](#skills) are separate installs.
 
 <details>
 <summary>Updates, older versions and ChatGPT workspaces</summary>
@@ -96,7 +96,7 @@ We made up this page as a test. One run on Opus 5.6 took it from the left pictur
 
 ## Play it, then make your own
 
-38 finished pieces are free. Each page has the piece to play and the whole prompt to copy.
+37 finished pieces are free. Each page has the piece to play and the whole prompt to copy.
 
 <a href="https://copybook.page/3d-games/coast-road-at-sunset"><img alt="Race the sunset to a lighthouse. A small teal car with a surfboard on its roof on a coast road at sunset." src=".github/assets/piece-coast-road-at-sunset.webp" width="415"></a> <a href="https://copybook.page/3d-games/your-name-in-balloons"><img alt="Write your name in foil balloons. HELLO in shiny foil balloon letters, rose gold, blue, silver and red, on ribbons." src=".github/assets/piece-your-name-in-balloons.webp" width="415"></a> <a href="https://copybook.page/3d-games/tear-off-ticket"><img alt="Print a ticket to anywhere. A cream enamel press with brass teeth releases a torn ferry ticket for the Isle of Skye." src=".github/assets/piece-tear-off-ticket.webp" width="415"></a> <a href="https://copybook.page/3d-games/pencil-race"><img alt="Race through a pencil drawing. An old racing car on a country track, all drawn in coloured pencil hatching." src=".github/assets/piece-pencil-race.webp" width="415"></a>
 
@@ -290,7 +290,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Internet Archive public-domain clips and music](./plugins/copybook/skills/design-tips/references/internet-archive-clips-and-music.md)** `internet-archive-clips-and-music`<br>A shot needing old film or old records: the Internet Archive's free API searched, public-domain items only, each one logged. | 160 |
 | **[Refero style prompt: design plan before code](./plugins/copybook/skills/design-tips/references/refero-style-prompt.md)** `refero-style-prompt`<br>Pages that could fit any startup: a Refero style as reference, a design plan you approve, then DESIGN.md and screenshot checks. | 141 |
 | **[Your 2026 Wrapped from Claude Code](./plugins/copybook/skills/design-tips/references/your-2026-wrapped.md)** `your-2026-wrapped`<br>Your busiest day, your latest night and the sentence you typed most: eight cards counted from your own chats, on one web page. | 7 |
-| **[20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)** `20-prompts-for-an-instant-feel`<br>People tap and then wait: your AI picks the few of 20 prompts your app needs, or you copy just the one you want. | 5 |
+| **[20 prompts to make your app feel instant](./plugins/copybook/skills/design-tips/references/20-prompts-for-an-instant-feel.md)** `20-prompts-for-an-instant-feel`<br>People tap and then wait: your AI times every wait, then fixes each one with these 20 prompts, or you copy just the one you want. | 5 |
 | **[Turn one picture into a 3D character](./plugins/copybook/skills/design-tips/references/3d-character-from-one-picture.md)** `3d-character-from-one-picture`<br>One front view of your character: your agent builds it in Blender piece by piece, even the back, and gives you a GLB. |  |
 | **[Make a 3D object pass for the real one](./plugins/copybook/skills/design-tips/references/3d-object-that-passes-for-real.md)** `3d-object-that-passes-for-real`<br>Your AI's 3D objects look fake: one thing in your photo swapped for a Blender one, compared with the real ones and fixed. |  |
 | **[AAA graphics upgrade for an AI-made game](./plugins/copybook/skills/design-tips/references/aaa-graphics-for-your-ai-game.md)** `aaa-graphics-for-your-ai-game`<br>An AI-made game that looks too cheap to show: better shapes, materials, light and reflections, with the gameplay kept. |  |
@@ -355,7 +355,7 @@ Describe your task in a new session and Copybook picks the tip. For a manual pic
 | **[Setup review by OpenAI's GPT-6.3 Astra guide](./plugins/copybook/skills/model-tips/references/gpt-6-3-astra-setup-review.md)** `gpt-6-3-astra-setup-review`<br>Your rules and API calls are older than GPT-6.3 Astra: what makes it over-read, stop early or break, with a diff for each. | 1.8K |
 | **[hillclimb: a cheaper Claude API feature](./plugins/copybook/skills/model-tips/references/hillclimb-a-cheaper-feature.md)** `hillclimb-a-cheaper-feature`<br>Your costliest Claude API feature: a test set first, then cheaper models and lower effort step by step while accuracy holds. | 1.7K |
 | **[Fable 5.2 agent tree with Opus 5.5 and Haiku](./plugins/copybook/skills/model-tips/references/fable-5-2-agent-tree.md)** `fable-5-2-agent-tree`<br>Picking a model and effort per role: Haiku 5.5 finds files and runs tests, Opus 5.5 edits code, Fable on high only if stuck. | 1.3K |
-| **[/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)** `advisor-opus-on-call`<br>$20 plan on Opus by default: Haiku reads, Sonnet works, Opus advises, until Claude Code turns /advisor off on 5 January 2027. | 959 |
+| **[/advisor: Sonnet 5.5 works, Opus on call](./plugins/copybook/skills/model-tips/references/advisor-opus-on-call.md)** `advisor-opus-on-call`<br>$20 plan on Opus by default: Haiku reads, Sonnet works, Opus advises. The prompt keeps /advisor on after 5 January 2027. | 959 |
 | **[CLAUDE.md old-rules review for Fable 5.2](./plugins/copybook/skills/model-tips/references/old-rules-review-for-fable-5-2.md)** `old-rules-review-for-fable-5-2`<br>Old-model rules work against Fable 5.2: delegation, think-less, style and 'never' lines quoted, fixes listed; 10 of 10 runs vs 0. | 856 |
 | **[3 habits burning your Claude Code usage](./plugins/copybook/skills/model-tips/references/3-habits-burning-your-usage.md)** `3-habits-burning-your-usage`<br>Keep hitting the usage limit: 7 days of session logs scanned, the 3 costliest habits and their share, rules to plug them. | 722 |
 | **[Fable main, Opus subagents: 3 settings](./plugins/copybook/skills/model-tips/references/fable-main-opus-subagents.md)** `fable-main-opus-subagents`<br>Fable quota going fast: 3 settings send reading and lookups to half-price Opus subagents; Fable keeps the judgment. | 715 |
@@ -410,7 +410,7 @@ The words the tips use are in the [glossary](docs/glossary.md); the tips that st
 Popular open-source skills for coding agents, rewritten by Copybook. Each loads by itself when the task fits. They install as a plugin of their own, `copybook-skills`.
 
 <details>
-<summary><strong>What it holds</strong> · 32 skills</summary>
+<summary><strong>What it holds</strong> · 31 skills</summary>
 
 | Skill | What it does | Licence |
 | :-- | :-- | :-- |
@@ -427,7 +427,6 @@ Popular open-source skills for coding agents, rewritten by Copybook. Each loads 
 | **[build-throwaway-prototype](./plugins/copybook-skills/skills/build-throwaway-prototype/SKILL.md)** | Builds a throwaway prototype that answers one named design question from one command or one HTML file while leaving production code untouched. | [MIT](./plugins/copybook-skills/skills/build-throwaway-prototype/LICENSE) |
 | **[write-issue-briefs](./plugins/copybook-skills/skills/write-issue-briefs/SKILL.md)** | Sorts open issues and outside PRs into duplicate, needs info, or ready, reproduces bugs on the current code, and turns each ready item into a brief an agent can build from. | [MIT](./plugins/copybook-skills/skills/write-issue-briefs/LICENSE) |
 | **[write-domain-glossary](./plugins/copybook-skills/skills/write-domain-glossary/SKILL.md)** | Writes GLOSSARY.md with one term per concept, the aliases to stop using, and every file where two concepts share one word. | [MIT](./plugins/copybook-skills/skills/write-domain-glossary/LICENSE) |
-| **[stop-destructive-git](./plugins/copybook-skills/skills/stop-destructive-git/SKILL.md)** | Installs a Claude Code PreToolUse hook that parses Bash commands into real tokens and blocks destructive git actions, verified with piped JSON tests. | [MIT](./plugins/copybook-skills/skills/stop-destructive-git/LICENSE) |
 | **[check-skill-before-install](./plugins/copybook-skills/skills/check-skill-before-install/SKILL.md)** | Finds two or three candidate skills, reads each one for scripts, network calls, file writes, licence, and name clashes, and suggests an install command only if a skill passes the checks. | [MIT](./plugins/copybook-skills/skills/check-skill-before-install/LICENSE) |
 | **[check-current-docs](./plugins/copybook-skills/skills/check-current-docs/SKILL.md)** | Reads the project lockfile and manifest, checks the official docs or browser guidance for the exact pinned versions, implements the current pattern without deprecated calls, and cites each choice with its URL, version, and date read. | [Apache-2.0](./plugins/copybook-skills/skills/check-current-docs/LICENSE) |
 | **[plan-fixes-for-agents](./plugins/copybook-skills/skills/plan-fixes-for-agents/SKILL.md)** | Audits the repo read-only and writes ranked, self-contained fix plans with exact verification commands so another agent can land each change cold. | [MIT](./plugins/copybook-skills/skills/plan-fixes-for-agents/LICENSE) |
